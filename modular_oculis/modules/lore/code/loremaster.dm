@@ -50,7 +50,7 @@ GLOBAL_PROTECT(loremaster_datums)
 	return ..()
 
 /client/proc/loremaster_datum_set()
-	loremaster_datum = GLOB.loremasters[ckey]
+	loremaster_datum = GLOB.loremaster_datums[ckey]
 	if(!loremaster_datum && is_admin(src)) // admin with no loremaster datum? let's fix that
 		new /datum/loremasters(ckey)
 
