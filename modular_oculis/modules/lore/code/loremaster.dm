@@ -31,7 +31,7 @@ GLOBAL_PROTECT(loremaster_datums)
 		GLOB.loremasters -= owner
 		owner.loremaster_datum = null
 		owner = null
-	log_admin_private("[target] was removed from the rank of mentor.")
+	log_admin_private("[target] was removed from the rank of loremaster.")
 	GLOB.loremaster_datums -= target
 	qdel(src)
 
