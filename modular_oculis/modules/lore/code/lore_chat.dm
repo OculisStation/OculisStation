@@ -96,6 +96,6 @@ GLOBAL_PROTECT(lorelog)
 	config_flag = /datum/config_entry/flag/log_lorechat
 	secret = TRUE
 
-/// log game events
+// log game events
 /datum/config_entry/flag/log_lorechat
 	protection = CONFIG_ENTRY_LOCKED
