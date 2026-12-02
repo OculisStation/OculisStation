@@ -68,7 +68,7 @@ GLOBAL_PROTECT(loremaster_datums)
 
 
 /**
- * Returns whether or not the user is qualified as a mentor.
+ * Returns whether or not the user is qualified as a loremaster.
  *
  * Arguments:
  * * admin_bypass - Whether or not admins can succeed this check, even if they
