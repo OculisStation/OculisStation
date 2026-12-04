@@ -43,6 +43,35 @@
 /obj/structure/extinguisher_cabinet/directional/north,
 /turf/open/floor/carpet/kinaris/black/whitetrim,
 /area/station/redspace_anchor)
+"i" = (
+/obj/machinery/door/airlock/external{
+	name = "Engineering External Access"
+	},
+/obj/effect/mapping_helpers/airlock/cyclelink_helper{
+	dir = 1
+	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/structure/cable,
+/obj/effect/mapping_helpers/airlock/access/all/engineering/ce,
+/turf/open/floor/plating,
+/area/station/redspace_anchor)
+"j" = (
+/obj/machinery/door/airlock/external{
+	name = "Engineering External Access"
+	},
+/obj/effect/mapping_helpers/airlock/cyclelink_helper,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/structure/cable,
+/obj/effect/mapping_helpers/airlock/access/all/engineering/ce,
+/turf/open/floor/plating,
+/area/station/engineering/main)
+"k" = (
+/obj/structure/cable,
+/obj/machinery/light/directional/south,
+/turf/open/floor/circuit/red,
+/area/station/redspace_anchor)
 "l" = (
 /obj/machinery/power/smes/full{
 	output_level = 20000
@@ -66,34 +95,32 @@
 	},
 /turf/open/floor/plating,
 /area/station/engineering/main)
+"n" = (
+/obj/machinery/porta_turret/ai,
+/turf/open/floor/circuit/red,
+/area/station/redspace_anchor)
 "o" = (
 /obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
 	dir = 4
 	},
 /turf/open/floor/carpet/kinaris/black/whitetrim,
 /area/station/redspace_anchor)
+"p" = (
+/obj/machinery/porta_turret/ai,
+/turf/open/floor/carpet/kinaris/black/whitetrim,
+/area/station/redspace_anchor)
 "q" = (
 /obj/structure/cable,
 /turf/open/floor/circuit/red/off,
 /area/station/redspace_anchor)
+"r" = (
+/turf/open/floor/engine/hull/reinforced,
+/area/space/nearstation)
 "u" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/structure/cable,
 /turf/open/floor/carpet/kinaris/black/whitetrim,
-/area/station/redspace_anchor)
-"x" = (
-/obj/machinery/door/airlock/external{
-	name = "Engineering External Access"
-	},
-/obj/effect/mapping_helpers/airlock/access/all/engineering/general,
-/obj/effect/mapping_helpers/airlock/cyclelink_helper{
-	dir = 1
-	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/structure/cable,
-/turf/open/floor/plating,
 /area/station/redspace_anchor)
 "A" = (
 /obj/structure/closet/emcloset/anchored,
@@ -114,12 +141,6 @@
 "I" = (
 /turf/closed/wall/r_wall,
 /area/station/engineering/main)
-"J" = (
-/obj/machinery/porta_turret/ai,
-/obj/structure/cable,
-/obj/machinery/light/directional/south,
-/turf/open/floor/circuit/red,
-/area/station/redspace_anchor)
 "K" = (
 /turf/open/floor/circuit/red,
 /area/station/redspace_anchor)
@@ -144,17 +165,6 @@
 /obj/structure/cable,
 /turf/open/floor/carpet/kinaris/black/whitetrim,
 /area/station/redspace_anchor)
-"P" = (
-/obj/machinery/door/airlock/external{
-	name = "Engineering External Access"
-	},
-/obj/effect/mapping_helpers/airlock/access/all/engineering/general,
-/obj/effect/mapping_helpers/airlock/cyclelink_helper,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/structure/cable,
-/turf/open/floor/plating,
-/area/station/engineering/main)
 "Q" = (
 /turf/open/floor/carpet/kinaris/black/whitetrim,
 /area/station/redspace_anchor)
@@ -218,9 +228,9 @@ e
 f
 f
 c
+n
 K
-K
-J
+k
 e
 "}
 (6,1,1) = {"
@@ -260,9 +270,9 @@ l
 e
 "}
 (10,1,1) = {"
-P
+j
 G
-x
+i
 u
 N
 d
@@ -272,7 +282,7 @@ e
 I
 m
 e
-Q
+p
 V
 g
 e
@@ -285,4 +295,113 @@ c
 c
 e
 e
+"}
+
+(1,1,2) = {"
+f
+f
+f
+r
+r
+r
+r
+"}
+(2,1,2) = {"
+f
+f
+f
+r
+r
+r
+r
+"}
+(3,1,2) = {"
+f
+f
+f
+r
+r
+r
+r
+"}
+(4,1,2) = {"
+f
+f
+f
+r
+r
+r
+r
+"}
+(5,1,2) = {"
+f
+f
+f
+r
+r
+r
+r
+"}
+(6,1,2) = {"
+f
+f
+f
+r
+r
+r
+r
+"}
+(7,1,2) = {"
+f
+f
+f
+f
+f
+r
+r
+"}
+(8,1,2) = {"
+f
+f
+f
+f
+f
+r
+r
+"}
+(9,1,2) = {"
+f
+f
+f
+f
+f
+r
+r
+"}
+(10,1,2) = {"
+f
+f
+f
+r
+r
+r
+r
+"}
+(11,1,2) = {"
+f
+f
+f
+r
+r
+r
+r
+"}
+(12,1,2) = {"
+f
+f
+f
+r
+r
+f
+f
 "}
