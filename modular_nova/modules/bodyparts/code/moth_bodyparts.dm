@@ -4,7 +4,7 @@
 	icon_state = "moth_head_m"
 	limb_id = SPECIES_MOTH
 	is_dimorphic = TRUE
-	head_flags = HEAD_HAIR|HEAD_FACIAL_HAIR|HEAD_LIPS|HEAD_EYESPRITES|HEAD_EYEHOLES|HEAD_DEBRAIN //what the fuck, moths have lips?
+	head_flags = HEAD_HAIR|HEAD_FACIAL_HAIR|HEAD_LIPS|HEAD_EYESPRITES|HEAD_EYEHOLES|HEAD_DEBRAIN|HEAD_EYECOLOR //what the fuck, moths have lips? // OCULIS EDIT, ORIGINAL: head_flags = HEAD_HAIR|HEAD_FACIAL_HAIR|HEAD_LIPS|HEAD_EYESPRITES|HEAD_EYEHOLES|HEAD_DEBRAIN
 	teeth_count = 32 //IRIS EDIT: Gives moth teeth. TREMBLE IN FEAR!!
 	bodypart_traits = list(TRAIT_ANTENNAE)
 
