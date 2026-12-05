@@ -26,7 +26,7 @@
 	icon_state = "eye_scar_right"
 	affected_bodyparts = HEAD
 
-/datum/body_marking/othe/oculis/nose_scar
+/datum/body_marking/other/oculis/nose_scar
 	name = "Nose Scar"
 	icon_state = "nose_scar"
 	affected_bodyparts = HEAD
