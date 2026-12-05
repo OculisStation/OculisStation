@@ -8,8 +8,7 @@
 	medical_record_text = "Patient excels at aerial movement."
 	mail_goodies = list(/obj/item/storage/fancy/nugget_box)
 
-/datum/quirk/winged/add_unique(client/client_source)
-	. = ..()
+/datum/quirk/winged/post_add()
 	var/obj/item/organ/wings/existing_wings = quirk_holder.get_organ_slot(ORGAN_SLOT_EXTERNAL_WINGS)
 	if(existing_wings)
 		existing_wings.flight_level = WINGS_AIRWORTHY
@@ -18,5 +17,13 @@
 		existing_wings.update_flight(quirk_holder)
 		existing_wings.use_stamina = TRUE
 	else
-		var/obj/item/organ/wings/gizzard/gizzard_wings = new()
-		gizzard_wings.Insert(quirk_holder)
+		var/obj/item/organ/wings/new_wings = new()
+		new_wings.Insert(quirk_holder)
+
+		new_wings.flight_level = WINGS_AIRWORTHY
+		qdel(new_wings.GetComponent(/datum/component/jetpack))
+		new_wings.setup_jetpack()
+		new_wings.update_flight(quirk_holder)
+		new_wings.use_stamina = TRUE
+
+
