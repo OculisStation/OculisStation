@@ -211,6 +211,20 @@
 	restricted_roles = list(ALL_JOBS_COM)
 	group = "Job-Locked"
 
+// OCULIS EDIT ADDITION START
+/datum/loadout_item/suit/lopland
+	name = "Contractor corporate uniform"
+	item_path = /obj/item/clothing/under/rank/centcom/nova/lopland
+	restricted_roles = list(JOB_NT_REP, JOB_BLUESHIELD)
+	group = "Job-Locked"
+
+/datum/loadout_item/suit/lopland_instructor
+	name = "Contractor instructor's uniform"
+	item_path = /obj/item/clothing/under/rank/centcom/nova/lopland/instructor
+	restricted_roles = list(JOB_NT_REP, JOB_BLUESHIELD)
+	group = "Job-Locked"
+// OCULIS EDIT ADDITION END
+
 //SERV
 /datum/loadout_item/under/jumpsuit/imphop
 	name = "Head of Personnel's Naval Jumpsuit"
