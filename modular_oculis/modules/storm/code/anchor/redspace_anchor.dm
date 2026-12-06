@@ -90,7 +90,7 @@
 /obj/machinery/redspace_anchor/examine_more(mob/user)
 	. = ..()
 	. += span_notice("<i>You notice a warning label on the machine...</i>")
-	. += "\t[span_danger("Warning: Exposure to machinery may result in the following symptoms: Skin hardening, difficulties moving, escalating pain, erratic heartbeat, lack of breath, loss of consciousness, nausea, confusion, total organ failure and death.")]"
+	. += span_danger("Warning: Exposure to machinery may result in the following symptoms: Skin hardening, difficulties moving, escalating pain, erratic heartbeat, lack of breath, loss of consciousness, nausea, confusion, total organ failure and death.")
 
 /obj/machinery/redspace_anchor/safe_throw_at(atom/target, range, speed, mob/thrower, spin = TRUE, diagonals_first = FALSE, datum/callback/callback, force = MOVE_FORCE_STRONG, gentle = FALSE)
 	return FALSE
