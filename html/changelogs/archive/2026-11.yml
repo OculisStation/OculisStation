@@ -25,3 +25,57 @@
   - rscadd: the red performer's outfit is now available in loadout
   xn-zn8h:
   - rscdel: Removed NTSL module
+2026-11-15:
+  throwawayuseless:
+  - qol: Aggressive raptors (That is, black and red) do not target other raptors when
+      attacking nearby targets. Hopefully no more raptor mass-casualty events in the
+      raptor pen.
+2026-11-16:
+  RDS88-beeman:
+  - rscadd: New goodie bag. You can now order the surgical medkits that doctors spawn
+      with in a single-pack from cargo, in case yours gets destroyed by something
+      or other.
+2026-11-18:
+  Shroopy:
+  - balance: Reverted welders flashing people near you.
+  Skies-Of-Blue:
+  - bugfix: icemoon megafauna flutes are now craftable!
+  - balance: proto-kinetic crushers are now lavaproof
+  - bugfix: icemoon's unique megafauna are once again guaranteed to spawn
+  - balance: tweaks the drop pool of Ash Drakes, removing the spectral blade from
+      the available items.
+  - balance: tweaks the drop pool of Bubblegum, now guaranteeing all available drops
+  - balance: removes the chance to become a skeleton upon drinking Dragon's Blood,
+      making it now a 50/50 split between becoming lava immune or granting you a lesser
+      drake polymorph.
+2026-11-27:
+  Shroopy:
+  - rscadd: Restored Paradise SMES sprites, and gave them emissives too.
+2026-11-28:
+  Meunahlux:
+  - bugfix: restored engineering guard access to atmos alarms and such
+2026-11-29:
+  Laiko44:
+  - rscadd: 10 hairstyles with 2 alternates
+  - rscadd: 6 beards
+  - rscadd: 6 horn styles with 2 alternates
+  Skies-Of-Blue:
+  - bugfix: cain & abel's lighting now works as intended
+  XeonMations:
+  - balance: Hemophages now drink 20 units of blood instead of the previous 50.
+  - bugfix: Fixed hemophages not processing blood reagents.
+  - rscdel: Removed hemophage direct blood increase from drinking victims.
+  - balance: More taur bodies have the constrict ability now.
+  - rscadd: Added a solfed jacket
+  - rscadd: Solfed Shuttle
+  - rscadd: Added a new cyborg upgrade that lets you pick up a borg.
+  - balance: Cyborgs can now be aggro grabbed, as well as thrown.
+  - rscdel: Removed old breaching hammer
+  - rscadd: Added new breaching hammer
+  - rscadd: AIs can now buy people things from vendors.
+  - rscadd: AIs can now brew people coffee from coffeemakers.
+  - rscadd: AIs can now unlock lockers for people without a shell.
+  - rscadd: AIs can now use microwaves.
+  - rscadd: AIs can now manually open and close shutters.
+  - rscadd: AIs can now toggle autogrow on botany trays.
+  - rscadd: AIs can now remove items from smart storages.
