@@ -1,6 +1,5 @@
 /obj/docking_port/mobile/emergency/proc/hide_roleplayers()
 	for(var/mob/living/roleplayer as anything in GLOB.alive_player_list)
-		RegisterSignal(roleplayer, COMSIG_MOB_BATONED, PROC_REF(punish_bad_batons))
 		if(!roleplayer.client?.prefs?.read_preference(/datum/preference/toggle/eorgpreference))
 			roleplayer.density = FALSE
 			roleplayer.see_invisible++
@@ -30,8 +29,3 @@
 	if(!grabber.density && grabbed_thingy.density)
 		to_chat(grabber, span_warning("You wouldn't violate your oath of non-violence when the shuttle docks at SectCom, would you?"))
 		return COMSIG_LIVING_CANCEL_PULL
-
-/obj/docking_port/mobile/emergency/proc/punish_bad_batons(mob/living/baton_target, mob/living/baton_user)
-	SIGNAL_HANDLER
-	if(!baton_user.density)
-		baton_user.dust() // You didn't want to engage in EORG, did you?
