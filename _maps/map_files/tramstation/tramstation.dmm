@@ -4039,8 +4039,7 @@
 /turf/open/floor/iron/smooth_large,
 /area/station/engineering/engine_smes)
 "aCy" = (
-/obj/machinery/camera{
-	dir = 5;
+/obj/machinery/camera/directional/south{
 	c_tag = "Civilian - Radstorm Shelter"
 	},
 /turf/open/floor/iron/dark,
@@ -7988,8 +7987,7 @@
 /obj/effect/turf_decal/trimline/brown/filled/line{
 	dir = 6
 	},
-/obj/machinery/camera{
-	dir = 9;
+/obj/machinery/camera/directional/east{
 	network = list("ss13","cargo");
 	c_tag = "Cargo - Lobby"
 	},
@@ -9552,8 +9550,7 @@
 /obj/item/stack/license_plates/empty/fifty,
 /obj/item/stack/license_plates/empty/fifty,
 /obj/item/stack/license_plates/empty/fifty,
-/obj/machinery/camera{
-	dir = 9;
+/obj/machinery/camera/directional/east{
 	network = list("ss13","Security","prison");
 	c_tag = "Security - Prison Workshop"
 	},
@@ -16025,8 +16022,7 @@
 /obj/effect/turf_decal/trimline/neutral/filled/line{
 	dir = 8
 	},
-/obj/machinery/camera{
-	dir = 5;
+/obj/machinery/camera/directional/west{
 	c_tag = "Hallway - Upper Right Command"
 	},
 /obj/machinery/newscaster/directional/west,
@@ -16618,8 +16614,7 @@
 /obj/effect/turf_decal/trimline/red/filled/line{
 	dir = 6
 	},
-/obj/machinery/camera{
-	dir = 9;
+/obj/machinery/camera/directional/east{
 	network = list("ss13","Security","prison");
 	c_tag = "Security - Prison Main South-East"
 	},
@@ -17445,8 +17440,7 @@
 /turf/open/floor/iron/dark/herringbone,
 /area/ruin/space/has_grav/syndicate_outpost)
 "eRQ" = (
-/obj/machinery/camera{
-	dir = 9;
+/obj/machinery/camera/directional/east{
 	c_tag = "Hallway - Starboard Tram Platform South-East"
 	},
 /obj/structure/extinguisher_cabinet/directional/east,
@@ -18323,8 +18317,7 @@
 /obj/effect/turf_decal/trimline/neutral/filled/line{
 	dir = 8
 	},
-/obj/machinery/camera{
-	dir = 5;
+/obj/machinery/camera/directional/west{
 	c_tag = "Hallway - Engineering Entry West"
 	},
 /obj/structure/cable,
@@ -22776,8 +22769,7 @@
 /turf/open/floor/iron,
 /area/station/commons/fitness/recreation)
 "gKu" = (
-/obj/machinery/camera{
-	dir = 9;
+/obj/machinery/camera/directional/east{
 	c_tag = "Arrivals - Lounge"
 	},
 /obj/machinery/disposal/bin,
@@ -23958,8 +23950,7 @@
 /obj/structure/railing{
 	dir = 8
 	},
-/obj/machinery/camera{
-	dir = 9;
+/obj/machinery/camera/directional/east{
 	network = list("aicore");
 	c_tag = "Secure - AI Upper Ring West"
 	},
@@ -24119,8 +24110,7 @@
 /obj/effect/turf_decal/trimline/red/filled/line{
 	dir = 4
 	},
-/obj/machinery/camera{
-	dir = 9;
+/obj/machinery/camera/directional/east{
 	network = list("ss13","Security","prison");
 	c_tag = "Security - Rec Room East"
 	},
@@ -24676,8 +24666,7 @@
 /obj/effect/turf_decal/siding/thinplating/dark{
 	dir = 8
 	},
-/obj/machinery/camera{
-	dir = 5;
+/obj/machinery/camera/directional/west{
 	c_tag = "Arrivals - Central Hall"
 	},
 /obj/machinery/vending/cigarette,
@@ -28375,8 +28364,7 @@
 /obj/effect/turf_decal/trimline/neutral/filled/line{
 	dir = 4
 	},
-/obj/machinery/camera{
-	dir = 9;
+/obj/machinery/camera/directional/east{
 	c_tag = "Arrivals - South Docking Hall"
 	},
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
@@ -29152,8 +29140,7 @@
 /obj/effect/turf_decal/trimline/brown/filled/line{
 	dir = 4
 	},
-/obj/machinery/camera{
-	dir = 9;
+/obj/machinery/camera/directional/east{
 	network = list("ss13","cargo");
 	c_tag = "Cargo - Bank Vault"
 	},
@@ -29584,8 +29571,7 @@
 /area/station/command/heads_quarters/hop)
 "jjG" = (
 /obj/structure/lattice,
-/obj/machinery/camera/motion{
-	dir = 9;
+/obj/machinery/camera/motion/directional/east{
 	network = list("ss13","minisat");
 	c_tag = "Secure - AI Lower External West"
 	},
@@ -30678,8 +30664,7 @@
 /obj/effect/turf_decal/trimline/brown/filled/line{
 	dir = 4
 	},
-/obj/machinery/camera{
-	dir = 9;
+/obj/machinery/camera/directional/east{
 	network = list("ss13","cargo");
 	c_tag = "Cargo - Warehouse East"
 	},
@@ -33015,8 +33000,7 @@
 /area/station/hallway/secondary/entry)
 "klI" = (
 /obj/effect/turf_decal/trimline/white/filled/line,
-/obj/machinery/camera{
-	dir = 5;
+/obj/machinery/camera/directional/west{
 	c_tag = "Secure - Tech Secure Storage"
 	},
 /turf/open/floor/iron/dark,
@@ -33267,8 +33251,7 @@
 /turf/open/floor/iron/freezer,
 /area/station/science/lower)
 "kqY" = (
-/obj/machinery/camera{
-	dir = 5;
+/obj/machinery/camera/directional/west{
 	c_tag = "Hallway - Port Tram Platform South-West"
 	},
 /obj/structure/extinguisher_cabinet/directional/west,
@@ -33367,8 +33350,7 @@
 /turf/open/floor/iron,
 /area/station/security/brig)
 "krM" = (
-/obj/machinery/camera{
-	dir = 9;
+/obj/machinery/camera/directional/east{
 	c_tag = "Hallway - Central Tram Platform South-East"
 	},
 /obj/machinery/firealarm/directional/east,
@@ -35497,8 +35479,7 @@
 /obj/effect/turf_decal/trimline/yellow/line{
 	dir = 8
 	},
-/obj/machinery/camera{
-	dir = 5;
+/obj/machinery/camera/directional/west{
 	network = list("ss13","minisat");
 	c_tag = "Secure - AI Antechamber East"
 	},
@@ -39158,8 +39139,7 @@
 /obj/effect/turf_decal/trimline/neutral/filled/line{
 	dir = 4
 	},
-/obj/machinery/camera{
-	dir = 9;
+/obj/machinery/camera/directional/east{
 	c_tag = "Hallway - Upper Left Command"
 	},
 /obj/machinery/newscaster/directional/east,
@@ -40410,8 +40390,7 @@
 /obj/effect/turf_decal/trimline/yellow/line{
 	dir = 4
 	},
-/obj/machinery/camera{
-	dir = 9;
+/obj/machinery/camera/directional/east{
 	network = list("ss13","minisat");
 	c_tag = "Secure - AI Antechamber West"
 	},
@@ -45207,8 +45186,7 @@
 /obj/effect/mapping_helpers/requests_console/announcement,
 /obj/effect/mapping_helpers/requests_console/ore_update,
 /obj/effect/mapping_helpers/requests_console/assistance,
-/obj/machinery/camera{
-	dir = 5;
+/obj/machinery/camera/directional/west{
 	network = list("ss13","cargo");
 	c_tag = "Cargo - Quartermaster's Office"
 	},
@@ -48162,8 +48140,7 @@
 /turf/open/floor/iron,
 /area/station/maintenance/port/central)
 "pzc" = (
-/obj/machinery/camera{
-	dir = 9;
+/obj/machinery/camera/directional/east{
 	network = list("ss13","Security");
 	c_tag = "Security - Interrogation Observation"
 	},
@@ -49009,8 +48986,7 @@
 	pixel_x = -8;
 	pixel_y = 3
 	},
-/obj/machinery/camera{
-	dir = 9;
+/obj/machinery/camera/directional/south{
 	network = list("ss13","Security");
 	c_tag = "Security - Gulag Prep"
 	},
@@ -52603,8 +52579,7 @@
 	},
 /obj/item/reagent_containers/syringe,
 /obj/structure/extinguisher_cabinet/directional/west,
-/obj/machinery/camera{
-	dir = 5;
+/obj/machinery/camera/directional/west{
 	network = list("ss13","Security");
 	c_tag = "Security - Medical Center"
 	},
@@ -54752,8 +54727,7 @@
 /turf/open/floor/iron,
 /area/station/hallway/primary/tram/right)
 "rMp" = (
-/obj/machinery/camera{
-	dir = 9;
+/obj/machinery/camera/directional/east{
 	network = list("ss13","Security","interrogation");
 	c_tag = "Security - Interrogation Main"
 	},
@@ -55989,8 +55963,7 @@
 "shy" = (
 /obj/structure/table,
 /obj/machinery/status_display/ai/directional/south,
-/obj/machinery/camera{
-	dir = 5;
+/obj/machinery/camera/directional/south{
 	network = list("ss13","minisat");
 	c_tag = "Secure - AI Minisat Entry"
 	},
@@ -58859,8 +58832,7 @@
 /turf/open/floor/iron/freezer,
 /area/station/security/prison)
 "tgE" = (
-/obj/machinery/camera{
-	dir = 5;
+/obj/machinery/camera/directional/west{
 	network = list("ss13","medbay");
 	c_tag = "Medical - Central North-West"
 	},
@@ -62042,8 +62014,7 @@
 /obj/item/seeds/pumpkin,
 /obj/effect/spawner/random/contraband/prison,
 /obj/item/radio/intercom/prison/directional/east,
-/obj/machinery/camera{
-	dir = 9;
+/obj/machinery/camera/directional/east{
 	network = list("ss13","Security","prison");
 	c_tag = "Security - Prison Garden"
 	},
@@ -63576,8 +63547,7 @@
 /obj/structure/railing{
 	dir = 4
 	},
-/obj/machinery/camera{
-	dir = 5;
+/obj/machinery/camera/directional/west{
 	network = list("aicore");
 	c_tag = "Secure - AI Upper Ring East"
 	},
@@ -66355,8 +66325,7 @@
 /area/station/commons/fitness/recreation)
 "vGk" = (
 /obj/structure/lattice,
-/obj/machinery/camera/motion{
-	dir = 6;
+/obj/machinery/camera/motion/directional/north{
 	network = list("ss13","minisat");
 	c_tag = "Secure - AI Lower External South"
 	},
@@ -70180,8 +70149,7 @@
 /turf/open/floor/iron/white,
 /area/station/medical/treatment_center)
 "xdC" = (
-/obj/machinery/camera{
-	dir = 5;
+/obj/machinery/camera/directional/west{
 	c_tag = "Secure - Gravity Generator"
 	},
 /obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
@@ -71252,8 +71220,7 @@
 /obj/effect/turf_decal/trimline/red/filled/line{
 	dir = 4
 	},
-/obj/machinery/camera{
-	dir = 9;
+/obj/machinery/camera/directional/east{
 	network = list("ss13","Security","prison");
 	c_tag = "Security - Prison Block South"
 	},
@@ -73446,8 +73413,7 @@
 /turf/open/floor/iron/smooth,
 /area/station/maintenance/tram/right)
 "ylt" = (
-/obj/machinery/camera/motion{
-	dir = 5;
+/obj/machinery/camera/motion/directional/west{
 	network = list("aicore");
 	c_tag = "Secure - AI Upper External East"
 	},
