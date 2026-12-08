@@ -29174,8 +29174,7 @@
 /obj/effect/turf_decal/trimline/red/filled/line{
 	dir = 4
 	},
-/obj/machinery/camera{
-	dir = 9;
+/obj/machinery/camera/directional/north{
 	network = list("ss13","Security","prison");
 	c_tag = "Security - Prison Block North"
 	},

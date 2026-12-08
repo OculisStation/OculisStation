@@ -125,17 +125,16 @@
 /obj/item/clothing/gloves/color/yellow,
 /obj/item/clothing/gloves/color/yellow,
 /obj/item/clothing/gloves/color/yellow,
-/obj/machinery/camera/emp_proof{
-	dir = 5;
-	network = list("ss13","engineering");
-	c_tag = "Engineering - SMES Misc"
-	},
 /obj/machinery/light/small/directional/west,
 /obj/structure/rack,
 /obj/effect/turf_decal/bot{
 	dir = 1
 	},
 /obj/effect/turf_decal/tile/neutral/full,
+/obj/machinery/camera/emp_proof/directional/south{
+	network = list("ss13","engineering");
+	c_tag = "Engineering - SMES Misc"
+	},
 /turf/open/floor/iron/dark/smooth_large,
 /area/station/engineering/engine_smes)
 "as" = (
