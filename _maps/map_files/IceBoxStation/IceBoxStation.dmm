@@ -83,10 +83,6 @@
 /turf/open/floor/iron/dark,
 /area/station/science/server)
 "abJ" = (
-/obj/machinery/camera{
-	c_tag = "Service - Botany";
-	dir = 6
-	},
 /obj/machinery/hydroponics/constructable,
 /obj/effect/turf_decal/trimline/green/filled/line{
 	dir = 1
@@ -96,6 +92,9 @@
 	},
 /obj/item/radio/intercom/directional/north,
 /obj/machinery/light/warm/directional/north,
+/obj/machinery/camera/directional/north{
+	c_tag = "Service - Botany"
+	},
 /turf/open/floor/iron/dark,
 /area/station/service/hydroponics)
 "abL" = (
@@ -4396,9 +4395,7 @@
 /turf/open/floor/plating,
 /area/station/maintenance/port/lesser)
 "bjH" = (
-/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
-	dir = 2
-	},
+/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4,
 /turf/open/floor/engine,
 /area/station/engineering/supermatter/room)
 "bjK" = (
@@ -12185,9 +12182,7 @@
 /turf/closed/wall/r_wall,
 /area/station/engineering/supermatter/engine)
 "doV" = (
-/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
-	dir = 2
-	},
+/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2,
 /turf/open/floor/engine,
 /area/station/engineering/supermatter/room)
 "doW" = (
@@ -58041,9 +58036,7 @@
 	},
 /area/station/security/office)
 "qgk" = (
-/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
-	dir = 2
-	},
+/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4,
 /turf/open/floor/iron/large,
 /area/station/engineering/storage_shared)
 "qgn" = (
@@ -67614,9 +67607,7 @@
 /area/mine/living_quarters)
 "sQe" = (
 /obj/effect/decal/cleanable/dirt,
-/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
-	dir = 2
-	},
+/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2,
 /turf/open/floor/iron/large,
 /area/station/engineering/storage_shared)
 "sQz" = (
