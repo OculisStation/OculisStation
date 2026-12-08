@@ -5,10 +5,11 @@ GLOBAL_DATUM_INIT(temporary_flavor_text_vis, /obj/effect/overlay/indicator/tempo
 	icon_state = "flavor"
 
 GAME_VERB_DESC(/mob/living, set_temporary_flavor, "Set Temporary Flavor Text", "Allows you to set a temporary flavor text.", "IC")
+/* // OCULIS EDIT REMOVAL START - Allows you to edit FT if unconscious or dead
 	if(IS_UNCONSCIOUS_OR_CRIT(src))
 		to_chat(usr, span_warning("You can't set your temporary flavor text now..."))
 		return
-
+*/ // OCULIS EDIT REMOVAL END
 	var/msg = tgui_input_text(usr, "Set the temporary flavor text in your 'examine' verb. This is for describing what people can tell by looking at your character.", "Temporary Flavor Text", html_decode(temporary_flavor_text), max_length = MAX_FLAVOR_LEN, multiline = TRUE)
 	if(isnull(msg))
 		return
