@@ -11,7 +11,8 @@
 6. [Pull Request Process](#pull-request-process)
 7. [Porting features/sprites/sounds/tools from other codebases](#porting-featuresspritessoundstools-from-other-codebases)
 8. [Banned content](#banned-content)
-9. [A word on Git](#a-word-on-git)
+9. [Generative AI Use](#generative-ai-use)
+10. [A word on Git](#a-word-on-git)
 
 ## Reporting Issues
 
@@ -182,6 +183,10 @@ Do not add any of the following in a Pull Request or risk getting the PR closed:
 - Code which violates GitHub's [terms of service](https://github.com/site/terms).
 
 Just because something isn't on this list doesn't mean that it's acceptable. Use common sense above all else.
+
+## Generative AI Use
+
+We do not accept ai generated pull requests, bug reports, code, comments, or reviews.
 
 ## A word on Git
 
