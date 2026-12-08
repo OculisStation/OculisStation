@@ -64,7 +64,7 @@
 
 /mob/living/basic/mining/legion_brood/melee_attack(mob/living/target, list/modifiers, ignore_cooldown)
 	//OCULIS EDIT START - SKULLS WILL DIE IF THEY ATTEMPT TO HEAL A BOSS, BOSSES ARE STRONG ENTITIES WHO SHOULD NOT RECEIVE HEALING
-	if (FACTION_CHECK(target.get_faction(), FACTION_BOSS))
+	if (FACTION_CHECK(target.get_faction(), FACTION_BOSS, null, null, FALSE))
 		visible_message(span_warning("[src] attempts to melds with [target]'s flesh, but is destroyed by the energy radiating from them!"))
 		death()
 		return

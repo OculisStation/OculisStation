@@ -414,33 +414,18 @@ GLOBAL_DATUM_INIT(crewmonitor, /datum/crewmonitor, new)
 		var/obj/item/card/id/id_card = tracked_living_mob.get_idcard(hand_first = FALSE)
 
 		var/priority_level = jobs[id_card?.get_trim_assignment()]
+		// NOVA EDIT ADDITION START - The Blueshield monitor only shows command and CentCom jobs
+		if(show_command_only && isnull(jobs_command[id_card?.get_trim_assignment()]))
+			continue
+		// NOVA EDIT ADDITION END
 		entry["name"] = id_card?.registered_name || "Unknown"
 		entry["assignment"] = id_card?.assignment
+		entry["ijob"] = isnum(priority_level) ? priority_level : UNKNOWN_JOB_ID // actually jobs[id_card.get_trim_assignment()] ?? UNKNOWN_JOB_ID
+
 		// OCULIS EDIT ADDITION START
 		var/datum/job/id_job = id_card?.trim?.find_job()
 		entry["icon"] = id_job?.tgui_icon || "question"
-		// OCULIS EDIT ADDITION END
-		entry["ijob"] = isnum(priority_level) ? priority_level : UNKNOWN_JOB_ID // actually jobs[id_card.get_trim_assignment()] ?? UNKNOWN_JOB_ID
 
-		// NOVA EDIT ADDITION START
-			if(show_command_only)
-				if (jobs_command[trim_assignment] != null)
-					entry["ijob"] = jobs_command[trim_assignment]
-				else
-					continue
-			else
-				if (jobs[trim_assignment] != null)
-					entry["ijob"] = jobs[trim_assignment]
-		else if(show_command_only) // Skip unknowns on blueshield
-			continue
-		// NOVA EDIT ADDITION END
-
-		// NOVA EDIT ADDITION START - Checking for synthetic races
-		if (issynthetic(tracked_human) || isprotean(tracked_human))
-			entry["is_robot"] = TRUE
-		// NOVA EDIT ADDITION END
-
-		// OCULIS EDIT ADDITION START - Add DNR status from Bubber
 		// If sensors are above living tracking, set DNR state
 		if (sensor_mode >= SENSOR_LIVING)
 			entry["is_dnr"] = tracked_human.get_dnr()
@@ -450,6 +435,11 @@ GLOBAL_DATUM_INIT(crewmonitor, /datum/crewmonitor, new)
 		var/static/alist/cached_base64_icons = alist()
 		cached_base64_icons[related_job.type] ||= icon2base64(get_job_hud_icon(related_job))
 		entry["sechud_icon"] = cached_base64_icons[related_job.type]
+
+		// NOVA EDIT ADDITION START - Checking for synthetic races
+		if (issynthetic(tracked_human) || isprotean(tracked_human))
+			entry["is_robot"] = TRUE
+		// NOVA EDIT ADDITION END
 
 		// Broken sensors show garbage data
 		if (uniform.has_sensor == BROKEN_SENSORS)
@@ -486,7 +476,7 @@ GLOBAL_DATUM_INIT(crewmonitor, /datum/crewmonitor, new)
 			entry["z_pos"] = pos.z // for ease of translating to map
 			entry["x_pos"] = clamp(round(((pos.x - min_x) / map_w) * 100, 0.1), 0, 100)
 			entry["y_pos"] = clamp(round(((pos.y - min_y) / map_h) * 100, 0.1), 0, 100)
-			entry["can_track"] = tracked_living_mob.can_track() // NOVA EDIT ADDITION
+		entry["can_track"] = tracked_living_mob.can_track() // NOVA EDIT ADDITION
 
 		results[++results.len] = entry
 

@@ -409,7 +409,7 @@
 
 	//OCULIS EDIT START - Essentially multiplies damage by fauna mod if its a lavaland fauna
 	var/targetfaction = living_target.get_faction()
-	if(FACTION_CHECK(targetfaction, list(FACTION_MINING, FACTION_BOSS)))
+	if(FACTION_CHECK(targetfaction, list(FACTION_MINING, FACTION_BOSS), null, null, FALSE))
 		damage *= lavafauna_mod
 	//OCULIS EDIT END - Used to allow wasteland guns to do damage to fauna without obliterating people
 
