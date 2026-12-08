@@ -816,9 +816,6 @@ GLOBAL_LIST_INIT(unrecommended_builds, list(
 						account_age = text2num(query_datediff.item[1])
 					qdel(query_datediff)
 					return
-				if(query_datediff.NextRow())
-					account_age = text2num(query_datediff.item[1])
-				qdel(query_datediff)
 	if(!new_player)
 		SSdbcore.FireAndForget(
 			"UPDATE [format_table_name("player")] SET lastseen = Now(), lastseen_round_id = :round_id, ip = INET_ATON(:ip), computerid = :computerid, lastadminrank = :admin_rank, accountjoindate = :account_join_date WHERE ckey = :ckey",
