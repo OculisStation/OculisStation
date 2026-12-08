@@ -48,7 +48,7 @@
 	custom_price = PAYCHECK_LOWER * 0.8
 
 /obj/item/food/vendor_snacks/rice_crackers/make_leave_trash()
-	AddElement(/datum/element/food_trash, trash_type, FOOD_TRASH_POPABLE)
+	AddElement(/datum/element/food_trash, trash_type, FOOD_TRASH_OPENABLE)
 
 /obj/item/trash/vendor_trash/rice_crackers
 	name = "empty rice crackers bag"
@@ -137,7 +137,7 @@
 	custom_price = PAYCHECK_LOWER
 
 /obj/item/food/vendor_snacks/mothmallow/make_leave_trash()
-	AddElement(/datum/element/food_trash, trash_type, FOOD_TRASH_POPABLE)
+	AddElement(/datum/element/food_trash, trash_type, FOOD_TRASH_OPENABLE)
 
 /obj/item/trash/vendor_trash/mothmallow
 	name = "empty mothmallow bag"
@@ -247,7 +247,7 @@
 	custom_price = PAYCHECK_LOWER * 1.4 //Tiziran imports are a bit more expensive overall
 
 /obj/item/food/vendor_snacks/lizard_bag/make_leave_trash()
-	AddElement(/datum/element/food_trash, trash_type, FOOD_TRASH_POPABLE)
+	AddElement(/datum/element/food_trash, trash_type, FOOD_TRASH_OPENABLE)
 
 /obj/item/food/vendor_snacks/lizard_bag/moon_jerky
 	name = "moonfish jerky"

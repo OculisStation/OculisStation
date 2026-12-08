@@ -127,9 +127,6 @@ GLOBAL_LIST_INIT(bio_state_anatomy, list(
 // Have to put it here so I can use it in the global list of wound series
 /// See muscle.dm and robotic_blunt.dm
 #define WOUND_SERIES_MUSCLE_DAMAGE "nova_wound_series_muscle_damage"
-
-#define WOUND_SERIES_METAL_BLUNT_BASIC "wound_series_metal_blunt_basic"
-#define WOUND_SERIES_METAL_BURN_OVERHEAT "wound_series_metal_burn_basic"
 #define WOUND_SERIES_WIRE_SLASH_ELECTRICAL_DAMAGE "wound_series_metal_slash_electrical_damage_basic"
 #define WOUND_SERIES_WIRE_PIERCE_ELECTRICAL_DAMAGE "wound_series_metal_pierce_electrical_damage_basic"
 // NOVA EDIT ADDITION END

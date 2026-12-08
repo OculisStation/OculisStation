@@ -31,7 +31,7 @@
 
 	RegisterSignal(loop, COMSIG_MOVELOOP_PREPROCESS_CHECK, PROC_REF(pre_move))
 	RegisterSignal(loop, COMSIG_MOVELOOP_POSTPROCESS, PROC_REF(post_move))
-	RegisterSignal(loop, COMSIG_MOVELOOP_JPS_REPATH, PROC_REF(repath_incoming))
+	RegisterSignal(loop, COMSIG_MOVELOOP_NAVMAP_REPATH, PROC_REF(repath_incoming))
 
 	return loop
 

@@ -35,32 +35,3 @@
 		return TRUE
 
 	return ..()
-
-/// The main treatment for T1 blunt. Uses a screwdriver, guaranteed to always work, better with a diag hud. Removes the wound.
-/datum/wound/blunt/robotic/moderate/proc/fasten_screws(obj/item/screwdriver_tool, mob/user)
-	if (!screwdriver_tool.tool_start_check())
-		return
-
-	var/delay_mult = 1
-
-	if (user == victim)
-		delay_mult *= 2
-
-	if (HAS_TRAIT(user, TRAIT_DIAGNOSTIC_HUD))
-		delay_mult *= 0.5
-
-	if (HAS_TRAIT(src, TRAIT_WOUND_SCANNED))
-		delay_mult *= 0.5
-
-	var/their_or_other = (user == victim ? "[user.p_their()]" : "[victim]'s")
-	var/your_or_other = (user == victim ? "your" : "[victim]'s")
-	victim.visible_message(span_notice("[user] begins fastening the screws of [their_or_other] [limb.plaintext_zone]..."), \
-		span_notice("You begin fastening the screws of [your_or_other] [limb.plaintext_zone]..."))
-
-	if (!screwdriver_tool.use_tool(target = victim, user = user, delay = (6 SECONDS * delay_mult), volume = 50, extra_checks = CALLBACK(src, PROC_REF(still_exists))))
-		return
-
-	victim.visible_message(span_green("[user] finishes fastening [their_or_other] [limb.plaintext_zone]!"), \
-		span_green("You finish fastening [your_or_other] [limb.plaintext_zone]!"))
-
-	remove_wound()

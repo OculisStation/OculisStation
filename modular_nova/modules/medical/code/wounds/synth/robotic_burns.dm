@@ -24,9 +24,6 @@
 
 	processes = TRUE
 
-	/// The virtual temperature of the chassis. Crucial for many things, like our severity, the temp we transfer, our cooling damage, etc.
-	var/chassis_temperature
-
 	/// The lower bound of the chassis_temperature we can start with.
 	var/starting_temperature_min = (BODYTEMP_NORMAL + 200)
 	/// The upper bound of the chassis_temperature we can start with.
@@ -67,23 +64,10 @@
 	/// The minimum heat difference we must have on reagent contact to cause heat shock damage.
 	var/heat_shock_minimum_delta = 5
 
-	/// If we are sprayed with a extinguisher/shower with obscuring clothing on (think clothing that prevents surgery), the effect is multiplied against this.
-	var/sprayed_with_reagent_clothed_mult = 0.15
-
 	/// The wound we demote to when we go below cooling threshold. If null, removes us.
 	var/datum/wound/burn/robotic/demotes_to
 	/// The wound we promote to when we go above heating threshold.
 	var/datum/wound/burn/robotic/promotes_to
-
-	/// The color of the light we will generate.
-	var/light_color
-	/// The power of the light we will generate.
-	var/light_power
-	/// The range of the light we will generate.
-	var/light_range
-
-	/// The glow we have attached to our victim, to simulate our limb glowing.
-	var/obj/effect/dummy/lighting_obj/moblight/mob_glow
 
 	/// A bad system I'm using to track the worst scar we earned (since we can demote, we want the biggest our wound has been, not what it was when it was cured (probably moderate))
 	var/datum/scar/highest_scar
