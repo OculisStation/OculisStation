@@ -39,7 +39,6 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/camera/directional/north{
 	c_tag = "Library - Fore Starboard";
-	dir = 6;
 	name = "library camera"
 	},
 /obj/effect/turf_decal/tile/neutral/fourcorners,
@@ -14882,7 +14881,6 @@
 /obj/machinery/libraryscanner,
 /obj/machinery/camera/directional/north{
 	c_tag = "Library - Desk";
-	dir = 6;
 	name = "library camera"
 	},
 /obj/item/radio/intercom/directional/north,
@@ -21757,7 +21755,6 @@
 "fsa" = (
 /obj/machinery/camera/directional/north{
 	c_tag = "Medbay - Central Hallway";
-	dir = 6;
 	name = "medbay camera";
 	network = list("ss13","medbay")
 	},
@@ -25417,8 +25414,7 @@
 /obj/structure/chair,
 /obj/machinery/airalarm/directional/west,
 /obj/machinery/camera/directional/north{
-	c_tag = "Security Post - Departures Holding Cell";
-	dir = 6
+	c_tag = "Security Post - Departures Holding Cell"
 	},
 /obj/effect/turf_decal/tile/red/anticorner/contrasted{
 	dir = 1
@@ -55729,8 +55725,7 @@
 "nKE" = (
 /obj/machinery/computer/security/telescreen/entertainment/directional/north,
 /obj/machinery/camera/directional/north{
-	c_tag = "Security - Head of Security's Office";
-	dir = 6
+	c_tag = "Security - Head of Security's Office"
 	},
 /obj/structure/bed/dogbed/lia,
 /obj/item/radio/intercom/directional/west,
@@ -59544,7 +59539,6 @@
 "oLD" = (
 /obj/machinery/camera/directional/north{
 	c_tag = "Science - Central Access";
-	dir = 6;
 	name = "science camera";
 	network = list("ss13","rd")
 	},
@@ -62019,7 +62013,6 @@
 "pru" = (
 /obj/machinery/camera/directional/north{
 	c_tag = "Library - Back Printing Room";
-	dir = 6;
 	name = "library camera"
 	},
 /obj/machinery/computer/security/telescreen/entertainment/directional/north,
@@ -63243,7 +63236,6 @@
 /obj/item/kirbyplants/random,
 /obj/machinery/camera/directional/north{
 	c_tag = "Arrivals - Starboard Entrance";
-	dir = 6;
 	name = "arrivals camera"
 	},
 /obj/effect/turf_decal/delivery,
@@ -64815,7 +64807,6 @@
 /obj/machinery/firealarm/directional/north,
 /obj/machinery/camera/directional/north{
 	c_tag = "Service - Service Hall";
-	dir = 6;
 	name = "service camera"
 	},
 /turf/open/floor/iron/dark,
@@ -65037,8 +65028,7 @@
 /area/station/engineering/atmos)
 "pYW" = (
 /obj/machinery/camera/directional/west{
-	c_tag = "Security - Armory External";
-	dir = 5
+	c_tag = "Security - Armory External"
 	},
 /turf/open/space/basic,
 /area/space/nearstation)
@@ -66452,8 +66442,7 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/camera/directional/north{
-	c_tag = "Security Post - Medsci";
-	dir = 6
+	c_tag = "Security Post - Medsci"
 	},
 /obj/effect/turf_decal/tile/red/anticorner/contrasted{
 	dir = 4
@@ -69536,7 +69525,6 @@
 /obj/item/airlock_painter,
 /obj/machinery/camera/directional/west{
 	c_tag = "Engineering - Center";
-	dir = 5;
 	name = "engineering camera"
 	},
 /obj/effect/turf_decal/tile/yellow/anticorner/contrasted,
@@ -71396,8 +71384,7 @@
 /obj/effect/turf_decal/bot,
 /obj/structure/disposalpipe/trunk,
 /obj/machinery/camera/directional/north{
-	c_tag = "Security - Office Fore";
-	dir = 6
+	c_tag = "Security - Office Fore"
 	},
 /obj/machinery/airalarm/directional/north,
 /obj/effect/turf_decal/tile/neutral/fourcorners,
@@ -72886,7 +72873,6 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/machinery/camera/directional/west{
 	c_tag = "Departures Lounge - Aft Port";
-	dir = 5;
 	name = "departures camera"
 	},
 /obj/effect/turf_decal/tile/neutral{
@@ -74422,7 +74408,6 @@
 /obj/structure/closet/crate/freezer/surplus_limbs,
 /obj/machinery/camera/directional/north{
 	c_tag = "Medbay - Coldroom";
-	dir = 6;
 	name = "medbay camera";
 	network = list("ss13","medbay")
 	},
@@ -80128,8 +80113,7 @@
 	dir = 1
 	},
 /obj/machinery/camera/directional/north{
-	c_tag = "Security - Transfer Centre";
-	dir = 6
+	c_tag = "Security - Transfer Centre"
 	},
 /turf/open/floor/iron,
 /area/station/security/processing)
@@ -82300,7 +82284,6 @@
 /obj/effect/decal/cleanable/dirt,
 /obj/machinery/camera/directional/north{
 	c_tag = "Arrivals - Garden Access";
-	dir = 6;
 	name = "arrivals camera"
 	},
 /obj/effect/turf_decal/tile/neutral{
@@ -90184,7 +90167,6 @@
 	},
 /obj/machinery/camera/directional/north{
 	c_tag = "Library - Fore Port";
-	dir = 6;
 	name = "library camera"
 	},
 /obj/structure/chair/comfy/teal,
@@ -92667,7 +92649,6 @@
 	},
 /obj/machinery/camera/directional/north{
 	c_tag = "Medbay - Science Airlock";
-	dir = 6;
 	name = "medbay camera";
 	network = list("ss13","medbay")
 	},
@@ -95423,7 +95404,6 @@
 "xzI" = (
 /obj/machinery/camera/directional/north{
 	c_tag = "Library - Private Study";
-	dir = 6;
 	name = "library camera"
 	},
 /obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
