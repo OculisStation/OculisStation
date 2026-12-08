@@ -31857,7 +31857,7 @@
 	},
 /obj/structure/sign/poster/official/random/directional/north,
 /obj/machinery/camera/autoname/directional/north{
-	dir = 9
+	dir = 6
 	},
 /turf/open/floor/iron/dark/small,
 /area/station/hallway/secondary/command)
@@ -48312,7 +48312,7 @@
 "hfF" = (
 /obj/effect/turf_decal/delivery,
 /obj/machinery/camera/autoname/directional/north{
-	dir = 9
+	dir = 6
 	},
 /turf/open/floor/iron/dark/textured_large,
 /area/station/engineering/supermatter/room)
@@ -61558,7 +61558,7 @@
 	},
 /obj/effect/turf_decal/trimline/red/line,
 /obj/machinery/camera/autoname/directional/north{
-	dir = 9
+	dir = 6
 	},
 /turf/open/floor/iron/dark/side{
 	dir = 1
@@ -73704,7 +73704,7 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/structure/cable,
 /obj/machinery/camera/autoname/directional/west{
-	dir = 10
+	dir = 5
 	},
 /turf/open/floor/iron/dark/herringbone,
 /area/station/service/chapel/funeral)
@@ -74971,7 +74971,7 @@
 /obj/structure/closet/radiation,
 /obj/effect/turf_decal/bot,
 /obj/machinery/camera/autoname/directional/north{
-	dir = 9
+	dir = 6
 	},
 /turf/open/floor/iron/dark/textured_large,
 /area/station/engineering/atmos)
@@ -95732,7 +95732,7 @@
 	},
 /obj/effect/turf_decal/siding/wood/corner,
 /obj/machinery/camera/autoname/directional/north{
-	dir = 9
+	dir = 6
 	},
 /turf/open/floor/carpet/red,
 /area/station/service/library)
@@ -117639,7 +117639,7 @@
 /obj/structure/flora/bush/flowers_br/style_random,
 /obj/machinery/airalarm/directional/north,
 /obj/machinery/camera/autoname/directional/north{
-	dir = 9;
+	dir = 6;
 	network = list("minisat")
 	},
 /turf/open/floor/grass,
@@ -123625,7 +123625,7 @@
 	dir = 4
 	},
 /obj/machinery/camera/autoname/directional/north{
-	dir = 9
+	dir = 6
 	},
 /turf/open/floor/iron/dark,
 /area/station/hallway/primary/port)
@@ -125611,7 +125611,7 @@
 /obj/structure/reagent_dispensers/water_cooler,
 /obj/structure/cable,
 /obj/machinery/camera/autoname/directional/north{
-	dir = 9;
+	dir = 6;
 	network = list("ss13","rd")
 	},
 /turf/open/floor/iron/white,
@@ -131264,7 +131264,7 @@
 	dir = 8
 	},
 /obj/machinery/camera/autoname/directional/north{
-	dir = 9;
+	dir = 6;
 	network = list("ss13","engine")
 	},
 /turf/open/floor/engine,
@@ -135135,7 +135135,7 @@
 /obj/machinery/airalarm/directional/north,
 /obj/machinery/camera/autoname/directional/north{
 	network = list("ss13","medbay");
-	dir = 9
+	dir = 6
 	},
 /obj/item/clothing/glasses/hud/health{
 	pixel_y = 3

@@ -534,7 +534,7 @@
 /obj/machinery/power/apc/auto_name/directional/west,
 /obj/structure/cable,
 /obj/machinery/camera/directional/west{
-	dir = 10
+	dir = 5
 	},
 /turf/open/floor/iron/dark/smooth_large,
 /area/station/engineering/break_room)
@@ -3786,7 +3786,7 @@
 /obj/effect/spawner/random/vending/colavend,
 /obj/effect/turf_decal/bot,
 /obj/machinery/camera/directional/west{
-	dir = 10
+	dir = 5
 	},
 /turf/open/floor/iron/smooth,
 /area/station/engineering/lobby)
@@ -5492,7 +5492,7 @@
 	},
 /obj/machinery/camera/directional/west{
 	c_tag = "Service - Hydroponics Front";
-	dir = 10;
+	dir = 5;
 	name = "hallway camera"
 	},
 /obj/effect/turf_decal/bot,
@@ -7136,7 +7136,7 @@
 	},
 /obj/structure/window/reinforced/spawner/directional/east,
 /obj/item/kirbyplants/photosynthetic,
-/obj/structure/sign/plaques/kiddie{
+/obj/structure/plaque/kiddie/developer{
 	pixel_x = -32
 	},
 /turf/open/floor/circuit/green,
@@ -9661,7 +9661,7 @@
 /obj/structure/closet/secure_closet/engineering_electrical,
 /obj/effect/turf_decal/bot,
 /obj/machinery/camera/directional/west{
-	dir = 10
+	dir = 5
 	},
 /turf/open/floor/iron/dark/smooth_large,
 /area/station/engineering/power_room)
@@ -10794,7 +10794,7 @@
 "dhd" = (
 /obj/machinery/camera/directional/north{
 	c_tag = "Atmospherics - Plasma Cell";
-	dir = 9;
+	dir = 6;
 	name = "atmospherics camera"
 	},
 /obj/effect/turf_decal/trimline/yellow/filled/line{
@@ -11046,7 +11046,7 @@
 	},
 /obj/machinery/power/emitter,
 /obj/machinery/camera/directional/west{
-	dir = 10
+	dir = 5
 	},
 /turf/open/floor/engine,
 /area/station/engineering/main)
@@ -16839,7 +16839,7 @@
 /obj/machinery/airalarm/directional/north,
 /obj/machinery/camera/directional/north{
 	c_tag = "Service - Service Hall";
-	dir = 9;
+	dir = 6;
 	name = "service camera"
 	},
 /obj/effect/turf_decal/trimline/brown/filled/line,
@@ -18978,7 +18978,7 @@
 /area/station/engineering/supermatter/room)
 "fvn" = (
 /obj/machinery/camera/directional/north{
-	dir = 9
+	dir = 6
 	},
 /obj/effect/turf_decal/stripes/red/box,
 /obj/structure/sign/delam_procedure/directional/east,
@@ -30202,7 +30202,7 @@
 	},
 /obj/machinery/camera/directional/north{
 	c_tag = "Library - Curator's Study";
-	dir = 9;
+	dir = 6;
 	name = "library camera"
 	},
 /obj/effect/turf_decal/bot_white,
@@ -47054,7 +47054,7 @@
 	},
 /obj/machinery/camera/directional/north{
 	c_tag = "Library - Fore";
-	dir = 9;
+	dir = 6;
 	name = "library camera"
 	},
 /obj/item/newspaper,
@@ -50213,7 +50213,7 @@
 	},
 /obj/machinery/light/warm/directional/north,
 /obj/structure/displaycase/trophy,
-/obj/structure/sign/plaques/kiddie/perfect_man{
+/obj/structure/plaque/kiddie/perfect_man{
 	pixel_y = 32
 	},
 /turf/open/floor/wood/large,
@@ -50292,7 +50292,7 @@
 	network = list("minisat");
 	start_active = 1
 	},
-/obj/structure/sign/plaques/kiddie{
+/obj/structure/plaque/kiddie/developer{
 	pixel_x = 32
 	},
 /turf/open/floor/circuit,
@@ -53430,7 +53430,7 @@
 	},
 /obj/machinery/camera/directional/north{
 	c_tag = "Science - Port";
-	dir = 9;
+	dir = 6;
 	name = "science camera";
 	network = list("ss13","rd")
 	},
@@ -58462,7 +58462,7 @@
 /area/station/hallway/secondary/exit/departure_lounge)
 "qhU" = (
 /obj/structure/table,
-/obj/item/food/cornchips/blue{
+/obj/item/food/chips/corn/blue{
 	pixel_x = 9;
 	pixel_y = 4
 	},
@@ -58474,7 +58474,7 @@
 /obj/effect/turf_decal/box/corners{
 	dir = 4
 	},
-/obj/item/food/cornchips/red{
+/obj/item/food/chips/corn/red{
 	pixel_x = 3;
 	pixel_y = 6
 	},
@@ -61833,7 +61833,7 @@
 /area/station/engineering/storage/tech)
 "rfD" = (
 /obj/machinery/camera/directional/north{
-	dir = 9
+	dir = 6
 	},
 /turf/open/floor/engine,
 /area/station/engineering/supermatter/engine)
@@ -62388,7 +62388,7 @@
 /obj/effect/turf_decal/tile/dark/fourcorners,
 /obj/machinery/camera/directional/north{
 	c_tag = "Service - Janitorial Closet";
-	dir = 9;
+	dir = 6;
 	name = "service camera"
 	},
 /obj/effect/turf_decal/trimline/green/filled/line{
@@ -69748,7 +69748,7 @@
 	dir = 5
 	},
 /obj/machinery/camera/directional/west{
-	dir = 10
+	dir = 5
 	},
 /turf/open/floor/iron/smooth,
 /area/station/engineering/main)
@@ -76053,7 +76053,7 @@
 /turf/open/floor/iron/smooth_large,
 /area/station/hallway/primary/aft)
 "uXH" = (
-/obj/structure/sign/plaques/kiddie/library{
+/obj/structure/plaque/kiddie/library{
 	pixel_x = 32
 	},
 /obj/structure/bed/dogbed{
@@ -83618,7 +83618,7 @@
 /obj/structure/window/reinforced/spawner/directional/south,
 /obj/structure/window/reinforced/spawner/directional/east,
 /obj/item/kirbyplants/photosynthetic,
-/obj/structure/sign/plaques/kiddie{
+/obj/structure/plaque/kiddie/developer{
 	pixel_x = -32
 	},
 /turf/open/floor/circuit/green,

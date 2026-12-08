@@ -2943,7 +2943,7 @@
 	dir = 9
 	},
 /obj/machinery/camera/emp_proof{
-	dir = 9;
+	dir = 6;
 	c_tag = "Secure - Telecomms Control Room"
 	},
 /obj/machinery/newscaster/directional/north,
@@ -3301,7 +3301,7 @@
 "auG" = (
 /obj/structure/sign/poster/official/safety_report/directional/north,
 /obj/machinery/camera{
-	dir = 9;
+	dir = 6;
 	network = list("ss13","Security");
 	c_tag = "Security - Equipment Room"
 	},
@@ -3342,7 +3342,7 @@
 	dir = 1
 	},
 /obj/machinery/camera{
-	dir = 9;
+	dir = 6;
 	network = list("ss13","Security");
 	c_tag = "Security - Main Office North"
 	},
@@ -4034,7 +4034,7 @@
 /obj/machinery/power/smes/engineering,
 /obj/structure/cable,
 /obj/machinery/camera/emp_proof{
-	dir = 10;
+	dir = 5;
 	network = list("ss13","engineering");
 	c_tag = "Engineering - SMES"
 	},
@@ -4042,7 +4042,7 @@
 /area/station/engineering/engine_smes)
 "aCy" = (
 /obj/machinery/camera{
-	dir = 10;
+	dir = 5;
 	c_tag = "Civilian - Radstorm Shelter"
 	},
 /turf/open/floor/iron/dark,
@@ -4120,7 +4120,7 @@
 	dir = 1
 	},
 /obj/machinery/camera/emp_proof{
-	dir = 9;
+	dir = 6;
 	network = list("ss13","engine","engineering");
 	c_tag = "Engineering - Engine Room North-East"
 	},
@@ -11598,7 +11598,7 @@
 /area/station/security/prison)
 "cRk" = (
 /obj/machinery/camera{
-	dir = 9;
+	dir = 6;
 	network = list("ss13","Security");
 	c_tag = "Security - Detective's Office"
 	},
@@ -16030,7 +16030,7 @@
 	dir = 8
 	},
 /obj/machinery/camera{
-	dir = 10;
+	dir = 5;
 	c_tag = "Hallway - Upper Right Command"
 	},
 /obj/machinery/newscaster/directional/west,
@@ -18328,7 +18328,7 @@
 	dir = 8
 	},
 /obj/machinery/camera{
-	dir = 10;
+	dir = 5;
 	c_tag = "Hallway - Engineering Entry West"
 	},
 /obj/structure/cable,
@@ -19614,7 +19614,7 @@
 	},
 /obj/structure/table,
 /obj/machinery/camera{
-	dir = 9;
+	dir = 6;
 	network = list("ss13","minisat");
 	c_tag = "Secure - AI Minisat Internal Power Access"
 	},
@@ -24681,7 +24681,7 @@
 	dir = 8
 	},
 /obj/machinery/camera{
-	dir = 10;
+	dir = 5;
 	c_tag = "Arrivals - Central Hall"
 	},
 /obj/machinery/vending/cigarette,
@@ -24947,7 +24947,7 @@
 /area/station/engineering/atmos)
 "hBJ" = (
 /obj/machinery/camera{
-	dir = 9;
+	dir = 6;
 	network = list("aicore");
 	c_tag = "Secure - AI Upper Ring South"
 	},
@@ -26618,7 +26618,7 @@
 /obj/structure/chair,
 /obj/machinery/airalarm/directional/north,
 /obj/machinery/camera{
-	dir = 10;
+	dir = 5;
 	network = list("ss13","Security");
 	c_tag = "Departures - Holding Wing"
 	},
@@ -26781,7 +26781,7 @@
 /obj/machinery/vending/cigarette,
 /obj/machinery/airalarm/directional/north,
 /obj/machinery/camera{
-	dir = 9;
+	dir = 6;
 	network = list("ss13","cargo");
 	c_tag = "Cargo - Mining Break Room"
 	},
@@ -26794,7 +26794,7 @@
 	dir = 1
 	},
 /obj/machinery/camera/emp_proof{
-	dir = 10;
+	dir = 5;
 	network = list("ss13","engine","engineering");
 	c_tag = "Engineering - Engine Room Airlock"
 	},
@@ -27844,7 +27844,7 @@
 "iEz" = (
 /obj/structure/lattice,
 /obj/machinery/camera/motion{
-	dir = 10;
+	dir = 5;
 	network = list("ss13","minisat");
 	c_tag = "Secure - AI Lower External East"
 	},
@@ -28584,7 +28584,7 @@
 	dir = 1
 	},
 /obj/machinery/camera{
-	dir = 9;
+	dir = 6;
 	c_tag = "Maintenance - East Tram Tunnel 3"
 	},
 /obj/effect/turf_decal/siding/thinplating,
@@ -29491,7 +29491,7 @@
 	dir = 9
 	},
 /obj/machinery/camera/emp_proof{
-	dir = 9;
+	dir = 6;
 	network = list("ss13","engineering");
 	c_tag = "Engineering - Lobby North"
 	},
@@ -31236,7 +31236,7 @@
 	},
 /obj/structure/extinguisher_cabinet/directional/west,
 /obj/machinery/camera/emp_proof{
-	dir = 10;
+	dir = 5;
 	network = list("ss13","engineering");
 	c_tag = "Engineering - Material Storage"
 	},
@@ -33023,7 +33023,7 @@
 "klI" = (
 /obj/effect/turf_decal/trimline/white/filled/line,
 /obj/machinery/camera{
-	dir = 10;
+	dir = 5;
 	c_tag = "Secure - Tech Secure Storage"
 	},
 /turf/open/floor/iron/dark,
@@ -33275,7 +33275,7 @@
 /area/station/science/lower)
 "kqY" = (
 /obj/machinery/camera{
-	dir = 10;
+	dir = 5;
 	c_tag = "Hallway - Port Tram Platform South-West"
 	},
 /obj/structure/extinguisher_cabinet/directional/west,
@@ -35505,7 +35505,7 @@
 	dir = 8
 	},
 /obj/machinery/camera{
-	dir = 10;
+	dir = 5;
 	network = list("ss13","minisat");
 	c_tag = "Secure - AI Antechamber East"
 	},
@@ -37839,7 +37839,7 @@
 "lNp" = (
 /obj/machinery/field/generator,
 /obj/machinery/camera/emp_proof{
-	dir = 9;
+	dir = 6;
 	network = list("ss13","engineering");
 	c_tag = "Engineering - Secure Storage"
 	},
@@ -40637,7 +40637,7 @@
 	dir = 1
 	},
 /obj/machinery/camera{
-	dir = 9;
+	dir = 6;
 	network = list("ss13","Security");
 	c_tag = "Security - Warden's Office"
 	},
@@ -42388,7 +42388,7 @@
 	pixel_y = 20
 	},
 /obj/machinery/camera{
-	dir = 9;
+	dir = 6;
 	network = list("ss13","minisat");
 	c_tag = "Secure - AI Antechamber South"
 	},
@@ -45216,7 +45216,7 @@
 /obj/effect/mapping_helpers/requests_console/ore_update,
 /obj/effect/mapping_helpers/requests_console/assistance,
 /obj/machinery/camera{
-	dir = 10;
+	dir = 5;
 	network = list("ss13","cargo");
 	c_tag = "Cargo - Quartermaster's Office"
 	},
@@ -46271,7 +46271,7 @@
 /obj/item/clothing/gloves/color/yellow,
 /obj/item/clothing/gloves/color/yellow,
 /obj/machinery/camera/emp_proof{
-	dir = 10;
+	dir = 5;
 	network = list("ss13","engineering");
 	c_tag = "Engineering - SMES Misc"
 	},
@@ -47234,7 +47234,7 @@
 	dir = 8
 	},
 /obj/machinery/camera/emp_proof{
-	dir = 10;
+	dir = 5;
 	network = list("ss13","engineering");
 	c_tag = "Engineering - Entry Airlock"
 	},
@@ -52188,7 +52188,7 @@
 /area/station/hallway/primary/tram/right)
 "qTI" = (
 /obj/machinery/camera/emp_proof{
-	dir = 10;
+	dir = 5;
 	network = list("ss13","engine","engineering");
 	c_tag = "Engineering - Emitter Room West"
 	},
@@ -52615,7 +52615,7 @@
 /obj/item/reagent_containers/syringe,
 /obj/structure/extinguisher_cabinet/directional/west,
 /obj/machinery/camera{
-	dir = 10;
+	dir = 5;
 	network = list("ss13","Security");
 	c_tag = "Security - Medical Center"
 	},
@@ -53498,7 +53498,7 @@
 	pixel_y = 32
 	},
 /obj/machinery/camera{
-	dir = 9;
+	dir = 6;
 	network = list("ss13","cargo");
 	c_tag = "Cargo - Main Office"
 	},
@@ -54764,7 +54764,7 @@
 /area/station/hallway/primary/tram/right)
 "rMp" = (
 /obj/machinery/camera{
-	dir = 9;
+	dir = 6;
 	network = list("ss13","Security","interrogation");
 	c_tag = "Security - Interrogation Main"
 	},
@@ -54821,7 +54821,7 @@
 	},
 /obj/structure/cable,
 /obj/machinery/camera{
-	dir = 9;
+	dir = 6;
 	network = list("ss13","Security");
 	c_tag = "Security - Pre-Trial Holding"
 	},
@@ -54968,7 +54968,7 @@
 	dir = 1
 	},
 /obj/machinery/camera{
-	dir = 9;
+	dir = 6;
 	c_tag = "Civilian - aux_base Construction"
 	},
 /turf/open/floor/iron,
@@ -56001,7 +56001,7 @@
 /obj/structure/table,
 /obj/machinery/status_display/ai/directional/south,
 /obj/machinery/camera{
-	dir = 10;
+	dir = 5;
 	network = list("ss13","minisat");
 	c_tag = "Secure - AI Minisat Entry"
 	},
@@ -56365,7 +56365,7 @@
 	dir = 8
 	},
 /obj/machinery/camera/emp_proof{
-	dir = 10;
+	dir = 5;
 	network = list("ss13","engineering");
 	c_tag = "Engineering - Main"
 	},
@@ -57775,7 +57775,7 @@
 /obj/effect/mapping_helpers/requests_console/supplies,
 /obj/effect/mapping_helpers/requests_console/assistance,
 /obj/machinery/camera{
-	dir = 9;
+	dir = 6;
 	network = list("ss13","Security");
 	c_tag = "Security - Head of Security's Office"
 	},
@@ -58873,7 +58873,7 @@
 /area/station/security/prison)
 "tgE" = (
 /obj/machinery/camera{
-	dir = 10;
+	dir = 5;
 	network = list("ss13","medbay");
 	c_tag = "Medical - Central North-West"
 	},
@@ -62509,7 +62509,7 @@
 /area/station/maintenance/department/cargo)
 "utc" = (
 /obj/machinery/camera{
-	dir = 9;
+	dir = 6;
 	c_tag = "Arrivals - North Docking Wing"
 	},
 /obj/structure/cable,
@@ -63590,7 +63590,7 @@
 	dir = 4
 	},
 /obj/machinery/camera{
-	dir = 10;
+	dir = 5;
 	network = list("aicore");
 	c_tag = "Secure - AI Upper Ring East"
 	},
@@ -66369,7 +66369,7 @@
 "vGk" = (
 /obj/structure/lattice,
 /obj/machinery/camera/motion{
-	dir = 9;
+	dir = 6;
 	network = list("ss13","minisat");
 	c_tag = "Secure - AI Lower External South"
 	},
@@ -67708,7 +67708,7 @@
 /area/station/commons/lounge)
 "wgL" = (
 /obj/machinery/camera{
-	dir = 9;
+	dir = 6;
 	c_tag = "Arrivals - South Docking Wing"
 	},
 /obj/structure/extinguisher_cabinet/directional/north,
@@ -68123,7 +68123,7 @@
 	dir = 4
 	},
 /obj/machinery/camera/emp_proof{
-	dir = 10;
+	dir = 5;
 	network = list("ss13","engineering");
 	c_tag = "Engineering - Chief Engineer's Office"
 	},
@@ -70195,7 +70195,7 @@
 /area/station/medical/treatment_center)
 "xdC" = (
 /obj/machinery/camera{
-	dir = 10;
+	dir = 5;
 	c_tag = "Secure - Gravity Generator"
 	},
 /obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
@@ -73461,7 +73461,7 @@
 /area/station/maintenance/tram/right)
 "ylt" = (
 /obj/machinery/camera/motion{
-	dir = 10;
+	dir = 5;
 	network = list("aicore");
 	c_tag = "Secure - AI Upper External East"
 	},

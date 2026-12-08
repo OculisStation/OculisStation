@@ -126,7 +126,7 @@
 /obj/item/clothing/gloves/color/yellow,
 /obj/item/clothing/gloves/color/yellow,
 /obj/machinery/camera/emp_proof{
-	dir = 10;
+	dir = 5;
 	network = list("ss13","engineering");
 	c_tag = "Engineering - SMES Misc"
 	},
