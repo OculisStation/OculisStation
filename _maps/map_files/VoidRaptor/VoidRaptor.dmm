@@ -533,9 +533,7 @@
 	},
 /obj/machinery/power/apc/auto_name/directional/west,
 /obj/structure/cable,
-/obj/machinery/camera/directional/west{
-	dir = 5
-	},
+/obj/machinery/camera/directional/west,
 /turf/open/floor/iron/dark/smooth_large,
 /area/station/engineering/break_room)
 "ahU" = (
@@ -3785,9 +3783,7 @@
 	},
 /obj/effect/spawner/random/vending/colavend,
 /obj/effect/turf_decal/bot,
-/obj/machinery/camera/directional/west{
-	dir = 5
-	},
+/obj/machinery/camera/directional/south,
 /turf/open/floor/iron/smooth,
 /area/station/engineering/lobby)
 "bbW" = (
@@ -5492,7 +5488,6 @@
 	},
 /obj/machinery/camera/directional/west{
 	c_tag = "Service - Hydroponics Front";
-	dir = 5;
 	name = "hallway camera"
 	},
 /obj/effect/turf_decal/bot,
@@ -9660,9 +9655,7 @@
 "cQH" = (
 /obj/structure/closet/secure_closet/engineering_electrical,
 /obj/effect/turf_decal/bot,
-/obj/machinery/camera/directional/west{
-	dir = 5
-	},
+/obj/machinery/camera/directional/west,
 /turf/open/floor/iron/dark/smooth_large,
 /area/station/engineering/power_room)
 "cQJ" = (
@@ -10794,7 +10787,6 @@
 "dhd" = (
 /obj/machinery/camera/directional/north{
 	c_tag = "Atmospherics - Plasma Cell";
-	dir = 6;
 	name = "atmospherics camera"
 	},
 /obj/effect/turf_decal/trimline/yellow/filled/line{
@@ -11045,9 +11037,7 @@
 	dir = 8
 	},
 /obj/machinery/power/emitter,
-/obj/machinery/camera/directional/west{
-	dir = 5
-	},
+/obj/machinery/camera/directional/west,
 /turf/open/floor/engine,
 /area/station/engineering/main)
 "dkU" = (
@@ -16839,7 +16829,6 @@
 /obj/machinery/airalarm/directional/north,
 /obj/machinery/camera/directional/north{
 	c_tag = "Service - Service Hall";
-	dir = 6;
 	name = "service camera"
 	},
 /obj/effect/turf_decal/trimline/brown/filled/line,
@@ -18977,9 +18966,7 @@
 /turf/open/floor/engine,
 /area/station/engineering/supermatter/room)
 "fvn" = (
-/obj/machinery/camera/directional/north{
-	dir = 6
-	},
+/obj/machinery/camera/directional/north,
 /obj/effect/turf_decal/stripes/red/box,
 /obj/structure/sign/delam_procedure/directional/east,
 /turf/open/floor/engine,
@@ -38448,6 +38435,7 @@
 /obj/machinery/atmospherics/components/binary/pump{
 	name = "Chamber Inject"
 	},
+/obj/machinery/camera/directional/north,
 /turf/open/floor/engine,
 /area/station/engineering/supermatter/engine)
 "kPR" = (
@@ -47054,7 +47042,6 @@
 	},
 /obj/machinery/camera/directional/north{
 	c_tag = "Library - Fore";
-	dir = 6;
 	name = "library camera"
 	},
 /obj/item/newspaper,
@@ -53430,7 +53417,6 @@
 	},
 /obj/machinery/camera/directional/north{
 	c_tag = "Science - Port";
-	dir = 6;
 	name = "science camera";
 	network = list("ss13","rd")
 	},
@@ -61831,12 +61817,6 @@
 	},
 /turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/engineering/storage/tech)
-"rfD" = (
-/obj/machinery/camera/directional/north{
-	dir = 6
-	},
-/turf/open/floor/engine,
-/area/station/engineering/supermatter/engine)
 "rfG" = (
 /obj/effect/turf_decal/trimline/green/filled/line{
 	dir = 4
@@ -62388,7 +62368,6 @@
 /obj/effect/turf_decal/tile/dark/fourcorners,
 /obj/machinery/camera/directional/north{
 	c_tag = "Service - Janitorial Closet";
-	dir = 6;
 	name = "service camera"
 	},
 /obj/effect/turf_decal/trimline/green/filled/line{
@@ -69747,9 +69726,7 @@
 /obj/machinery/atmospherics/pipe/smart/simple/orange/visible{
 	dir = 5
 	},
-/obj/machinery/camera/directional/west{
-	dir = 5
-	},
+/obj/machinery/camera/directional/south,
 /turf/open/floor/iron/smooth,
 /area/station/engineering/main)
 "tps" = (
@@ -121940,7 +121917,7 @@ tAS
 tym
 qin
 bZi
-rfD
+szl
 dAY
 mhx
 vUB
