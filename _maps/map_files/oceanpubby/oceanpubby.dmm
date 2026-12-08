@@ -5378,8 +5378,7 @@
 /obj/structure/curtain/cloth/fancy/mechanical{
 	icon_state = "bounty-open";
 	icon_type = "bounty";
-	id = "consultant";
-	name = "curtain"
+	id = "consultant"
 	},
 /turf/open/floor/grass,
 /area/station/command/heads_quarters/nt_rep)
@@ -17750,8 +17749,7 @@
 /obj/structure/curtain/cloth/fancy/mechanical{
 	icon_state = "bounty-open";
 	icon_type = "bounty";
-	id = "blueshield";
-	name = "curtain"
+	id = "blueshield"
 	},
 /turf/open/floor/plating,
 /area/station/command/heads_quarters/blueshield)
@@ -20721,8 +20719,7 @@
 /obj/structure/curtain/cloth/fancy/mechanical{
 	icon_state = "bounty-open";
 	icon_type = "bounty";
-	id = "Cell4Privacy";
-	name = "curtain"
+	id = "Cell4Privacy"
 	},
 /turf/open/floor/plating,
 /area/station/security/prison)
@@ -24923,8 +24920,7 @@
 /obj/structure/curtain/cloth/fancy/mechanical{
 	icon_state = "bounty-open";
 	icon_type = "bounty";
-	id = "Cell3Privacy";
-	name = "curtain"
+	id = "Cell3Privacy"
 	},
 /turf/open/floor/plating,
 /area/station/security/prison)
@@ -25349,7 +25345,6 @@
 	},
 /obj/machinery/camera/directional/north{
 	c_tag = "Library - Curator's Study";
-	dir = 6;
 	name = "library camera"
 	},
 /turf/open/floor/cult,
@@ -28395,8 +28390,7 @@
 	dir = 4
 	},
 /obj/structure/disposalpipe/sorting/mail/flip{
-	dir = 8;
-	name = "sorting disposal pipe"
+	dir = 8
 	},
 /obj/effect/mapping_helpers/mail_sorting/science/xenobiology,
 /turf/open/floor/plating,
@@ -34499,8 +34493,7 @@
 	dir = 4
 	},
 /obj/structure/disposalpipe/sorting/mail/flip{
-	dir = 8;
-	name = "sorting disposal pipe"
+	dir = 8
 	},
 /obj/effect/mapping_helpers/mail_sorting/science/research,
 /turf/open/floor/plating,
@@ -34572,7 +34565,6 @@
 /area/station/science/lab)
 "jeb" = (
 /obj/machinery/camera/autoname/directional/north{
-	dir = 6;
 	network = list("minisat");
 	c_tag = "AI Satellite Antechamber - North"
 	},
@@ -34885,8 +34877,7 @@
 /obj/structure/curtain/cloth/fancy/mechanical{
 	icon_state = "bounty-open";
 	icon_type = "bounty";
-	id = "consultant";
-	name = "curtain"
+	id = "consultant"
 	},
 /turf/open/floor/grass,
 /area/station/command/heads_quarters/nt_rep)
@@ -35874,8 +35865,7 @@
 	dir = 4
 	},
 /obj/structure/disposalpipe/sorting/mail/flip{
-	dir = 8;
-	name = "sorting disposal pipe"
+	dir = 8
 	},
 /obj/effect/mapping_helpers/mail_sorting/engineering/general,
 /turf/open/floor/iron,
@@ -37848,8 +37838,7 @@
 /obj/structure/curtain/cloth/fancy/mechanical{
 	icon_state = "bounty-open";
 	icon_type = "bounty";
-	id = "Cell2Privacy";
-	name = "curtain"
+	id = "Cell2Privacy"
 	},
 /obj/effect/spawner/structure/window/reinforced,
 /turf/open/floor/plating,
@@ -44215,8 +44204,7 @@
 	dir = 8
 	},
 /obj/structure/disposalpipe/sorting/mail/flip{
-	dir = 8;
-	name = "sorting disposal pipe"
+	dir = 8
 	},
 /obj/effect/mapping_helpers/mail_sorting/medbay/general,
 /turf/open/floor/iron/white,
@@ -44293,8 +44281,7 @@
 /obj/structure/curtain/cloth/fancy/mechanical{
 	icon_state = "bounty-open";
 	icon_type = "bounty";
-	id = "consultant";
-	name = "curtain"
+	id = "consultant"
 	},
 /turf/open/floor/grass,
 /area/station/command/heads_quarters/nt_rep)
@@ -44749,8 +44736,7 @@
 	},
 /obj/machinery/duct,
 /obj/structure/disposalpipe/sorting/mail/flip{
-	dir = 8;
-	name = "sorting disposal pipe"
+	dir = 8
 	},
 /obj/effect/mapping_helpers/mail_sorting/medbay/cmo_office,
 /turf/open/floor/iron/white,
@@ -50825,8 +50811,7 @@
 	},
 /obj/structure/chair/stool/bar/directional/north,
 /obj/structure/disposalpipe/sorting/mail/flip{
-	dir = 4;
-	name = "sorting disposal pipe"
+	dir = 4
 	},
 /obj/effect/mapping_helpers/mail_sorting/service/bar,
 /obj/effect/turf_decal/trimline/dark_red/line{
@@ -52574,8 +52559,7 @@
 /obj/structure/curtain/cloth/fancy/mechanical{
 	icon_state = "bounty-open";
 	icon_type = "bounty";
-	id = "Cell1Privacy";
-	name = "curtain"
+	id = "Cell1Privacy"
 	},
 /obj/effect/spawner/structure/window/reinforced,
 /turf/open/floor/plating,
@@ -60776,8 +60760,7 @@
 /obj/structure/cable,
 /obj/effect/mapping_helpers/mail_sorting/service/library,
 /obj/structure/disposalpipe/sorting/mail/flip{
-	dir = 2;
-	name = "sorting disposal pipe"
+	dir = 2
 	},
 /turf/open/floor/iron,
 /area/station/hallway/secondary/command)
@@ -64358,8 +64341,7 @@
 	dir = 4
 	},
 /obj/structure/disposalpipe/sorting/mail/flip{
-	dir = 8;
-	name = "sorting disposal pipe"
+	dir = 8
 	},
 /obj/effect/mapping_helpers/mail_sorting/science/ordnance,
 /turf/open/floor/iron/dark,
@@ -68378,8 +68360,7 @@
 	},
 /obj/structure/cable,
 /obj/structure/disposalpipe/sorting/mail/flip{
-	dir = 4;
-	name = "sorting disposal pipe"
+	dir = 4
 	},
 /obj/effect/mapping_helpers/mail_sorting/service/dormitories,
 /turf/open/floor/iron,
