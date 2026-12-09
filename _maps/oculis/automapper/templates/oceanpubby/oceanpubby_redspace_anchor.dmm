@@ -18,7 +18,7 @@
 "c" = (
 /turf/template_noop,
 /area/template_noop)
-"e" = (
+"d" = (
 /obj/effect/turf_decal/stripes/line{
 	dir = 1
 	},
@@ -35,7 +35,7 @@
 	pixel_x = -28
 	},
 /turf/open/floor/iron/dark,
-/area/template_noop)
+/area/station/engineering/storage/tech)
 "g" = (
 /obj/structure/cable,
 /obj/machinery/porta_turret/ai,
@@ -265,7 +265,7 @@ X
 (11,1,1) = {"
 c
 c
-e
+d
 c
 c
 c
