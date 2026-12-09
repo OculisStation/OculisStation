@@ -93,6 +93,15 @@
 	},
 /turf/open/floor/iron,
 /area/station/cargo/miningfoundry)
+"aah" = (
+/obj/effect/turf_decal/stripes/corner{
+	dir = 1
+	},
+/obj/effect/spawner/random/entertainment/arcade{
+	dir = 4
+	},
+/turf/open/floor/iron/dark,
+/area/station/engineering/storage/tech)
 "aai" = (
 /obj/structure/flora/bush/flowers_br/style_random,
 /obj/machinery/door/window/right/directional/north{
@@ -456,6 +465,24 @@
 	},
 /turf/open/floor/iron/white,
 /area/station/science/ordnance)
+"aaW" = (
+/obj/effect/turf_decal/stripes/line{
+	dir = 1
+	},
+/obj/structure/chair/office{
+	dir = 1
+	},
+/obj/structure/cable,
+/obj/effect/turf_decal/stripes/corner{
+	dir = 8
+	},
+/obj/machinery/turretid{
+	control_area = "/area/station/redspace_anchor";
+	name = "Redspace Anchor Turret Control";
+	pixel_x = -28
+	},
+/turf/open/floor/iron/dark,
+/area/station/engineering/storage/tech)
 "aaY" = (
 /obj/structure/table,
 /obj/structure/cable,
@@ -31969,16 +31996,6 @@
 "hQz" = (
 /turf/open/floor/plating,
 /area/station/tcommsat/computer)
-"hQU" = (
-/obj/structure/sign/warning/radiation/rad_area/directional/west,
-/obj/effect/turf_decal/stripes/corner{
-	dir = 1
-	},
-/obj/effect/spawner/random/entertainment/arcade{
-	dir = 4
-	},
-/turf/open/floor/iron/dark,
-/area/station/engineering/storage/tech)
 "hQW" = (
 /turf/open/misc/beach/coast/safe_planet{
 	dir = 9
@@ -63473,20 +63490,6 @@
 	},
 /turf/open/floor/wood/wood_5,
 /area/station/medical/psychology)
-"vsv" = (
-/obj/structure/sign/warning/radiation/rad_area/directional/west,
-/obj/effect/turf_decal/stripes/line{
-	dir = 1
-	},
-/obj/structure/chair/office{
-	dir = 1
-	},
-/obj/structure/cable,
-/obj/effect/turf_decal/stripes/corner{
-	dir = 8
-	},
-/turf/open/floor/iron/dark,
-/area/station/engineering/storage/tech)
 "vsJ" = (
 /obj/machinery/atmospherics/pipe/smart/simple/yellow/visible,
 /turf/open/floor/iron,
@@ -100444,9 +100447,9 @@ bsK
 bAg
 mGJ
 nNm
-vsv
+aaW
 bRL
-hQU
+aah
 bTt
 bUf
 bUN
