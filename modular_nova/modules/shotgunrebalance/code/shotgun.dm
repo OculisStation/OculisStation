@@ -151,7 +151,7 @@
 	// adjustments: +2.5 damage per pellet (4*8=32 pb damage), damage falloff taken to -0.1, exposed wound buffed +5 to 10
 	// pellets, but specialized for AP/embeds. not as good for raw damage but more for making people regret running
 	name = "shredder flechette"
-	damage = 5
+	damage = 2 // OCULIS EDIT, ORIGINAL: damage = 5
 	damage_falloff_tile = -0.1
 	speed = 1.35 // you can have above average projectile speed. as a treat
 	wound_bonus = 5
