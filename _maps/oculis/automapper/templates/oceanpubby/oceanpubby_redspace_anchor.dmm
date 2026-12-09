@@ -15,6 +15,27 @@
 /obj/machinery/airalarm/directional/north,
 /turf/open/floor/carpet/kinaris/black/whitetrim,
 /area/station/redspace_anchor)
+"c" = (
+/turf/template_noop,
+/area/template_noop)
+"d" = (
+/obj/effect/turf_decal/stripes/line{
+	dir = 1
+	},
+/obj/structure/chair/office{
+	dir = 1
+	},
+/obj/structure/cable,
+/obj/effect/turf_decal/stripes/corner{
+	dir = 8
+	},
+/obj/machinery/turretid{
+	control_area = "/area/station/redspace_anchor";
+	name = "Redspace Anchor Turret Control";
+	pixel_x = -28
+	},
+/turf/open/floor/iron/dark,
+/area/station/engineering/storage/tech)
 "g" = (
 /obj/structure/cable,
 /obj/machinery/porta_turret/ai,
@@ -240,4 +261,13 @@ D
 X
 X
 X
+"}
+(11,1,1) = {"
+c
+c
+d
+c
+c
+c
+c
 "}
