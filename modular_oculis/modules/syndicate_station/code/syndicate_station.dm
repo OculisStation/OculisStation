@@ -36,6 +36,10 @@
 	name = "SSS Octavia - Kitchen"
 	icon_state = "syndie-elite"
 
+/area/centcom/octavia/botany
+	name = "SSS Octavia - Botany"
+	icon_state = "syndie-elite"
+
 /area/centcom/octavia/bar
 	name = "SSS Octavia - Bar"
 	icon_state = "syndie-elite"
@@ -50,4 +54,16 @@
 
 /area/centcom/octavia/library
 	name = "SSS Octavia - Library"
+	icon_state = "syndie-elite"
+
+/area/centcom/octavia/janitorial
+	name = "SSS Octavia - Janitor's Office"
+	icon_state = "syndie-elite"
+
+/area/centcom/octavia/tool_storage
+	name = "SSS Octavia - Tool Storage"
+	icon_state = "syndie-elite"
+
+/area/centcom/octavia/redspace_anchor
+	name = "SSS Octavia - Redspace Anchor"
 	icon_state = "syndie-elite"
