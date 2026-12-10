@@ -21,6 +21,7 @@
 	name = "Hydroponics"
 	},
 /obj/machinery/door/firedoor,
+/obj/structure/cable,
 /turf/open/floor/iron/dark/smooth_large,
 /area/centcom/octavia)
 "as" = (
@@ -123,6 +124,7 @@
 /obj/effect/turf_decal/siding/thinplating_new/dark{
 	dir = 8
 	},
+/obj/structure/cable,
 /turf/open/floor/iron/smooth_large,
 /area/centcom/octavia/recreation_area)
 "cb" = (
@@ -154,6 +156,7 @@
 /obj/effect/turf_decal/siding/thinplating_new/dark{
 	dir = 6
 	},
+/obj/structure/cable,
 /turf/open/floor/iron/smooth_large,
 /area/centcom/octavia/recreation_area)
 "cq" = (
@@ -226,6 +229,7 @@
 	name = "Bar Backroom"
 	},
 /obj/machinery/door/firedoor,
+/obj/structure/cable,
 /turf/open/floor/iron/large,
 /area/centcom/octavia/bar)
 "dS" = (
@@ -300,6 +304,10 @@
 /obj/structure/bookcase/random/adult,
 /turf/open/floor/iron/dark/textured_large,
 /area/centcom/octavia/library)
+"eQ" = (
+/obj/structure/cable,
+/turf/open/floor/iron/white/diagonal,
+/area/centcom/octavia)
 "eX" = (
 /obj/effect/turf_decal/siding/thinplating{
 	dir = 6
@@ -421,6 +429,11 @@
 /obj/structure/transit_tube/crossing,
 /turf/open/space/basic,
 /area/space/nearstation)
+"hb" = (
+/obj/effect/turf_decal/tile/red/half,
+/obj/structure/cable,
+/turf/open/floor/iron/dark/textured_large,
+/area/centcom/octavia/briefing_room)
 "ho" = (
 /obj/machinery/light/warm/directional/north,
 /turf/open/floor/iron/dark/textured_large,
@@ -504,6 +517,7 @@
 "iN" = (
 /obj/machinery/door/airlock/multi_tile/public/glass,
 /obj/machinery/door/firedoor,
+/obj/structure/cable,
 /turf/open/floor/iron/dark/textured_large,
 /area/centcom/octavia/recreation_area)
 "iP" = (
@@ -518,6 +532,7 @@
 /obj/effect/turf_decal/siding/thinplating_new/dark{
 	dir = 10
 	},
+/obj/structure/cable,
 /turf/open/floor/iron/smooth_large,
 /area/centcom/octavia/recreation_area)
 "jB" = (
@@ -532,6 +547,7 @@
 /obj/effect/turf_decal/siding/thinplating_new/dark{
 	dir = 4
 	},
+/obj/structure/cable,
 /turf/open/floor/iron/smooth_large,
 /area/centcom/octavia/recreation_area)
 "ka" = (
@@ -627,6 +643,10 @@
 /obj/machinery/disposal/bin,
 /turf/open/floor/iron,
 /area/centcom/octavia/bar)
+"mu" = (
+/obj/structure/cable,
+/turf/open/floor/catwalk_floor/iron_smooth,
+/area/space)
 "mv" = (
 /obj/structure/cable,
 /obj/machinery/power/tracker,
@@ -703,6 +723,7 @@
 	dir = 6
 	},
 /obj/machinery/light/warm/directional/south,
+/obj/structure/cable,
 /turf/open/floor/iron/smooth_large,
 /area/centcom/octavia/recreation_area)
 "on" = (
@@ -717,7 +738,15 @@
 /area/centcom/octavia)
 "or" = (
 /obj/machinery/redspace_anchor,
+/obj/structure/cable,
 /turf/open/floor/circuit/red/off,
+/area/centcom/octavia)
+"os" = (
+/obj/effect/turf_decal/siding/thinplating_new/dark{
+	dir = 1
+	},
+/obj/structure/cable,
+/turf/open/floor/mineral/plastitanium,
 /area/centcom/octavia)
 "oF" = (
 /turf/closed/indestructible/syndicate,
@@ -998,6 +1027,7 @@
 	dir = 4
 	},
 /obj/machinery/door/firedoor,
+/obj/structure/cable,
 /turf/open/floor/iron/dark/textured_large,
 /area/centcom/octavia/kitchen)
 "tR" = (
@@ -1013,6 +1043,7 @@
 	name = "Redspace Anchor Turret Control";
 	pixel_y = -28
 	},
+/obj/structure/cable,
 /turf/open/floor/circuit/red,
 /area/centcom/octavia)
 "ug" = (
@@ -1030,6 +1061,7 @@
 /obj/effect/turf_decal/siding/dark{
 	dir = 1
 	},
+/obj/structure/cable,
 /turf/open/floor/iron/white/diagonal,
 /area/centcom/octavia)
 "uu" = (
@@ -1347,6 +1379,11 @@
 	},
 /turf/open/floor/iron/smooth_large,
 /area/centcom/octavia/recreation_area)
+"AC" = (
+/obj/effect/turf_decal/siding/thinplating_new/dark/corner,
+/obj/structure/cable,
+/turf/open/floor/iron/smooth_large,
+/area/centcom/octavia/recreation_area)
 "AL" = (
 /obj/structure/table/wood/fancy/black,
 /obj/item/book/bible/syndicate{
@@ -1395,6 +1432,14 @@
 	dir = 1
 	},
 /area/centcom/octavia)
+"Cm" = (
+/obj/effect/turf_decal/siding/dark/corner{
+	dir = 8
+	},
+/obj/effect/turf_decal/siding/dark/corner,
+/obj/structure/cable,
+/turf/open/floor/iron/white/diagonal,
+/area/centcom/octavia)
 "Cn" = (
 /turf/open/floor/iron/dark/brick_aligned_corner_vertical,
 /area/centcom/octavia)
@@ -1429,6 +1474,7 @@
 "CN" = (
 /obj/machinery/door/airlock/multi_tile/metal,
 /obj/machinery/door/firedoor,
+/obj/structure/cable,
 /turf/open/floor/iron/dark/textured_large,
 /area/centcom/octavia/briefing_room)
 "Dc" = (
@@ -1498,6 +1544,17 @@
 /turf/open/floor/iron/dark/brick_aligned_corner_vertical{
 	dir = 8
 	},
+/area/centcom/octavia)
+"EE" = (
+/obj/effect/turf_decal/siding/dark/corner{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/dark/corner{
+	dir = 1
+	},
+/obj/effect/turf_decal/siding/dark,
+/obj/structure/cable,
+/turf/open/floor/iron/white/diagonal,
 /area/centcom/octavia)
 "EN" = (
 /obj/structure/cable,
@@ -1572,6 +1629,10 @@
 /obj/machinery/holopad,
 /turf/open/floor/iron/smooth_large,
 /area/centcom/octavia/recreation_area)
+"Gs" = (
+/obj/structure/cable,
+/turf/open/floor/circuit/red/alt/anim,
+/area/centcom/octavia/briefing_room)
 "Gv" = (
 /obj/structure/cable/layer3,
 /obj/machinery/porta_turret/ai{
@@ -1614,6 +1675,7 @@
 	pixel_x = -16
 	},
 /obj/machinery/light/warm/directional/south,
+/obj/structure/cable,
 /turf/open/floor/iron/smooth_large,
 /area/centcom/octavia/recreation_area)
 "HW" = (
@@ -1645,6 +1707,16 @@
 "IN" = (
 /obj/structure/sign/flag/syndicate/directional/north,
 /turf/open/floor/mineral/plastitanium,
+/area/centcom/octavia)
+"IT" = (
+/obj/effect/turf_decal/siding/dark{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/dark{
+	dir = 8
+	},
+/obj/structure/cable,
+/turf/open/floor/iron/white/diagonal,
 /area/centcom/octavia)
 "IV" = (
 /obj/machinery/door/airlock/external/glass,
@@ -1735,6 +1807,7 @@
 /obj/effect/turf_decal/tile/red{
 	dir = 8
 	},
+/obj/structure/cable,
 /turf/open/floor/iron/dark/textured_large,
 /area/centcom/octavia/briefing_room)
 "KL" = (
@@ -1794,6 +1867,11 @@
 /obj/effect/turf_decal/weather/snow,
 /turf/open/floor/iron/kitchen_coldroom/freezerfloor,
 /area/centcom/octavia/kitchen)
+"LD" = (
+/obj/effect/turf_decal/syndicateemblem/bottom/right,
+/obj/structure/cable,
+/turf/open/floor/mineral/plastitanium/red,
+/area/centcom/octavia)
 "LE" = (
 /obj/structure/lattice/catwalk,
 /obj/structure/marker_beacon/burgundy{
@@ -1801,6 +1879,10 @@
 	},
 /turf/open/space/basic,
 /area/space/nearstation)
+"LL" = (
+/obj/structure/cable,
+/turf/open/floor/iron/kitchen,
+/area/centcom/octavia/kitchen)
 "LN" = (
 /obj/machinery/hydroponics/constructable,
 /obj/machinery/light/warm/directional/west,
@@ -1887,6 +1969,7 @@
 /area/centcom/octavia)
 "MR" = (
 /obj/effect/turf_decal/siding/thinplating_new/dark,
+/obj/structure/cable,
 /turf/open/floor/iron/smooth_large,
 /area/centcom/octavia/recreation_area)
 "Nj" = (
@@ -1930,6 +2013,7 @@
 /obj/machinery/computer/atmos_alert{
 	dir = 4
 	},
+/obj/structure/cable,
 /turf/open/floor/iron/dark/textured_large,
 /area/centcom/octavia/briefing_room)
 "OS" = (
@@ -2043,6 +2127,10 @@
 	},
 /turf/open/floor/mineral/gold,
 /area/centcom/octavia)
+"Qj" = (
+/obj/structure/cable,
+/turf/open/floor/circuit/red/alt/anim,
+/area/centcom/octavia)
 "Qk" = (
 /obj/machinery/light/warm/directional/east,
 /turf/open/floor/iron/dark/brick_aligned_corner_vertical{
@@ -2054,6 +2142,13 @@
 /obj/machinery/door/airlock/hatch,
 /turf/open/floor/engine,
 /area/centcom/octavia)
+"Qq" = (
+/obj/effect/turf_decal/siding/thinplating_new/dark{
+	dir = 1
+	},
+/obj/structure/cable,
+/turf/open/floor/iron/smooth_large,
+/area/centcom/octavia/recreation_area)
 "Qs" = (
 /obj/machinery/door/airlock/multi_tile/metal,
 /obj/effect/mapping_helpers/airlock/cyclelink_helper_multi{
@@ -2236,6 +2331,11 @@
 /obj/effect/turf_decal/siding/thinplating_new/dark/corner{
 	dir = 8
 	},
+/obj/structure/cable,
+/turf/open/floor/iron/smooth_large,
+/area/centcom/octavia/recreation_area)
+"TP" = (
+/obj/structure/cable,
 /turf/open/floor/iron/smooth_large,
 /area/centcom/octavia/recreation_area)
 "TQ" = (
@@ -2291,15 +2391,16 @@
 /obj/structure/transit_tube/horizontal,
 /turf/closed/indestructible/syndicate,
 /area/centcom/octavia)
+"VH" = (
+/obj/structure/cable,
+/turf/open/floor/iron/large,
+/area/centcom/octavia/bar)
 "VL" = (
 /obj/structure/chair/comfy/black{
 	dir = 8
 	},
 /turf/open/floor/mineral/plastitanium,
 /area/centcom/octavia/briefing_room)
-"VU" = (
-/turf/open/floor/catwalk_floor/iron_smooth,
-/area/space)
 "VV" = (
 /obj/machinery/door/airlock/vault,
 /obj/structure/cable,
@@ -10768,10 +10869,10 @@ oF
 oF
 oF
 oF
+Wz
+Wz
+Wz
 oF
-Wz
-Wz
-Wz
 oF
 oF
 oF
@@ -10919,12 +11020,12 @@ Wz
 Wz
 Wz
 Wz
-Wz
 oF
 JO
-VU
+mu
 wP
 oF
+Wz
 Wz
 Wz
 Wz
@@ -11071,12 +11172,12 @@ Wz
 Wz
 Wz
 Wz
-Wz
 oF
 JO
-VU
+mu
 wP
 oF
+Wz
 Wz
 Wz
 Wz
@@ -11223,12 +11324,12 @@ Wz
 Wz
 Wz
 Wz
-Wz
 oF
 JO
-VU
+mu
 wP
 oF
+Wz
 Wz
 Wz
 Wz
@@ -11376,10 +11477,10 @@ Sp
 Sp
 Sp
 Sp
-Sp
 PT
-ku
+jI
 Ci
+Sp
 Sp
 Sp
 Sp
@@ -11528,10 +11629,10 @@ aB
 aB
 aB
 aB
-aB
 ew
-ku
+jI
 Ds
+aB
 aB
 aB
 aB
@@ -12742,7 +12843,7 @@ Qz
 Qz
 js
 dO
-RE
+VH
 RE
 Ps
 Ky
@@ -12889,7 +12990,7 @@ oo
 gE
 WL
 ug
-Mf
+AC
 jU
 jU
 ol
@@ -13182,7 +13283,7 @@ oi
 ah
 qE
 qE
-qE
+Gs
 KG
 FG
 kd
@@ -13335,7 +13436,7 @@ fK
 fK
 fK
 mJ
-qE
+Gs
 mG
 kd
 Dc
@@ -13487,7 +13588,7 @@ Wk
 PU
 QK
 ax
-qE
+Gs
 aG
 Eu
 Dc
@@ -13639,16 +13740,16 @@ GE
 KZ
 Jf
 ax
-qE
-Mp
+Gs
+hb
 CN
-Dc
+vI
 jI
-Dc
+vI
 iN
-so
-ug
-ug
+Qq
+TP
+TP
 TG
 ca
 ca
@@ -13806,7 +13907,7 @@ Ag
 Ag
 cj
 tH
-Ei
+LL
 Ei
 BK
 Rw
@@ -14860,18 +14961,18 @@ ZW
 rm
 PB
 fa
-Ve
-oo
+LD
+os
 al
 us
-pK
-Lm
-Gd
-Gd
-Gd
-Gd
-Gd
-Sq
+eQ
+Cm
+IT
+IT
+IT
+IT
+IT
+EE
 Sp
 jI
 Sp
@@ -15028,9 +15129,9 @@ Sp
 jI
 Sp
 TQ
-ND
-ND
-ND
+gq
+gq
+gq
 tX
 Sp
 BW
@@ -15183,7 +15284,7 @@ Hr
 sE
 sE
 sE
-Hr
+Qj
 Sp
 BW
 BW
@@ -15335,7 +15436,7 @@ Hr
 YZ
 YZ
 YZ
-Hr
+Qj
 Sp
 BW
 BW
@@ -15487,7 +15588,7 @@ Hr
 YZ
 YZ
 or
-Hr
+Qj
 Sp
 BW
 BW
@@ -16241,7 +16342,7 @@ ez
 ez
 ez
 oP
-ku
+jI
 Gn
 ez
 ez
@@ -16393,7 +16494,7 @@ Sp
 Sp
 Sp
 PT
-ku
+jI
 Ci
 Sp
 Sp
@@ -16545,7 +16646,7 @@ Wz
 Wz
 oF
 JO
-VU
+mu
 wP
 oF
 Wz
@@ -16697,7 +16798,7 @@ Wz
 Wz
 oF
 JO
-VU
+mu
 wP
 oF
 Wz
@@ -16849,7 +16950,7 @@ Wz
 Wz
 oF
 JO
-VU
+mu
 wP
 oF
 Wz
