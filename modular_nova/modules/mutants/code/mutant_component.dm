@@ -153,7 +153,7 @@
 	timer_id = addtimer(CALLBACK(src, PROC_REF(regenerate)), revive_time, TIMER_STOPPABLE)
 
 /datum/component/mutant_infection/proc/regenerate()
-	if(!host.mind)
+	if(!host.mind && !host.last_mind && !host.key) // OCULIS EDIT, ORIGINAL: if(!host.mind)
 		var/list/candidates = SSpolling.poll_ghosts_for_target("Do you want to play as a mutant([host.name])?",
 		checked_target = host,
 		alert_pic = host,
@@ -164,7 +164,11 @@
 		var/client/C = pick_n_take(candidates)
 		host.PossessByPlayer(C.key)
 	else
-		host.grab_ghost()
+		// OCULIS EDIT ADDITION START
+		host.mind = host.last_mind
+		host.mind.transfer_to(host)
+		// OCULIS EDIT ADDITION END
+		host.grab_ghost(TRUE) // OCULIS EDIT, ORIGINAL: host.grab_ghost()
 	to_chat(host, span_notice("You feel an itching, both inside and \
 		outside as your tissues knit and reknit."))
 	playsound(host, 'sound/effects/magic/demon_consume.ogg', 50, TRUE)
