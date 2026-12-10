@@ -54,13 +54,6 @@
 /obj/item/hand_labeler,
 /turf/open/floor/wood,
 /area/awaymission/caves/academy)
-"ak" = (
-/obj/effect/rune/apocalypse{
-	pixel_x = -49;
-	pixel_y = 32
-	},
-/turf/open/floor/plating,
-/area/awaymission/caves/academy)
 "al" = (
 /turf/open/floor/iron/chapel{
 	dir = 1
@@ -11538,7 +11531,7 @@ cD
 cD
 jH
 jH
-ak
+jH
 jH
 jH
 jH

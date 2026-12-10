@@ -34,6 +34,8 @@
 	/// The base weight for the each quirk's mail goodies list to be selected is 5
 	/// then the item selected is determined by pick(selected_quirk.mail_goodies)
 	var/list/mail_goodies
+	/// Weight of this quirk's goodies in the mail selection process.
+	var/mail_weight = 5
 	/// max stat below which this quirk can process (if it has QUIRK_PROCESSES) and above which it stops.
 	/// If null, then it will process regardless of stat.
 	var/maximum_process_stat = HARD_CRIT
@@ -78,7 +80,7 @@
 	if((quirk_flags & QUIRK_HUMAN_ONLY) && !ishuman(new_holder))
 		CRASH("Human only quirk attempted to be added to non-human mob.")
 
-	if((quirk_flags & QUIRK_EXCLUDES_GHOSTROLES) && !(new_holder.mind.assigned_role.job_flags & JOB_CREW_MEMBER))
+	if((quirk_flags & QUIRK_EXCLUDES_GHOSTROLES) && !(new_holder.mind?.assigned_role?.job_flags & JOB_CREW_MEMBER))
 		CRASH("Blacklisted quirk attempted to be added to a ghostrole mob.")
 
 	if(new_holder.has_quirk(type))

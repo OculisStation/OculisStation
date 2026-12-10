@@ -18,11 +18,11 @@
 	brute_modifier = ASHWALKER_BRUTE_MODIFIER
 	burn_modifier = ASHWALKER_BURN_MODIFIER
 
-/obj/item/bodypart/leg/left/lizard/ashwalker
+/obj/item/bodypart/leg/left/lizard/digitigrade/ashwalker
 	brute_modifier = ASHWALKER_BRUTE_MODIFIER
 	burn_modifier = ASHWALKER_BURN_MODIFIER
 
-/obj/item/bodypart/leg/right/lizard/ashwalker
+/obj/item/bodypart/leg/right/lizard/digitigrade/ashwalker
 	brute_modifier = ASHWALKER_BRUTE_MODIFIER
 	burn_modifier = ASHWALKER_BURN_MODIFIER
 
