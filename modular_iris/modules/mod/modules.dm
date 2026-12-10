@@ -1,6 +1,9 @@
 
-/obj/item/mod/module/storage/holding/prebuilt/locked/proto_bluespace_storage
-	//Only the printable version is adjusted, as this used to be admin-only gear where I feel this restriction is less necessary.
+#define HOLDING_MODULE_PREVENT_DUPLICATE_CHECK 1
+#define HOLDING_MODULE_CHECK_CONFIRMED 2
+
+/obj/item/mod/module/storage/bluespace/proto
+	// Only the printable version is adjusted, as this used to be admin-only gear where I feel this restriction is less necessary.
 	name = "\improper MOD prototype bluespace storage module"
 	desc = "A storage system developed by Nanotrasen, these compartments employ \
 		miniaturized bluespace pockets for the ultimate in storage technology; regardless of the weight of objects put inside. \
@@ -15,6 +18,39 @@
 		/datum/material/diamond = SHEET_MATERIAL_AMOUNT * 1.5,
 		/datum/material/bluespace = SHEET_MATERIAL_AMOUNT * 1.5,
 		)
+	/// List used to handle bag of holding bomb checks during installation
+	var/list/possible_bag_bombs = list()
+
+/obj/item/mod/module/storage/bluespace/proto/Initialize(mapload)
+	. = ..()
+	ADD_TRAIT(src, TRAIT_BLUESPACE_INTERFERENCE, INNATE_TRAIT)
+	RegisterSignal(src, COMSIG_MODULE_TRY_INSTALL, PROC_REF(try_install))
+
+/obj/item/mod/module/storage/bluespace/proto/proc/try_install(_source, obj/item/mod/control/suit, mob/user)
+	SIGNAL_HANDLER
+	if(possible_bag_bombs[suit] == HOLDING_MODULE_PREVENT_DUPLICATE_CHECK)
+		return MOD_ABORT_INSTALL
+	var/datum/storage/bag_of_holding/other_bag
+	for(var/atom/nested_loc in get_nested_locs(suit))
+		if(istype(nested_loc.atom_storage, /datum/storage/bag_of_holding))
+			other_bag = nested_loc.atom_storage
+			break
+	if(other_bag)
+		if(possible_bag_bombs[suit] == HOLDING_MODULE_CHECK_CONFIRMED)
+			other_bag.create_rift(src, user)
+		else
+			INVOKE_ASYNC(src, PROC_REF(recursive_installation), other_bag, suit, user)
+		return MOD_ABORT_INSTALL
+
+/obj/item/mod/module/storage/bluespace/proto/proc/recursive_installation(datum/storage/bag_of_holding/bag_storage, obj/item/mod/control/suit, mob/user)
+	possible_bag_bombs[suit] = HOLDING_MODULE_PREVENT_DUPLICATE_CHECK
+	if(bag_storage.confirm_recursive_insertion(src, user) && !QDELETED(suit) && user.is_holding(src) && suit.IsReachableBy(user))
+		possible_bag_bombs[suit] = HOLDING_MODULE_CHECK_CONFIRMED
+		suit.install(src, user)
+	possible_bag_bombs -= suit
+
+#undef HOLDING_MODULE_PREVENT_DUPLICATE_CHECK
+#undef HOLDING_MODULE_CHECK_CONFIRMED
 
 /datum/storage/bag_of_holding/mod_proto_bs_storage
 	max_total_storage = 30

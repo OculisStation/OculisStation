@@ -25,7 +25,7 @@
 		/datum/material/bluespace = SHEET_MATERIAL_AMOUNT * 1.5,
 		)
 
-	build_path = /obj/item/mod/module/storage/holding/prebuilt/locked/proto_bluespace_storage
+	build_path = /obj/item/mod/module/storage/bluespace/proto
 
 /datum/design/module/energy_shield_nanotrasen
 	name = "Energy Shield Module"
