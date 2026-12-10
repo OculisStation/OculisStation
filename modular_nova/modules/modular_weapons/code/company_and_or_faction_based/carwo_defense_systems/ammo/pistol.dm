@@ -21,8 +21,7 @@
 
 /obj/projectile/bullet/c35sol
 	name = ".35 Sol Short bullet"
-	damage = 16
-
+	damage = 28 // OCULIS EDIT, ORIGINAL: damage = 16
 	wound_bonus = 5 // Normal bullets are 20
 	exposed_wound_bonus = 10
 
@@ -103,7 +102,7 @@
 
 /obj/projectile/bullet/c35sol/ripper
 	name = ".35 Sol ripper bullet"
-	damage = 10
+	damage = 20 // OCULIS EDIT, ORIGINAL: damage = 10
 
 	weak_against_armour = TRUE
 
