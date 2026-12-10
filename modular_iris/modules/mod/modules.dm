@@ -10,7 +10,6 @@
 		Unfortunately, these prototypes suffer from similar drawbacks as regular bag of holding storage, \
 		including <b>tearing catastrophic rifts in reality</b> when nested inside bluespace pockets produced through similar means."
 	icon_state = "storage_bluespace"
-	complexity = 3
 	storage_type = /datum/storage/bag_of_holding/mod_proto_bs_storage
 	custom_materials = list(
 		/datum/material/uranium = SHEET_MATERIAL_AMOUNT * 2.5,
