@@ -83,6 +83,17 @@
 			owner.balloon_alert(owner, "[last_target] is too far away!")
 			return
 
+		//Here because, say, someone picked up a psyshielding item since your last message.
+		if(last_target.can_block_magic(antimagic_flags, charge_cost = 0) || HAS_TRAIT(last_target, TRAIT_PSIONIC_DAMPENER))
+			owner.balloon_alert(owner, "something blocks your thoughts!")
+			to_chat(owner, span_warning("Your mind encounters impassable resistance: the thought was blocked!"))
+			owner.visible_message(
+				span_warning("[owner]'s attention locks onto [last_target]."),
+				ignored_mobs = owner,
+			)
+			StartCooldown()
+			return
+
 		blocked = TRUE
 
 		message = autopunct_bare(capitalize(tgui_input_text(owner, "What do you wish to whisper to [last_target]?", "[src]", null, max_length = MAX_MESSAGE_LEN, multiline = TRUE)))
