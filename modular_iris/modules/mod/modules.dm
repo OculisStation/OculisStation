@@ -1,10 +1,14 @@
 
-/obj/item/mod/module/storage/bluespace/nerfed
-	//Only the printable version is adjusted as this used to be admin-only gear where I feel this restriction is less necessary.
-	desc = parent_type::desc + " Unfortunately, they suffer from the same drawbacks as their standalone counterparts, \
+/obj/item/mod/module/storage/holding/prebuilt/locked/proto_bluespace_storage
+	//Only the printable version is adjusted, as this used to be admin-only gear where I feel this restriction is less necessary.
+	name = "\improper MOD prototype bluespace storage module"
+	desc = "A storage system developed by Nanotrasen, these compartments employ \
+		miniaturized bluespace pockets for the ultimate in storage technology; regardless of the weight of objects put inside. \
+		Unfortunately, these prototypes suffer from similar drawbacks as regular bag of holding storage, \
 		including <b>tearing catastrophic rifts in reality</b> when nested inside bluespace pockets produced through similar means."
 	icon_state = "storage_bluespace"
-	storage_type = /datum/storage/bag_of_holding/mod_bs_nerfed
+	complexity = 3
+	storage_type = /datum/storage/bag_of_holding/mod_proto_bs_storage
 	custom_materials = list(
 		/datum/material/uranium = SHEET_MATERIAL_AMOUNT * 2.5,
 		/datum/material/gold = SHEET_MATERIAL_AMOUNT * 1.5,
@@ -12,11 +16,7 @@
 		/datum/material/bluespace = SHEET_MATERIAL_AMOUNT * 1.5,
 		)
 
-/obj/item/mod/module/storage/bluespace/nerfed/Initialize(mapload)
-	. = ..()
-	ADD_TRAIT(src, TRAIT_BLUESPACE_INTERFERENCE, INNATE_TRAIT)
-
-/datum/storage/bag_of_holding/mod_bs_nerfed
+/datum/storage/bag_of_holding/mod_proto_bs_storage
 	max_total_storage = 30
 	max_slots = 25
 
