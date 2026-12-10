@@ -409,7 +409,6 @@ GLOBAL_DATUM_INIT(crewmonitor, /datum/crewmonitor, new)
 			"ijob" = UNKNOWN_JOB_ID,
 		)
 
-		entry["icon"] = "question" // OCULIS EDIT ADDITION
 		// ID and id-related data
 		var/obj/item/card/id/id_card = tracked_living_mob.get_idcard(hand_first = FALSE)
 
@@ -419,19 +418,10 @@ GLOBAL_DATUM_INIT(crewmonitor, /datum/crewmonitor, new)
 			continue
 		// NOVA EDIT ADDITION END
 		entry["name"] = id_card?.registered_name || "Unknown"
-		entry["assignment"] = id_card?.assignment
+		entry["assignment"] = id_card?.get_trim_assignment() // OCULIS EDIT, ORIGINAL: entry["assignment"] = id_card?.assignment
 		entry["ijob"] = isnum(priority_level) ? priority_level : UNKNOWN_JOB_ID // actually jobs[id_card.get_trim_assignment()] ?? UNKNOWN_JOB_ID
 
-		// OCULIS EDIT ADDITION START
-		var/datum/job/id_job = id_card?.trim?.find_job()
-		entry["icon"] = id_job?.tgui_icon || "question"
-
-		// If sensors are above living tracking, set DNR state
-		if (sensor_mode >= SENSOR_LIVING)
-			entry["is_dnr"] = tracked_human.get_dnr()
-		// OCULIS EDIT ADDITION END
-
-		var/datum/job/related_job = !HAS_TRAIT(tracked_living_mob, TRAIT_UNKNOWN_APPEARANCE) && SSjob.get_job(id_card?.assignment) || SSjob.get_job_type(/datum/job/unassigned)
+		var/datum/job/related_job = !HAS_TRAIT(tracked_living_mob, TRAIT_UNKNOWN_APPEARANCE) && SSjob.get_job(id_card?.get_trim_assignment()) || SSjob.get_job_type(/datum/job/unassigned) // OCULIS EDIT, ORIGINAL: var/datum/job/related_job = !HAS_TRAIT(tracked_living_mob, TRAIT_UNKNOWN_APPEARANCE) && SSjob.get_job(id_card?.assignment) || SSjob.get_job_type(/datum/job/unassigned)
 		var/static/alist/cached_base64_icons = alist()
 		cached_base64_icons[related_job.type] ||= icon2base64(get_job_hud_icon(related_job))
 		entry["sechud_icon"] = cached_base64_icons[related_job.type]
