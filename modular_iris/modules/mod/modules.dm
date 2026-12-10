@@ -1,7 +1,10 @@
 
 /obj/item/mod/module/storage/bluespace/nerfed
+	//Only the printable version is adjusted as this used to be admin-only gear where I feel this restriction is less necessary.
+	desc = parent_type::desc + " Unfortunately, they suffer from the same drawbacks as their standalone counterparts, \
+		including <b>tearing catastrophic rifts in reality</b> when nested inside bluespace pockets produced through similar means."
 	icon_state = "storage_bluespace"
-	storage_type = /datum/storage/mod_storage/bs_nerfed
+	storage_type = /datum/storage/bag_of_holding/mod_bs_nerfed
 	custom_materials = list(
 		/datum/material/uranium = SHEET_MATERIAL_AMOUNT * 2.5,
 		/datum/material/gold = SHEET_MATERIAL_AMOUNT * 1.5,
@@ -9,11 +12,13 @@
 		/datum/material/bluespace = SHEET_MATERIAL_AMOUNT * 1.5,
 		)
 
-/datum/storage/mod_storage/bs_nerfed
-	max_specific_storage = WEIGHT_CLASS_GIGANTIC
+/obj/item/mod/module/storage/bluespace/nerfed/Initialize(mapload)
+	. = ..()
+	ADD_TRAIT(src, TRAIT_BLUESPACE_INTERFERENCE, INNATE_TRAIT)
+
+/datum/storage/bag_of_holding/mod_bs_nerfed
 	max_total_storage = 30
 	max_slots = 25
-	allow_big_nesting = TRUE
 
 // Same as the Syndie version, but with has higher power drain, complexity and takes longer to charge. Also can't be used with armor modules.
 /obj/item/mod/module/energy_shield/nanotrasen
