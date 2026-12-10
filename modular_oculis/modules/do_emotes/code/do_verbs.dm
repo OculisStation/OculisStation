@@ -54,10 +54,12 @@ GAME_VERB(/mob, do_verb, "Do", "IC")
 		return FALSE
 
 	if(!params)
+		user.client.start_thinking()
 		message = tgui_input_text(user, "Write your do emote.", "Do Emote", null, max_length = MAX_MESSAGE_LEN, multiline = TRUE)
 	else
 		message = params
 
+	user.client.stop_thinking()
 	if(!message)
 		return
 
@@ -65,7 +67,7 @@ GAME_VERB(/mob, do_verb, "Do", "IC")
 		return
 
 	var/name_stub = " (<b>[user]</b>)"
-	message = trim(copytext_char(message, 1, (MAX_MESSAGE_LEN - length(name_stub))))
+	message = STRIP_HTML_FULL(message, (MAX_MESSAGE_LEN - length(name_stub)))
 	var/message_with_name = message + name_stub
 
 	user.log_message(message, LOG_EMOTE)

@@ -17,13 +17,17 @@
 	natural_spawn = FALSE
 	factual = FALSE
 
-/datum/sprite_accessory/head_accessory/is_hidden(mob/living/carbon/human/owner, datum/bodypart_overlay/mutant/bodypart_overlay)
-	var/obj/item/clothing/head/worn_head = owner.head
-	var/obj/item/clothing/mask/worn_mask = owner.wear_mask
-	if((worn_head?.flags_inv & HIDEHAIR || worn_mask?.flags_inv & HIDEHAIR) \
-		&& !(worn_mask && worn_mask.flags_inv & SHOWSPRITEEARS))
+/datum/sprite_accessory/head_accessory/is_hidden(mob/living/carbon/human/wearer, datum/bodypart_overlay/mutant/bodypart_overlay)
+	. = ..()
+	if(.)
+		return
+
+	if(wearer.obscured_slots & HIDEHAIR)
+		if(istype(wearer.head, /obj/item/clothing/head/mod))
+			return FALSE // i'm so sorry, this is still required
+		if(wearer.obscured_slots & SHOWSPRITEEARS)
+			return FALSE
 		return TRUE
-	return FALSE
 
 /datum/sprite_accessory/head_accessory/sylveon_bow
 	name = "Sylveon Bow"
@@ -60,6 +64,8 @@
 	name = "Moogle Pom (Large, Back)"
 	icon_state = "mpom3alt"
 
+// OCULIS EDIT REMOVAL START - relocated these to modular_oculis/modules/customization/modules/halos/sprite_accessories/halos.dm
+/*
 /datum/sprite_accessory/head_accessory/halo
 	icon = 'modular_nova/master_files/icons/mob/sprite_accessory/halo.dmi'
 	color_src = USE_ONE_COLOR
@@ -83,3 +89,5 @@
 /datum/sprite_accessory/head_accessory/halo/halo_double/no_animation
 	name = "Double Halo (Static)"
 	icon_state = "halo_double_static"
+*/
+// OCULIS EDIT REMOVAL END

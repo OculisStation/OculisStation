@@ -1,8 +1,8 @@
-// SolGov shotgun (this was gonna be in a proprietary shotgun shell type outside of 12ga at some point, wild right?)
+// SolFed shotgun (this was gonna be in a proprietary shotgun shell type outside of 12ga at some point, wild right?)
 
 /obj/item/gun/ballistic/shotgun/riot/sol
 	name = "\improper M64 Shotgun"
-	desc = "A robust twelve-gauge shotgun with an eight-shell, top-mounted magazine tube. Made for and used by SolGov's various military and police forces."
+	desc = "A robust twelve-gauge shotgun with an eight-shell, top-mounted magazine tube. Made for and used by SolFed's various military and police forces."
 
 	icon = 'modular_nova/modules/modular_weapons/icons/obj/company_and_or_faction_based/carwo_defense_systems/guns48x.dmi'
 	icon_state = "renoster"
@@ -58,17 +58,17 @@
 
 	. = ..()
 
-/obj/item/gun/ballistic/shotgun/riot/sol/sawoff(mob/user, obj/item/saw, handle_modifications)
+/obj/item/gun/ballistic/shotgun/riot/sol/do_sawoff()
 	. = ..()
-	if(.)
-		var/datum/component/seclite_attachable/light = GetComponent(/datum/component/seclite_attachable)
+	var/datum/component/seclite_attachable/light = GetComponent(/datum/component/seclite_attachable)
+	if(light)
 		light.overlay_x = 16
 		light.update_light()
-		magazine.max_ammo = 4 // capacity drops to 4+1 because Where's The Rest Of The Magazine, Bro
-		lefthand_file = 'modular_nova/modules/modular_weapons/icons/mob/company_and_or_faction_based/carwo_defense_systems/guns_lefthand.dmi'
-		righthand_file = 'modular_nova/modules/modular_weapons/icons/mob/company_and_or_faction_based/carwo_defense_systems/guns_righthand.dmi'
-		inhand_icon_state = "renoster_sawed"
-		weapon_weight = WEAPON_MEDIUM // compare/contrast the bobr shotgun revolver - +1 capacity, less accuracy, equal recoil, pump-action
+	magazine.max_ammo = 4 // capacity drops to 4+1 because Where's The Rest Of The Magazine, Bro
+	lefthand_file = 'modular_nova/modules/modular_weapons/icons/mob/company_and_or_faction_based/carwo_defense_systems/guns_lefthand.dmi'
+	righthand_file = 'modular_nova/modules/modular_weapons/icons/mob/company_and_or_faction_based/carwo_defense_systems/guns_righthand.dmi'
+	inhand_icon_state = "renoster_sawed"
+	weapon_weight = WEAPON_MEDIUM // compare/contrast the bobr shotgun revolver - +1 capacity, less accuracy, equal recoil, pump-action
 
 /obj/item/ammo_box/magazine/internal/shot/sol
 	ammo_type = /obj/item/ammo_casing/shotgun/rubbershot

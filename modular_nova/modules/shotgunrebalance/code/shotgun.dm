@@ -47,14 +47,14 @@
 /obj/item/ammo_casing/shotgun/incendiary
 	desc = "A 12 gauge shotgun slug coated with incendiary material.\
 		<br><br>\
-		<i>INCENDIARY: Sets targets aflame. Leaves a flaming trail when shot.</i>"
+		<i>INCENDIARY: Sets targets aflame. Bursts into flames on impact.</i>"
 	ammo_categories = AMMO_CLASS_NICHE
 	custom_materials = list(/datum/material/iron = SHEET_MATERIAL_AMOUNT)
 
-/obj/item/ammo_casing/shotgun/incendiary/no_trail
-	desc = "A 12 gauge shotgun slug coated with incendiary material.\
+/obj/item/ammo_casing/shotgun/incendiary/milspec
+	desc = "A hot-loaded 12 gauge milspec shotgun slug coated with incendiary material.\
 		<br><br>\
-		<i>PRECISION INCENDIARY: Sets targets aflame. Does not leave a flaming trail when shot.</i>"
+		<i>MILSPEC INCENDIARY: Sets targets aflame. Bursts into flames on impact.</i>"
 
 /obj/item/ammo_casing/shotgun/dragonsbreath
 	can_be_printed = FALSE // techshell. assumed intended balance being a pain to assemble
@@ -197,7 +197,7 @@
 // everything beyond this point is nova content
 /obj/item/ammo_casing/shotgun/magnum
 	name = "magnum blockshot shell"
-	desc = "A 12 gauge shell that fires fewer, larger pellets than buckshot. A favorite of SolGov anti-piracy enforcers, \
+	desc = "A 12 gauge shell that fires fewer, larger pellets than buckshot. A favorite of SolFed anti-piracy enforcers, \
 		especially against the likes of vox."
 	icon_state = "magshell"
 	projectile_type = /obj/projectile/bullet/pellet/shotgun_buckshot/magnum
@@ -380,7 +380,7 @@
 	ricochet_chance = 0
 	jitter = 1 SECONDS
 	eyeblur = 1 SECONDS
-	hitsound = SFX_CLOWN_STEP
+	hitsound = /datum/sound_effect/clown_step
 	range = 4
 	icon_state = "guardian"
 

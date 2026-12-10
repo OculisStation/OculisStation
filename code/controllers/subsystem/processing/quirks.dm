@@ -69,6 +69,7 @@ GLOBAL_LIST_INIT_TYPED(quirk_blacklist, /list/datum/quirk, list(
 	//IRIS EDIT ADDITION END
 	//OCULIS EDIT ADDITION START
 	list(/datum/quirk/affluent, /datum/quirk/indebted),
+	list(/datum/quirk/multiple_arms, /datum/quirk/handedness),
 	//OCULIS EDIT ADDITION END
 ))
 
@@ -246,9 +247,6 @@ PROCESSING_SUBSYSTEM_DEF(quirks)
 	for (var/quirk_name in quirks)
 		var/datum/quirk/quirk = all_quirks[quirk_name]
 		if (isnull(quirk))
-			continue
-
-		if ((initial(quirk.quirk_flags) & QUIRK_MOODLET_BASED) && CONFIG_GET(flag/disable_human_mood))
 			continue
 
 		var/blacklisted = FALSE

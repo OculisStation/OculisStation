@@ -102,7 +102,6 @@
 		/datum/design/hyperwave_filter,
 		/datum/design/subspace_transmitter,
 		/datum/design/subspace_treatment,
-		/datum/design/board/traffic,  // OCULIS EDIT ADDITION, NTSL - The board to actually program in NTSL
 	)
 	research_costs = list(TECHWEB_POINT_TYPE_GENERIC = TECHWEB_TIER_5_POINTS)
 
@@ -160,6 +159,7 @@
 	unlocked_designs = list(
 		/datum/design/board/apc_control,
 		/datum/design/board/powermonitor,
+		/datum/design/board/plankman,
 		/datum/design/board/smes,
 		/datum/design/board/smesbank,
 		/datum/design/board/power_connector,

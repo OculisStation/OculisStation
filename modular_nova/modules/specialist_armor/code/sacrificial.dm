@@ -31,6 +31,7 @@
 	. = ..()
 
 	AddComponent(/datum/component/clothing_damaged_by_bullets)
+	AddElement(/datum/element/manufacturer_examine, COMPANY_SOLFED) // OCULIS EDIT ADDITION
 
 /obj/item/clothing/suit/armor/sf_sacrificial/examine_more(mob/user)
 	. = ..()
@@ -68,6 +69,7 @@
 	. = ..()
 
 	AddComponent(/datum/component/clothing_damaged_by_bullets)
+	AddElement(/datum/element/manufacturer_examine, COMPANY_SOLFED) // OCULIS EDIT ADDITION
 
 /obj/item/clothing/head/helmet/sf_sacrificial/item_interaction(mob/living/user, obj/item/tool, list/modifiers)
 	. = ..()
@@ -114,7 +116,7 @@
 	flags_cover = initial(flags_cover)
 
 	if(break_it)
-		playsound(src, SFX_SHATTER, 70, TRUE)
+		playsound(src, /datum/sound_effect/shatter, 70, TRUE)
 		new /obj/effect/decal/cleanable/glass(drop_location(src))
 		qdel(face_shield)
 		face_shield = null // just to be safe

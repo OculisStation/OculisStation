@@ -154,7 +154,7 @@
 
 /obj/machinery/door/poddoor/crowbar_act(mob/living/user, obj/item/tool)
 	if(machine_stat & NOPOWER)
-		open(TRUE)
+		open(TRUE, user)
 		return ITEM_INTERACT_SUCCESS
 	if (density)
 		balloon_alert(user, "open the door first!")
@@ -269,11 +269,17 @@
 			time_to_open = 15 SECONDS
 
 		if(do_after(user, time_to_open, src))
-			if(density && !open(TRUE)) //The airlock is still closed, but something prevented it opening. (Another player noticed and bolted/welded the airlock in time!)
+			if(density && !open(TRUE, user)) //The airlock is still closed, but something prevented it opening. (Another player noticed and bolted/welded the airlock in time!)
 				to_chat(user, span_warning("Despite your efforts, [src] managed to resist your attempts to open it!"))
 
 	else
 		return ..()
+
+// OCULIS EDIT ADDITION START
+/obj/machinery/door/poddoor/interact(mob/user)
+	if(isAI(user) || iscyborg(user))
+		try_to_activate_door(user, access_bypass = TRUE, bumped = TRUE)
+// OCULIS EDIT ADDITION END
 
 /obj/machinery/door/poddoor/preopen
 	icon_state = "open"

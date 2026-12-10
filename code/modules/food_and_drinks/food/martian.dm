@@ -514,7 +514,7 @@
 
 /obj/item/food/little_shiro_sandwich
 	name = "\improper Little Shiro sandwich"
-	desc = "A classic Martian sandwich, named for the first president of SolGov to come from Mars. It features fried eggs, bulgogi beef, a kimchi salad, and a healthy topping of mozzarella cheese." //IRIS EDIT
+	desc = "A classic Martian sandwich, named for the first president of SolFed to come from Mars. It features fried eggs, bulgogi beef, a kimchi salad, and a healthy topping of mozzarella cheese." // OCULIS EDIT, ORIGINAL: desc = "A classic Martian sandwich, named for the first president of SolGov to come from Mars. It features fried eggs, bulgogi beef, a kimchi salad, and a healthy topping of mozzarella cheese."
 	icon = 'icons/obj/food/martian.dmi'
 	icon_state = "marte_cubano_sandwich"
 	food_reagents = list(
@@ -1139,7 +1139,7 @@
 		/datum/reagent/consumable/sugar = 4,
 	)
 	tastes = list("cookie" = 1, "butter" = 1)
-	foodtypes = DAIRY | GRAIN | PINEAPPLE //it's funny
+	foodtypes = DAIRY | GRAIN | SUGAR // OCULIS EDIT, ORIGINAL: foodtypes = DAIRY | GRAIN | PINEAPPLE 
 	w_class = WEIGHT_CLASS_SMALL
 	crafting_complexity = FOOD_COMPLEXITY_3
 
