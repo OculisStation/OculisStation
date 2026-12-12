@@ -224,7 +224,7 @@
 				to_chat(current_user, span_warning("Invalid transit location."))
 			if(SHUTTLE_DOCKER_BLOCKED_BY_HIDDEN_PORT)
 				to_chat(current_user, span_warning("Unknown object detected in landing zone. Please designate another location."))
-		return
+		// return
 
 	///Make one use port that deleted after fly off, to don't lose info that need on to properly fly off.
 	if(my_port?.get_docked())

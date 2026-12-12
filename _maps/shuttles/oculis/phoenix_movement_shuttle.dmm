@@ -1,0 +1,782 @@
+//MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"aa" = (
+/obj/effect/turf_decal/siding/dark_blue{
+	dir = 8
+	},
+/turf/open/floor/iron/dark/textured_half{
+	dir = 1
+	},
+/area/shuttle/solfed)
+"ab" = (
+/obj/effect/turf_decal/siding/dark_blue{
+	dir = 4
+	},
+/turf/open/floor/iron/dark/textured_half{
+	dir = 1
+	},
+/area/shuttle/solfed)
+"ac" = (
+/obj/structure/railing{
+	dir = 8
+	},
+/obj/effect/turf_decal/siding/dark_blue/end,
+/turf/open/floor/plating,
+/area/shuttle/solfed)
+"ad" = (
+/obj/effect/decal/cleanable/plasma,
+/turf/open/floor/iron/dark/textured_half{
+	dir = 1
+	},
+/area/shuttle/solfed)
+"ae" = (
+/obj/structure/fluff/oldturret,
+/turf/closed/wall/mineral/plastitanium,
+/area/shuttle/solfed)
+"af" = (
+/obj/structure/table,
+/obj/machinery/light/directional/south,
+/obj/effect/turf_decal/siding/dark_blue{
+	dir = 10
+	},
+/obj/item/storage/fancy/coffee_condi_display{
+	pixel_x = 4;
+	pixel_y = 2
+	},
+/turf/open/floor/plating,
+/area/shuttle/solfed)
+"ag" = (
+/obj/structure/marker_beacon/burgundy,
+/turf/closed/wall/mineral/plastitanium,
+/area/shuttle/solfed)
+"ah" = (
+/obj/structure/marker_beacon/burgundy,
+/turf/closed/wall/mineral/plastitanium/nodiagonal,
+/area/shuttle/solfed)
+"ai" = (
+/obj/structure/table,
+/obj/machinery/light/directional/south,
+/obj/item/seeds/coffee{
+	pixel_x = -8;
+	pixel_y = -2
+	},
+/obj/effect/turf_decal/siding/dark_blue{
+	dir = 6
+	},
+/turf/open/floor/plating,
+/area/shuttle/solfed)
+"aj" = (
+/obj/machinery/light/directional/east,
+/obj/effect/turf_decal/siding/dark_blue{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/ash/large,
+/turf/open/floor/iron/dark/textured_half{
+	dir = 1
+	},
+/area/shuttle/solfed)
+"ak" = (
+/obj/structure/closet/firecloset/wall{
+	pixel_y = -32
+	},
+/obj/effect/turf_decal/siding/dark_blue,
+/obj/machinery/syndicatebomb,
+/obj/effect/turf_decal/box,
+/obj/effect/turf_decal/caution{
+	dir = 8
+	},
+/obj/effect/decal/cleanable/concrete_dust,
+/turf/open/floor/plating,
+/area/shuttle/solfed)
+"al" = (
+/obj/machinery/light/directional/east,
+/obj/effect/turf_decal/siding/dark_blue{
+	dir = 4
+	},
+/obj/structure/fluff/broken_canister_frame,
+/turf/open/floor/iron/white/smooth_large,
+/area/shuttle/solfed)
+"am" = (
+/obj/effect/turf_decal/siding/dark_blue{
+	dir = 1
+	},
+/obj/structure/broken_flooring/plating/directional/east,
+/obj/structure/broken_flooring/singular/always_floorplane/directional/east,
+/turf/open/floor/iron/dark/smooth_corner{
+	dir = 8
+	},
+/area/shuttle/solfed)
+"an" = (
+/obj/structure/closet/emcloset/wall{
+	pixel_y = -32
+	},
+/obj/effect/turf_decal/siding/dark_blue,
+/obj/structure/broken_flooring/singular/always_floorplane/directional/east,
+/turf/open/floor/plating,
+/area/shuttle/solfed)
+"ao" = (
+/obj/machinery/atmos_shield_gen/active{
+	dir = 8
+	},
+/obj/machinery/door/poddoor{
+	id = "SolfedShipDoor";
+	name = "Assault Doors"
+	},
+/turf/open/floor/plating,
+/area/shuttle/solfed)
+"ap" = (
+/obj/item/storage/toolbox/mechanical/old,
+/turf/open/floor/iron/white/smooth_large,
+/area/shuttle/solfed)
+"aq" = (
+/obj/effect/turf_decal/siding/dark_blue{
+	dir = 6
+	},
+/turf/open/floor/plating,
+/area/shuttle/solfed)
+"ar" = (
+/obj/effect/turf_decal/siding/dark_blue{
+	dir = 1
+	},
+/turf/open/floor/plating,
+/area/shuttle/solfed)
+"as" = (
+/obj/effect/turf_decal/siding/dark_blue{
+	dir = 5
+	},
+/turf/open/floor/plating,
+/area/shuttle/solfed)
+"at" = (
+/obj/effect/turf_decal/siding/dark_blue/corner,
+/obj/effect/mob_spawn/corpse/human/skeleton,
+/turf/open/floor/iron/dark/textured_half{
+	dir = 1
+	},
+/area/shuttle/solfed)
+"au" = (
+/obj/effect/turf_decal/siding/dark_blue{
+	dir = 1
+	},
+/obj/effect/mob_spawn/corpse/human/skeleton,
+/turf/open/floor/iron/dark/diagonal,
+/area/shuttle/solfed)
+"av" = (
+/obj/structure/table,
+/obj/effect/turf_decal/siding/dark_blue,
+/obj/item/reagent_containers/cocainebrick,
+/turf/open/floor/iron/dark/diagonal,
+/area/shuttle/solfed)
+"aw" = (
+/obj/effect/turf_decal/siding/dark_blue{
+	dir = 8
+	},
+/turf/open/floor/plating,
+/area/shuttle/solfed)
+"ax" = (
+/turf/open/floor/plating,
+/area/shuttle/solfed)
+"ay" = (
+/obj/machinery/computer/camera_advanced,
+/obj/effect/turf_decal/siding/dark_blue{
+	dir = 1
+	},
+/turf/open/floor/plating,
+/area/shuttle/solfed)
+"az" = (
+/obj/structure/chair/comfy/shuttle{
+	dir = 1
+	},
+/obj/effect/turf_decal/siding/dark_blue{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/dark_blue/corner{
+	dir = 1
+	},
+/turf/open/floor/plating,
+/area/shuttle/solfed)
+"aA" = (
+/obj/structure/chair/comfy/shuttle{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/dark_blue{
+	dir = 9
+	},
+/obj/effect/decal/cleanable/cobweb,
+/turf/open/floor/iron/white/smooth_large,
+/area/shuttle/solfed)
+"aB" = (
+/obj/machinery/computer/camera_advanced,
+/obj/effect/turf_decal/siding/dark_blue/end{
+	dir = 1
+	},
+/obj/effect/mapping_helpers/broken_machine,
+/turf/open/floor/plating,
+/area/shuttle/solfed)
+"aC" = (
+/obj/effect/turf_decal/siding/dark_blue/corner{
+	dir = 8
+	},
+/obj/effect/decal/cleanable/blood,
+/turf/open/floor/plating,
+/area/shuttle/solfed)
+"aD" = (
+/obj/machinery/door/airlock/public/glass{
+	name = "Shuttle Seating Area"
+	},
+/obj/effect/mapping_helpers/airlock/access/all/syndicate/general,
+/turf/open/floor/mineral/titanium/blue,
+/area/shuttle/solfed)
+"aE" = (
+/obj/machinery/door/airlock/external/glass,
+/obj/structure/fans/tiny,
+/obj/effect/mapping_helpers/airlock/access/all/syndicate/general,
+/turf/open/floor/iron/dark/textured_large,
+/area/shuttle/solfed)
+"aF" = (
+/obj/machinery/door/airlock/command/glass{
+	name = "Cockpit"
+	},
+/obj/effect/mapping_helpers/airlock/access/all/syndicate/general,
+/turf/open/floor/mineral/titanium/blue,
+/area/shuttle/solfed)
+"aG" = (
+/obj/effect/decal/cleanable/blood/footprints{
+	dir = 1
+	},
+/turf/open/floor/iron/dark/textured_half{
+	dir = 1
+	},
+/area/shuttle/solfed)
+"aH" = (
+/obj/structure/railing{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/dark_blue/end,
+/obj/effect/decal/cleanable/concrete_dust,
+/turf/open/floor/plating,
+/area/shuttle/solfed)
+"aI" = (
+/obj/effect/turf_decal/siding/dark_blue{
+	dir = 1
+	},
+/obj/effect/decal/cleanable/blood/drip,
+/turf/open/floor/plating,
+/area/shuttle/solfed)
+"aJ" = (
+/obj/effect/decal/cleanable/blood/drip,
+/turf/open/floor/iron/white/smooth_large,
+/area/shuttle/solfed)
+"aK" = (
+/obj/effect/decal/cleanable/blood/drip,
+/turf/open/floor/plating,
+/area/shuttle/solfed)
+"aL" = (
+/obj/effect/decal/cleanable/blood/gibs/core,
+/turf/open/floor/plating,
+/area/shuttle/solfed)
+"aM" = (
+/obj/effect/turf_decal/siding/dark_blue,
+/obj/effect/decal/cleanable/blood/splatter,
+/turf/open/floor/iron/white/smooth_large,
+/area/shuttle/solfed)
+"aN" = (
+/obj/effect/turf_decal/siding/dark_blue,
+/obj/effect/decal/cleanable/ash/large,
+/turf/open/floor/iron/dark/diagonal,
+/area/shuttle/solfed)
+"aO" = (
+/obj/effect/turf_decal/siding/dark_blue/end{
+	dir = 1
+	},
+/obj/item/donator/transponder{
+	name = "broken SolFed transponder"
+	},
+/obj/effect/decal/cleanable/cobweb,
+/turf/open/floor/iron/dark/diagonal,
+/area/shuttle/solfed)
+"aP" = (
+/obj/structure/railing{
+	dir = 8
+	},
+/obj/effect/turf_decal/siding/dark_blue/end{
+	dir = 1
+	},
+/obj/effect/decal/cleanable/concrete_dust,
+/turf/open/floor/plating,
+/area/shuttle/solfed)
+"aQ" = (
+/obj/effect/turf_decal/siding/dark_blue{
+	dir = 1
+	},
+/obj/effect/decal/cleanable/glass,
+/turf/open/floor/iron/dark/textured_half,
+/area/shuttle/solfed)
+"aR" = (
+/obj/effect/decal/cleanable/vomit/old,
+/turf/open/floor/iron/dark/diagonal,
+/area/shuttle/solfed)
+"aS" = (
+/obj/machinery/power/shuttle_engine/propulsion,
+/obj/effect/turf_decal/stripes{
+	dir = 6
+	},
+/obj/effect/mapping_helpers/broken_machine,
+/turf/open/floor/plating,
+/area/shuttle/solfed)
+"aT" = (
+/turf/closed/wall/r_wall/plastitanium/syndicate/nodiagonal,
+/area/shuttle/solfed)
+"aU" = (
+/obj/structure/grille/broken,
+/obj/effect/spawner/random/glass_shards,
+/turf/open/floor/plating,
+/area/shuttle/solfed)
+"aV" = (
+/obj/item/syndicatedetonator{
+	pixel_x = 8;
+	pixel_y = -9
+	},
+/turf/open/floor/iron/white/smooth_large,
+/area/shuttle/solfed)
+"aW" = (
+/obj/structure/table,
+/obj/item/reagent_containers/condiment/milk{
+	pixel_x = 6;
+	pixel_y = 8
+	},
+/obj/item/reagent_containers/cup/glass/bottle/juice/cream{
+	pixel_x = 3;
+	pixel_y = -2
+	},
+/obj/item/reagent_containers/cup/glass/ice{
+	pixel_x = -4;
+	pixel_y = -2
+	},
+/obj/effect/turf_decal/siding/dark_blue,
+/turf/open/floor/plating,
+/area/shuttle/solfed)
+"aY" = (
+/obj/structure/table,
+/obj/effect/turf_decal/siding/dark_blue{
+	dir = 4
+	},
+/turf/open/floor/iron/dark/diagonal,
+/area/shuttle/solfed)
+"cB" = (
+/obj/machinery/power/shuttle_engine/heater,
+/obj/structure/window/reinforced/plasma/spawner/directional/north,
+/obj/effect/turf_decal/stripes{
+	dir = 8
+	},
+/turf/open/floor/plating,
+/area/shuttle/solfed)
+"cY" = (
+/obj/structure/chair/comfy/shuttle{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/dark_blue{
+	dir = 8
+	},
+/turf/open/floor/iron/white/smooth_large,
+/area/shuttle/solfed)
+"hP" = (
+/obj/effect/spawner/structure/window/reinforced/plasma/plastitanium,
+/turf/open/floor/plating,
+/area/shuttle/solfed)
+"hX" = (
+/obj/effect/turf_decal/siding/dark_blue{
+	dir = 1
+	},
+/turf/open/floor/iron/dark/smooth_corner,
+/area/shuttle/solfed)
+"jE" = (
+/turf/open/floor/iron/dark/pattern_4,
+/area/shuttle/solfed)
+"jJ" = (
+/obj/machinery/holopad,
+/obj/effect/turf_decal/siding/dark_blue,
+/turf/open/floor/iron/dark/diagonal,
+/area/shuttle/solfed)
+"kz" = (
+/obj/machinery/computer/shuttle/solfed,
+/obj/effect/turf_decal/siding/dark_blue{
+	dir = 1
+	},
+/turf/open/floor/iron/dark/diagonal,
+/area/shuttle/solfed)
+"mu" = (
+/obj/machinery/door/poddoor{
+	id = "SolfedShipDoor";
+	name = "Assault Doors"
+	},
+/turf/open/floor/plating,
+/area/shuttle/solfed)
+"mX" = (
+/turf/closed/wall/mineral/plastitanium,
+/area/shuttle/solfed)
+"qs" = (
+/obj/effect/turf_decal/siding/dark_blue{
+	dir = 10
+	},
+/turf/open/floor/iron/dark/textured_half,
+/area/shuttle/solfed)
+"qt" = (
+/obj/effect/turf_decal/siding/dark_blue,
+/turf/open/floor/iron/dark/diagonal,
+/area/shuttle/solfed)
+"re" = (
+/obj/effect/turf_decal/siding/dark_blue{
+	dir = 9
+	},
+/turf/open/floor/iron/dark/textured_half,
+/area/shuttle/solfed)
+"wa" = (
+/obj/machinery/light/directional/west,
+/obj/effect/turf_decal/siding/dark_blue{
+	dir = 8
+	},
+/turf/open/floor/iron/dark/textured_half{
+	dir = 1
+	},
+/area/shuttle/solfed)
+"ws" = (
+/obj/machinery/power/shuttle_engine/propulsion,
+/obj/effect/turf_decal/stripes{
+	dir = 10
+	},
+/turf/open/floor/plating,
+/area/shuttle/solfed)
+"xQ" = (
+/obj/effect/turf_decal/siding/dark_blue,
+/turf/open/floor/iron/dark/textured_half,
+/area/shuttle/solfed)
+"yx" = (
+/obj/machinery/vending/wallmed/directional/west,
+/obj/structure/table,
+/obj/effect/spawner/random/entertainment/deck,
+/obj/machinery/light/directional/west,
+/obj/effect/turf_decal/siding/dark_blue{
+	dir = 8
+	},
+/turf/open/floor/iron/white/smooth_large,
+/area/shuttle/solfed)
+"Ac" = (
+/obj/machinery/button/door/directional/west{
+	id = "SolfedShipDoor";
+	name = "Vessel Aft Doors"
+	},
+/obj/effect/turf_decal/siding/dark_blue{
+	dir = 10
+	},
+/turf/open/floor/iron/dark/smooth_corner{
+	dir = 4
+	},
+/area/shuttle/solfed)
+"CT" = (
+/obj/effect/turf_decal/siding/dark_blue{
+	dir = 8
+	},
+/obj/effect/turf_decal/siding/dark_blue{
+	dir = 4
+	},
+/obj/docking_port/mobile{
+	shuttle_id = "solfed_shuttle";
+	name = "Solfed Transport";
+	port_direction = 4;
+	dir = 4
+	},
+/turf/open/floor/plating,
+/area/shuttle/solfed)
+"Do" = (
+/obj/machinery/suit_storage_unit/standard_unit,
+/obj/effect/turf_decal/siding/dark_blue{
+	dir = 6
+	},
+/obj/effect/turf_decal/bot_red,
+/turf/open/floor/iron/white/smooth_large,
+/area/shuttle/solfed)
+"Hp" = (
+/obj/structure/tank_dispenser/oxygen,
+/obj/effect/turf_decal/siding/dark_blue{
+	dir = 5
+	},
+/obj/effect/turf_decal/bot_red,
+/turf/open/floor/iron/white/smooth_large,
+/area/shuttle/solfed)
+"HU" = (
+/obj/effect/turf_decal/siding/dark_blue{
+	dir = 1
+	},
+/turf/open/floor/iron/white/smooth_large,
+/area/shuttle/solfed)
+"HV" = (
+/obj/effect/turf_decal/siding/dark_blue{
+	dir = 8
+	},
+/obj/effect/turf_decal/siding/dark_blue/corner{
+	dir = 4
+	},
+/turf/open/floor/iron/dark/diagonal,
+/area/shuttle/solfed)
+"Jp" = (
+/turf/template_noop,
+/area/template_noop)
+"KC" = (
+/obj/structure/railing{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/dark_blue/end{
+	dir = 1
+	},
+/turf/open/floor/plating,
+/area/shuttle/solfed)
+"Lu" = (
+/obj/machinery/suit_storage_unit/standard_unit,
+/obj/effect/turf_decal/siding/dark_blue{
+	dir = 4
+	},
+/obj/effect/turf_decal/bot_red,
+/turf/open/floor/iron/white/smooth_large,
+/area/shuttle/solfed)
+"Ns" = (
+/obj/structure/chair/comfy/shuttle{
+	dir = 1
+	},
+/turf/open/floor/iron/dark/diagonal,
+/area/shuttle/solfed)
+"NA" = (
+/obj/structure/chair/comfy/shuttle{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/dark_blue{
+	dir = 10
+	},
+/turf/open/floor/iron/white/smooth_large,
+/area/shuttle/solfed)
+"OU" = (
+/obj/machinery/power/shuttle_engine/propulsion,
+/obj/effect/turf_decal/stripes{
+	dir = 6
+	},
+/turf/open/floor/plating,
+/area/shuttle/solfed)
+"Rv" = (
+/turf/closed/wall/mineral/plastitanium/nodiagonal,
+/area/shuttle/solfed)
+"Uz" = (
+/obj/effect/turf_decal/siding/dark_blue{
+	dir = 8
+	},
+/obj/effect/turf_decal/siding/dark_blue{
+	dir = 4
+	},
+/turf/open/floor/plating,
+/area/shuttle/solfed)
+"Vz" = (
+/obj/effect/turf_decal/siding/dark_blue{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/dark_blue{
+	dir = 8
+	},
+/turf/open/floor/plating,
+/area/shuttle/solfed)
+"VA" = (
+/obj/machinery/computer/camera_advanced/shuttle_docker/solfed,
+/obj/effect/turf_decal/siding/dark_blue{
+	dir = 1
+	},
+/turf/open/floor/iron/dark/diagonal,
+/area/shuttle/solfed)
+"Xv" = (
+/obj/machinery/power/shuttle_engine/heater,
+/obj/structure/window/reinforced/plasma/spawner/directional/north,
+/obj/effect/turf_decal/stripes{
+	dir = 4
+	},
+/turf/open/floor/plating,
+/area/shuttle/solfed)
+"YA" = (
+/obj/machinery/atmos_shield_gen/active{
+	dir = 4
+	},
+/obj/machinery/door/poddoor{
+	id = "SolfedShipDoor";
+	name = "Assault Doors"
+	},
+/turf/open/floor/plating,
+/area/shuttle/solfed)
+"Zt" = (
+/turf/open/floor/iron/dark/diagonal,
+/area/shuttle/solfed)
+
+(1,1,1) = {"
+hP
+hP
+hP
+ae
+mX
+ah
+aP
+CT
+Uz
+ac
+ah
+ae
+cB
+ws
+Jp
+Jp
+Jp
+"}
+(2,1,1) = {"
+hP
+aO
+HV
+aw
+af
+aT
+aE
+mX
+aE
+mX
+mX
+mX
+mX
+mX
+cB
+ws
+Jp
+"}
+(3,1,1) = {"
+hP
+hP
+au
+Zt
+av
+hP
+re
+yx
+qs
+mX
+aA
+cY
+NA
+Rv
+mX
+mX
+ag
+"}
+(4,1,1) = {"
+Jp
+hP
+VA
+aR
+aN
+aU
+aQ
+aJ
+an
+mX
+hX
+aG
+aC
+wa
+aa
+Ac
+YA
+"}
+(5,1,1) = {"
+Jp
+hP
+kz
+Ns
+jJ
+aF
+HU
+aV
+aM
+aD
+aI
+jE
+ax
+jE
+ax
+xQ
+mu
+"}
+(6,1,1) = {"
+Jp
+hP
+ay
+aK
+qt
+hP
+ar
+ap
+ak
+mX
+am
+ad
+at
+aj
+ab
+aq
+ao
+"}
+(7,1,1) = {"
+hP
+hP
+ar
+aL
+aW
+hP
+as
+al
+aq
+mX
+Hp
+Lu
+Do
+Rv
+mX
+mX
+ag
+"}
+(8,1,1) = {"
+hP
+aB
+az
+aY
+ai
+aT
+aE
+mX
+aE
+mX
+mX
+mX
+mX
+mX
+Xv
+aS
+Jp
+"}
+(9,1,1) = {"
+hP
+hP
+hP
+ae
+mX
+ah
+KC
+Vz
+Vz
+aH
+ah
+ae
+Xv
+OU
+Jp
+Jp
+Jp
+"}
