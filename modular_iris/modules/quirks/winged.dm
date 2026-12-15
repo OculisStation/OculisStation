@@ -18,7 +18,11 @@
 		existing_wings.update_flight(quirk_holder)
 		existing_wings.use_stamina = TRUE
 	else
-		//OCULIS EDIT CHANGE BEGIN - REPLACE GIZZARD WINGS WITH INVISIBLE WINGS
+		/* // OCLUS EDIT REMOVAL BEGIN
+		var/obj/item/organ/wings/gizzard/gizzard_wings = new()
+		gizzard_wings.Insert(quirk_holder)
+		*/ // OCULIS EDIT REMOVAL END
+		//OCULIS EDIT ADDITION BEGIN - REPLACE GIZZARD WINGS WITH INVISIBLE WINGS
 		var/obj/item/organ/wings/hidden/new_wings = new()
 		new_wings.Insert(quirk_holder)
 		new_wings.flight_level = WINGS_AIRWORTHY
@@ -26,7 +30,7 @@
 		new_wings.setup_jetpack()
 		new_wings.update_flight(quirk_holder)
 		new_wings.use_stamina = TRUE
-		//OCULIS EDIT CHANGE END
+		//OCULIS EDIT ADDITION END
 
 
 //OCULIS EDIT ADDITION BEGIN - REMOVAL HANDLING
