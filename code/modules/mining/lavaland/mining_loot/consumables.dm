@@ -213,16 +213,19 @@
 	wings.Insert(exposed_human)
 	*/ // OCULIS EDIT REMOVAL END
 	if(had_wings)
+		// OCULIS EDIT ADDITION START
 		had_wings.flight_level = WINGS_AIRWORTHY
 		qdel(had_wings.GetComponent(/datum/component/jetpack))
 		had_wings.setup_jetpack()
 		had_wings.update_flight(exposed_human)
 		had_wings.use_stamina = FALSE
+		// OCULIS EDIT ADDITION END
 		to_chat(exposed_human, span_userdanger("A terrible pain travels down your back as your wings change shape!"))
 	else
+		// OCULIS EDIT ADDITION START
 		var/obj/item/organ/wings/wings = new wing_type()
 		wings.Insert(exposed_human)
-	//OCULIS EDIT CHANGE END
+		// OCULIS EDIT ADDITION END
 		to_chat(exposed_human, span_userdanger("A terrible pain travels down your back as wings burst out!"))
 	playsound(exposed_human.loc, 'sound/items/poster/poster_ripped.ogg', 50, TRUE, -1)
 	exposed_human.apply_damage(20, def_zone = BODY_ZONE_CHEST, wound_bonus = CANT_WOUND)
