@@ -7,8 +7,9 @@
 	lose_text = span_danger("You feel a little bit more grounded.")
 	medical_record_text = "Patient excels at aerial movement."
 	mail_goodies = list(/obj/item/storage/fancy/nugget_box)
-
+//OCULIS EDIT CHANGE BEGIN - CHANGE FUNCTION FROM ADD_UNIQUE() TO ADD()
 /datum/quirk/winged/add()
+//OCULIS EDIT CHANGE END
 	var/obj/item/organ/wings/existing_wings = quirk_holder.get_organ_slot(ORGAN_SLOT_EXTERNAL_WINGS)
 	if(existing_wings)
 		existing_wings.flight_level = WINGS_AIRWORTHY
@@ -28,11 +29,11 @@
 		//OCULIS EDIT CHANGE END
 
 
-//OCULIS EDIT CHANGE BEGIN - REMOVAL HANDLING
+//OCULIS EDIT ADDITION BEGIN - REMOVAL HANDLING
 /datum/quirk/winged/remove()
 	var/obj/item/organ/wings/existing_wings = quirk_holder.get_organ_slot(ORGAN_SLOT_EXTERNAL_WINGS)
 	if(existing_wings)
 		existing_wings.flight_level = WINGS_FLIGHTLESS
 		qdel(existing_wings.GetComponent(/datum/component/jetpack))
 		existing_wings.setup_jetpack()
-//OCULIS EDIT CHANGE END
+//OCULIS EDIT ADDITION END
