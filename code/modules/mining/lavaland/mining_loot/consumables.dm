@@ -204,9 +204,7 @@
 		if((methods & INGEST) && show_message)
 			to_chat(exposed_human, span_notice("<i>You feel nothing but a terrible aftertaste.</i>"))
 		return
-	//OCULIS EDIT CHANGE BEGIN - DEFINE TYPE CLEARER
-	var/obj/item/organ/wings/had_wings = exposed_human.get_organ_slot(ORGAN_SLOT_EXTERNAL_WINGS)
-	//OCULIS EDIT CHANGE END
+	var/obj/item/organ/wings/had_wings = exposed_human.get_organ_slot(ORGAN_SLOT_EXTERNAL_WINGS) //OCULIS EDIT, ORIGINAL: var/had_wings = exposed_human.get_organ_slot(ORGAN_SLOT_EXTERNAL_WINGS)
 	var/wing_type = get_wing_choice(exposed_human, chest)
 	if(!wing_type)
 		return
