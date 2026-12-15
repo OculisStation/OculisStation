@@ -218,9 +218,7 @@
 		human.AddElement(/datum/element/forced_gravity, 0)
 		ADD_TRAIT(human, TRAIT_PASSTABLE, SPECIES_FLIGHT_TRAIT)
 		open_wings()
-		// OCULIS EDIT CHANGE BEGIN - More generic takeoff message for consistency with non-wing "wings"
-		to_chat(human, span_notice("You begin to hover gently above the ground..."))
-		// OCULIS EDIT CHANGE END
+		to_chat(human, span_notice("You begin to hover gently above the ground...")) // OCULIS EDIT, ORIGINAL: "to_chat(human, span_notice("You beat your wings and begin to hover gently above the ground..."))"
 		human.set_resting(FALSE, TRUE)
 		human.refresh_gravity()
 		RegisterSignal(human, COMSIG_HUMAN_SPEC_STUN, PROC_REF(on_spec_stun))
