@@ -208,7 +208,10 @@
 	var/wing_type = get_wing_choice(exposed_human, chest)
 	if(!wing_type)
 		return
-	//OCULIS EDIT CHANGE BEGIN - PRIORITIZE UPGRADING EXISTING WINGS
+	/* // OCULIS EDIT REMOVAL START
+	var/obj/item/organ/wings/wings = new wing_type()
+	wings.Insert(exposed_human)
+	*/ // OCULIS EDIT REMOVAL END
 	if(had_wings)
 		had_wings.flight_level = WINGS_AIRWORTHY
 		qdel(had_wings.GetComponent(/datum/component/jetpack))
