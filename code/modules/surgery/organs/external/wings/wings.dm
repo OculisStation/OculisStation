@@ -45,7 +45,7 @@
 
 /obj/item/organ/wings/Initialize(mapload)
 	setup_jetpack()
-	if(flight_level > WINGS_FLIGHTLESS)
+	if(flight_level > WINGS_FLIGHTLESS && use_stamina == FALSE)
 		// only flightful wings get orange juice
 		food_reagents = list(/datum/reagent/flightpotion = 5)
 	. = ..()
