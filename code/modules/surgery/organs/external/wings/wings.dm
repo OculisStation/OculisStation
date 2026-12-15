@@ -45,7 +45,7 @@
 
 /obj/item/organ/wings/Initialize(mapload)
 	setup_jetpack()
-	if(flight_level > WINGS_FLIGHTLESS && use_stamina == FALSE) //OCULIS EDIT CHANGE - FUNCTIONAL WINGS FROM QUIRK DON'T COUNT
+	if(flight_level > WINGS_FLIGHTLESS)
 		// only flightful wings get orange juice
 		food_reagents = list(/datum/reagent/flightpotion = 5)
 	. = ..()
