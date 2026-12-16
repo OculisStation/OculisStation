@@ -20,7 +20,7 @@
 		return ITEM_INTERACT_BLOCKING
 	var/obj/item/clothing/clothing = interacting_with // checks if what we're spraying is actually something that can be worn, no fireproof welding tanks
 	if(!istype(clothing))
-		to_chat(user, span_warning("The spray only works on gloves!"))
+		to_chat(user, span_warning("The spray only works on clothing!"))
 		return ITEM_INTERACT_BLOCKING
 	if(clothing.resistance_flags & FIRE_PROOF) // checks if the item already has the flag so you can't waste the spray
 		to_chat(user, span_warning("[clothing] is already fireproof, you don't want to waste the spray!"))
