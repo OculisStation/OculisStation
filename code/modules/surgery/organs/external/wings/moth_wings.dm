@@ -12,7 +12,7 @@
 
 	//Not very capable under normal circumstances, try as they might.
 	flight_level = WINGS_FLIGHTLESS
-	has_open_sprite = TRUE // OCULIS EDIT, ORIGINAL: has_open_sprite = FALSE
+	has_open_sprite = FALSE
 	flap_sound = 'sound/mobs/humanoids/moth/moth_flutter.ogg'
 
 	///Are we burned?
