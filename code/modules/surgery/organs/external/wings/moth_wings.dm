@@ -7,7 +7,7 @@
 
 	// dna_block = /datum/dna_block/feature/accessory/moth_wing // NOVA EDIT REMOVAL - Customization
 
-	bodypart_overlay = /datum/bodypart_overlay/mutant/wings/functional/moth // OCULIS EDIT, ORIGINAL: bodypart_overlay = /datum/bodypart_overlay/mutant/wings/moth
+	bodypart_overlay = /datum/bodypart_overlay/mutant/wings/moth
 	restyle_flags = EXTERNAL_RESTYLE_FLESH
 
 	//Not very capable under normal circumstances, try as they might.
@@ -53,7 +53,7 @@
 
 ///burn the wings off
 /obj/item/organ/wings/moth/proc/burn_wings()
-	var/datum/bodypart_overlay/mutant/wings/functional/moth/wings = bodypart_overlay // OCULIS EDIT, ORIGINAL: var/datum/bodypart_overlay/mutant/wings/moth/wings = bodypart_overlay
+	var/datum/bodypart_overlay/mutant/wings/moth/wings = bodypart_overlay
 	wings.burnt = TRUE
 	burnt = TRUE
 
@@ -65,7 +65,7 @@
 		return
 
 	if(heal_flags & (HEAL_LIMBS|HEAL_ORGANS))
-		var/datum/bodypart_overlay/mutant/wings/functional/moth/wings = bodypart_overlay // OCULIS EDIT, ORIGINAL: var/datum/bodypart_overlay/mutant/wings/moth/wings = bodypart_overlay
+		var/datum/bodypart_overlay/mutant/wings/moth/wings = bodypart_overlay
 		wings.burnt = FALSE
 		burnt = FALSE
 
@@ -75,7 +75,7 @@
 	return ..()
 
 ///Moth wing bodypart overlay, including burn functionality!
-/datum/bodypart_overlay/mutant/wings/functional/moth // OCULIS EDIT, ORIGINAL: /datum/bodypart_overlay/mutant/wings/moth
+/datum/bodypart_overlay/mutant/wings/moth
 	feature_key = FEATURE_WINGS // NOVA EDIT CHANGE - Customization - ORIGINAL: feature_key = FEATURE_MOTH_WINGS
 	layers = list(
 		EXTERNAL_FRONT = BODY_FRONT_LAYER,
@@ -87,11 +87,11 @@
 	///Are we burned? If so we draw differently
 	var/burnt
 
-/datum/bodypart_overlay/mutant/wings/functional/moth/New() // OCULIS EDIT, ORIGINAL: /datum/bodypart_overlay/mutant/wings/moth/New()
+/datum/bodypart_overlay/mutant/wings/moth/New()
 	. = ..()
 	burn_datum = fetch_sprite_datum(burn_datum)
 
-/datum/bodypart_overlay/mutant/wings/functional/moth/get_base_icon_state() // OCULIS EDIT, ORIGINAL: /datum/bodypart_overlay/mutant/wings/moth/get_base_icon_state()
+/datum/bodypart_overlay/mutant/wings/moth/get_base_icon_state()
 	return burnt ? burn_datum.icon_state : sprite_datum.icon_state
 
 #undef MOTH_WING_FORCE
