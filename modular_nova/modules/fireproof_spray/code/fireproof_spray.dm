@@ -5,6 +5,8 @@
 	lefthand_file = 'icons/mob/inhands/equipment/hydroponics_lefthand.dmi'
 	righthand_file = 'icons/mob/inhands/equipment/hydroponics_righthand.dmi'
 	icon_state = "fireproof_spray"
+	custom_price = PAYCHECK_CREW * 2
+	custom_premium_price = PAYCHECK_COMMAND * 1
 	resistance_flags = FIRE_PROOF
 	/// the number of uses left in the spray
 	var/uses = 2
@@ -18,7 +20,7 @@
 		return ITEM_INTERACT_BLOCKING
 	var/obj/item/clothing/clothing = interacting_with // checks if what we're spraying is actually something that can be worn, no fireproof welding tanks
 	if(!istype(clothing))
-		to_chat(user, span_warning("The spray only works on clothing!"))
+		to_chat(user, span_warning("The spray only works on gloves!"))
 		return ITEM_INTERACT_BLOCKING
 	if(clothing.resistance_flags & FIRE_PROOF) // checks if the item already has the flag so you can't waste the spray
 		to_chat(user, span_warning("[clothing] is already fireproof, you don't want to waste the spray!"))

@@ -10440,6 +10440,7 @@
 #include "modular_oculis\modules\hemophagebloodbagdrinking\bloodbagdrinking.dm"
 #include "modular_oculis\modules\holo_mask\code\holo_mask.dm"
 #include "modular_oculis\modules\holo_mask\code\loadout\loadout_datum_masks.dm"
+#include "modular_oculis\modules\insulation_spray\code\insulation_spray.dm"
 #include "modular_oculis\modules\ipc_construction\ipc_construction.dm"
 #include "modular_oculis\modules\ipc_pens\code\ipc_pens.dm"
 #include "modular_oculis\modules\ipc_pens\code\order_consumables.dm"
