@@ -260,6 +260,9 @@
 	if(HAS_TRAIT(target, TRAIT_MUTANT_IMMUNE))
 		return FALSE
 
+	if(HAS_TRAIT(human_candidate, TRAIT_SYNTHETIC))
+		return FALSE
+
 	target.AddComponent(/datum/component/mutant_infection)
 	return TRUE
 
