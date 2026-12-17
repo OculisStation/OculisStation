@@ -32,17 +32,15 @@
 
 // Kahraman
 
-/datum/supply_pack/companies/general/kahraman1
+/datum/supply_pack/companies/general/kahraman
+
+/datum/supply_pack/companies/general/kahraman/fireproof_spray
+	contains = list(/obj/item/fireproof_spray)
 	cost = CARGO_CRATE_VALUE * 0.5
 
-/datum/supply_pack/companies/general/kahraman1/fireproof_spray
-	contains = list(/obj/item/fireproof_spray)
-
-/datum/supply_pack/companies/general/kahraman2
-	cost = CARGO_CRATE_VALUE * 2
-
-/datum/supply_pack/companies/general/kahraman2/insulation_spray
+/datum/supply_pack/companies/general/kahraman/insulation_spray
 	contains = list(/obj/item/insulation_spray)
+	cost = CARGO_CRATE_VALUE * 2
 // HC
 
 /datum/supply_pack/companies/general/hc_surplus
