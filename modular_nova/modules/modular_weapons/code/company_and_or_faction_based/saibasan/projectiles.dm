@@ -112,7 +112,7 @@
 
 /obj/projectile/beam/cybersun_laser/granata_shrapnel/shotgun_pellet
 	icon_state = "because_it_doesnt_miss"
-	damage = 10
+	damage = 20 // OCULIS EDIT, ORIGINAL: damage = 10
 	impact_effect_type = /obj/effect/temp_visual/impact_effect/purple_laser
 	speed = 1.25
 	light_color = COLOR_SCIENCE_PINK
@@ -178,7 +178,7 @@
 	light_color = COLOR_PALE_GREEN
 	pass_flags = PASSTABLE | PASSGRILLE // His ass does NOT pass through glass!
 	/// How many firestacks the bullet should impart upon a target when impacting
-	var/firestacks_to_give = 2
+	var/firestacks_to_give = 4 // OCULIS EDIT, ORIGINAL: var/firestacks_to_give = 2
 	/// What we spawn when we range out
 	var/obj/illumination_flare = /obj/item/flashlight/flare/plasma_projectile
 
