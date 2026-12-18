@@ -10448,6 +10448,7 @@
 #include "modular_oculis\modules\extra_customization\code\facial_hair.dm"
 #include "modular_oculis\modules\extra_customization\code\hair.dm"
 #include "modular_oculis\modules\extra_customization\code\horns.dm"
+#include "modular_oculis\modules\extra_customization\code\wings.dm"
 #include "modular_oculis\modules\GAGS\greyscale_configs\jackets.dm"
 #include "modular_oculis\modules\GAGS\greyscale_configs\neck.dm"
 #include "modular_oculis\modules\gun_related_things\code\revolver.dm"
