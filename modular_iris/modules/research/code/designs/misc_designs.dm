@@ -17,7 +17,7 @@
 	departmental_flags = DEPARTMENT_BITFLAG_SCIENCE
 
 /datum/design/module/mod_storage_bluespace
-	name = "Bluespace Storage Module"
+	name = "Prototype Bluespace Storage Module"
 	materials = list(
 		/datum/material/gold = SHEET_MATERIAL_AMOUNT * 1.5,
 		/datum/material/diamond = SHEET_MATERIAL_AMOUNT * 1.5,
@@ -25,7 +25,7 @@
 		/datum/material/bluespace = SHEET_MATERIAL_AMOUNT * 1.5,
 		)
 
-	build_path = /obj/item/mod/module/storage/bluespace/nerfed
+	build_path = /obj/item/mod/module/storage/bluespace/proto
 
 /datum/design/module/energy_shield_nanotrasen
 	name = "Energy Shield Module"
