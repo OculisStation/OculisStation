@@ -33,5 +33,5 @@
 
 /obj/docking_port/mobile/emergency/proc/punish_bad_batons(mob/living/baton_target, mob/living/baton_user)
 	SIGNAL_HANDLER
-	if(!baton_user.density)
+	if(!baton_user.client?.prefs?.read_preference(/datum/preference/toggle/eorgpreference))
 		baton_user.dust() // You didn't want to engage in EORG, did you?
