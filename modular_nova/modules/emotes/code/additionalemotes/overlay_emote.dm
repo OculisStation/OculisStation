@@ -75,3 +75,20 @@
 		overlay.pixel_y = 10
 		user.flick_overlay_static(overlay, 50)
 		playsound(get_turf(user), 'modular_nova/modules/emotes/sound/emotes/annoyed.ogg', 25, TRUE)
+
+// OCULIS EDIT ADDITION START
+
+/datum/emote/living/angry
+	key = "angry"
+	key_third_person = "is frustrated"
+
+/datum/emote/living/angry/run_emote(mob/living/user, params, type_override, intentional)
+	. = ..()
+	if(isliving(user) && get_toggle(user))
+		var/mutable_appearance/overlay = mutable_appearance(overlay_emote, "angry", ABOVE_MOB_LAYER)
+		overlay.pixel_x = 10
+		overlay.pixel_y = 10
+		user.flick_overlay_static(overlay, 50)
+		playsound(get_turf(user), 'modular_nova/modules/emotes/sound/emotes/annoyed.ogg', 25, TRUE)
+
+// OCULIS EDIT ADDITION END
