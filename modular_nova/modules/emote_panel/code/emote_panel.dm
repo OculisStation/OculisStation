@@ -216,6 +216,7 @@
 		/mob/living/proc/emote_exclaim,
 		/mob/living/proc/emote_question,
 		/mob/living/proc/emote_realize,
+		/mob/living/proc/emote_angry,
 		/mob/living/proc/emote_annoyed,
 		/mob/living/proc/emote_glasses
 	)
@@ -795,7 +796,10 @@ GAME_VERB_PROC(/mob/living, emote_realize, "| Realize |", "Emotes+")
 
 GAME_VERB_PROC(/mob/living, emote_annoyed, "| Annoyed |", "Emotes+")
 	src.emote("annoyed", intentional = TRUE)
-
+// OCULIS EDIT ADDITION START
+GAME_VERB_PROC(/mob/living, emote_angry, "| Angry |", "Emotes+")
+	src.emote("angry", intentional = TRUE)
+// OCULIS EDIT ADDITION END
 GAME_VERB_PROC(/mob/living, emote_glasses, "| Adjust Glasses |", "Emotes+")
 	src.emote("glasses", intentional = TRUE)
 
