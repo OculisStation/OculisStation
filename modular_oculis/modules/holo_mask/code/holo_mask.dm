@@ -23,6 +23,10 @@
 	preview_name = "Static"
 	new_icon_state = "static"
 
+/datum/atom_skin/holo_mask/dark
+	preview_name = "Dark"
+	new_icon_state = "dark"
+
 
 /obj/item/clothing/mask/holo_mask
 	name = "holo mask"
