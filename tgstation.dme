@@ -10587,6 +10587,7 @@
 #include "modular_oculis\modules\storm\code\storm\storm_subsystem.dm"
 #include "modular_oculis\modules\syndicate\headsets.dm"
 #include "modular_oculis\modules\tg_lizards\code\tails.dm"
+#include "modular_oculis\modules\tile_attacks\tile_attacks.dm"
 #include "modular_oculis\modules\turfs\oculis_turfs.dm"
 #include "modular_oculis\modules\unique_lizards\code\client_colour.dm"
 #include "modular_oculis\modules\unique_lizards\code\lizardpeople.dm"
