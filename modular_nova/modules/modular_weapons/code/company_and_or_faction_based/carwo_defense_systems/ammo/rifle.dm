@@ -20,7 +20,7 @@
 
 /obj/projectile/bullet/c40sol
 	name = ".40 Sol Long bullet"
-	damage = 27
+	damage = 38 // OCULIS EDIT, ORIGINAL: damage = 27
 
 	wound_bonus = 5
 	exposed_wound_bonus = 10
