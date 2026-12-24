@@ -18,6 +18,8 @@
 		/obj/item/electronics/firealarm = 10,
 		/obj/item/electronics/firelock = 10,
 		/obj/item/stack/medical/wrap/sticky_tape/duct = 10,
+		/obj/item/insulation_spray = 5, //OCULIS EDIT ADDITION
+		/obj/item/fireproof_spray = 5, //OCULIS EDIT ADDITION
 	)
 	contraband = list(
 		/obj/item/stock_parts/power_store/cell/potato = 3,

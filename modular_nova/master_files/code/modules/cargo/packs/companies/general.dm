@@ -33,11 +33,14 @@
 // Kahraman
 
 /datum/supply_pack/companies/general/kahraman
-	cost = CARGO_CRATE_VALUE * 0.5
 
 /datum/supply_pack/companies/general/kahraman/fireproof_spray
 	contains = list(/obj/item/fireproof_spray)
+	cost = CARGO_CRATE_VALUE * 0.5
 
+/datum/supply_pack/companies/general/kahraman/insulation_spray
+	contains = list(/obj/item/insulation_spray)
+	cost = CARGO_CRATE_VALUE * 2
 // HC
 
 /datum/supply_pack/companies/general/hc_surplus
