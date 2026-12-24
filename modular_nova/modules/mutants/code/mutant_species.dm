@@ -86,6 +86,7 @@
 
 /datum/species/mutant/infectious/on_species_loss(mob/living/carbon/human/human_who_lost_species, datum/species/new_species, pref_load)
 	. = ..()
+	qdel(human_who_lost_species.GetComponent(/datum/component/mutant_hands))
 	UnregisterSignal(human_who_lost_species, list(
 		COMSIG_MOB_AFTER_APPLY_DAMAGE,
 		COMSIG_LIVING_LIFE,
@@ -257,6 +258,9 @@
 		return FALSE
 
 	if(HAS_TRAIT(target, TRAIT_MUTANT_IMMUNE))
+		return FALSE
+
+	if(HAS_TRAIT(target, TRAIT_SYNTHETIC))
 		return FALSE
 
 	target.AddComponent(/datum/component/mutant_infection)

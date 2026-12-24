@@ -38,6 +38,8 @@
 	var/mob/living/carbon/human/human_candidate = candidate
 	if(!(human_candidate.dna?.species))
 		return FALSE
+	if(HAS_TRAIT(human_candidate, TRAIT_SYNTHETIC))
+		return FALSE
 	return TRUE
 
 /datum/dynamic_ruleset/midround/mutant_infestation/assign_role(datum/mind/candidate)
