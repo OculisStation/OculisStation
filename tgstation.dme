@@ -10499,6 +10499,7 @@
 #include "modular_oculis\modules\modular_vending\code\games.dm"
 #include "modular_oculis\modules\modular_vending\code\vending.dm"
 #include "modular_oculis\modules\more_portal_storms\code\extrastorms.dm"
+#include "modular_oculis\modules\multitool_clone_clear\code\multitool_clone_clear.dm"
 #include "modular_oculis\modules\orm_upgrades\code\machine_redemption.dm"
 #include "modular_oculis\modules\pets\code\shark.dm"
 #include "modular_oculis\modules\quirks\code\_conceals.dm"
