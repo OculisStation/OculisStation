@@ -86,10 +86,13 @@
 /datum/quirk/custom_tongue/add(client/client_source)
 	. = ..()
 	RegisterSignal(quirk_holder, COMSIG_SET_SAY_MODIFIERS, PROC_REF(tongue_setup))
+	tongue_setup() //OCULIS EDIT ADDITION BEGIN - MOVE TONGUE_SETUP INTO add(). FIXES ADD/REMOVE BUG
 
+/* // OCULIS EDIT DELETION BEGIN - tongue_setup() moved into add(), making this redundant
 /datum/quirk/custom_tongue/post_add()
 	. = ..()
 	tongue_setup()
+*/ // OCULIS EDIT DELETION END
 
 /datum/quirk/custom_tongue/remove(client/client_source)
 	var/obj/item/organ/tongue/tongue = quirk_holder.get_organ_slot(ORGAN_SLOT_TONGUE)

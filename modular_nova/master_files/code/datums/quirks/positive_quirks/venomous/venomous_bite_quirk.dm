@@ -18,8 +18,10 @@
 	if(QDELETED(quirk_holder))
 		return ..()
 	var/datum/action/cooldown/mob_cooldown/venomous_bite/action = locate(/datum/action/cooldown/mob_cooldown/venomous_bite) in quirk_holder.actions
-	action.Remove()
-
+	// OCULIS EDIT CHANGE BEGIN - ORIGINAL: action.remove()
+	if(action)
+		QDEL_NULL(action)
+	// OCULIS EDIT CHANGE END
 	return ..()
 
 /datum/quirk_constant_data/venomous_bite
