@@ -7,4 +7,4 @@
 	gain_text = span_notice("You walk with a little more litheness.")
 	lose_text = span_danger("You start tromping around like a barbarian.")
 	medical_record_text = "Patient's dexterity belies a strong capacity for stealth."
-	mail_goodies = list(/obj/item/clothing/shoes/sandal)
+	// mail_goodies = list(/obj/item/clothing/shoes/sandal) // OCULIS EDIT REMOVAL
