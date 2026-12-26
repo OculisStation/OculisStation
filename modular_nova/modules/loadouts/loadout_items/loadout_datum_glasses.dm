@@ -117,11 +117,6 @@
 	reskin_datum = /datum/atom_skin/modern_glasses
 	group = "Prescription"
 
-/datum/loadout_item/glasses/thin
-	name = "Thin-Framed Glasses"
-	item_path = /obj/item/clothing/glasses/regular/thin
-	group = "Prescription"
-
 /*
 *	Eyepatches/Blindfolds
 */
