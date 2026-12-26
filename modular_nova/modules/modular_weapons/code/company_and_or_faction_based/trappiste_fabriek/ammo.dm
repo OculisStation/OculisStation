@@ -14,7 +14,7 @@
 
 /obj/projectile/bullet/c585trappiste
 	name = ".585 Trappiste bullet"
-	damage = 30
+	damage = 40 // OCULIS EDIT, ORIGINAL: damage = 30
 	wound_bonus = 5 // Normal bullets are 20
 
 /obj/item/ammo_box/c585trappiste

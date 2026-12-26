@@ -723,6 +723,7 @@
 	var/facialhair_icon
 	/// Icon for "Hair Colour" alteration button.
 	var/haircolour_icon
+	var/undersized_user = FALSE // OCULIS EDIT ADDITION
 
 /datum/action/innate/alter_form/proc/generate_radial_icons()
 	bodycolours_icon = image(icon = SLIME_ACTIONS_ICON_FILE, icon_state = "slime_rainbow")
@@ -999,6 +1000,14 @@
 					alterer.add_quirk(/datum/quirk/oversized)
 					return
 
+			// OCULIS EDIT ADDITION START
+			if(undersized_user && !HAS_TRAIT(alterer, TRAIT_UNDERSIZED))
+				var/reset_size = tgui_alert(alterer, "Do you wish to return to being undersized?", "Size Change", list("Yes", "No"))
+				if(reset_size == "Yes")
+					alterer.add_quirk(/datum/quirk/undersized)
+					return
+			// OCULIS EDIT ADDITION END
+
 			var/new_body_size = tgui_input_number(
 				alterer,
 				"Choose your desired sprite size: ([BODY_SIZE_MIN * 100]% to [BODY_SIZE_MAX * 100]%). Warning: May make your character look distorted",
@@ -1013,6 +1022,12 @@
 			if(HAS_TRAIT(alterer, TRAIT_OVERSIZED))
 				oversized_user = TRUE
 				alterer.remove_quirk(/datum/quirk/oversized)
+
+			// OCULIS EDIT ADDITION START
+			if(HAS_TRAIT(alterer, TRAIT_UNDERSIZED))
+				undersized_user = TRUE
+				alterer.remove_quirk(/datum/quirk/undersized)
+			// OCULIS EDIT ADDITION END
 
 			new_body_size = new_body_size * 0.01
 			alterer.dna.features["body_size"] = new_body_size

@@ -5,6 +5,8 @@
 	lefthand_file = 'icons/mob/inhands/equipment/hydroponics_lefthand.dmi'
 	righthand_file = 'icons/mob/inhands/equipment/hydroponics_righthand.dmi'
 	icon_state = "fireproof_spray"
+	custom_price = PAYCHECK_CREW * 2
+	custom_premium_price = PAYCHECK_COMMAND * 1
 	resistance_flags = FIRE_PROOF
 	/// the number of uses left in the spray
 	var/uses = 2
