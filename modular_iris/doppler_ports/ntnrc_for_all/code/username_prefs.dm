@@ -11,10 +11,10 @@
 	return pick(GLOB.hacker_aliases)
 
 /datum/preference/name/ntnrc_username/is_valid(value)
-	return !isnull(permissive_sanitize_name(value))
+	return !isnull(reject_bad_name(value, allow_numbers = TRUE, cap_after_symbols = FALSE))
 
 /datum/preference/name/ntnrc_username/deserialize(input, datum/preferences/preferences)
-	return permissive_sanitize_name(input)
+	return reject_bad_name(input, allow_numbers = TRUE, cap_after_symbols = FALSE)
 
 /datum/preference/name/ntnrc_username/serialize(input)
-	return permissive_sanitize_name(input)
+	return reject_bad_name(input, allow_numbers = TRUE, cap_after_symbols = FALSE)

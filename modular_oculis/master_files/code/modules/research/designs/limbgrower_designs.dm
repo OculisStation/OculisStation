@@ -1,18 +1,18 @@
 // I would like it to be known these were added out of spite
 
-/datum/design/leftarm/New()
+/datum/design/bodypart/leftarm/New()
 	category += list(SPECIES_ARACHNID)
 	return ..()
 
-/datum/design/rightarm/New()
+/datum/design/bodypart/rightarm/New()
 	category += list(SPECIES_ARACHNID)
 	return ..()
 
-/datum/design/leftleg/New()
+/datum/design/bodypart/leftleg/New()
 	category += list(SPECIES_ARACHNID)
 	return ..()
 
-/datum/design/rightleg/New()
+/datum/design/bodypart/rightleg/New()
 	category += list(SPECIES_ARACHNID)
 	return ..()
 

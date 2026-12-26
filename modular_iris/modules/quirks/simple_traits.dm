@@ -8,6 +8,7 @@
 	lose_text = span_danger("You have gained your soul back.")
 	medical_record_text = "???"
 	hidden = TRUE
+	quirk_flags = QUIRK_NO_RECORD
 
 //FA_ICON_EGG FA_ICON_PERSON_CIRCLE_MINUS
 
@@ -21,3 +22,4 @@
 	lose_text = span_danger("You no longer no longer reflect in mirrors.")
 	medical_record_text = "???"
 	hidden = TRUE
+	quirk_flags = QUIRK_NO_RECORD

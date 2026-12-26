@@ -40,7 +40,7 @@ GLOBAL_LIST_INIT(wound_severities_chronological, list(
 ))
 
 // ~wound categories: wounding_types
-/// any brute weapon/attack that doesn't have sharpness. rolls for blunt bone wounds
+/// any brute weapon/attack that doesn't have sharpness. rolls for blunt wounds
 #define WOUND_BLUNT "wound_blunt"
 /// any brute weapon/attack with sharpness = SHARP_EDGED. rolls for slash wounds
 #define WOUND_SLASH "wound_slash"
@@ -110,6 +110,16 @@ GLOBAL_LIST_INIT(bio_state_anatomy, list(
 #define WOUND_SERIES_LOSS_BASIC "wound_series_loss_basic"
 /// Cranial fissure wound.
 #define WOUND_SERIES_CRANIAL_FISSURE "wound_series_cranial_fissure"
+/// Robotic wounds.
+
+/// T1-T3 Basic metal blunt wounds. T1 requires jointed and metal, T2-3 require only metal. From: robotic_blunt.dm
+#define WOUND_SERIES_METAL_BLUNT_BASIC "wound_series_metal_blunt_basic"
+/// T1-T3 Basic metal burn wounds. Requires metal. From: robotic_burn.dm
+#define WOUND_SERIES_METAL_BURN_OVERHEAT "wound_series_metal_burn_basic"
+/// Currently unused.
+#define WOUND_SERIES_METAL_SLASH_LEAK "wound_series_metal_slash_leak_basic"
+/// Currently unused.
+#define WOUND_SERIES_METAL_PIERCE_LEAK "wound_series_metal_pierce_leak_basic"
 /// Bruise wound.
 #define WOUND_SERIES_BRUISING "wound_series_bruising"
 
@@ -117,9 +127,6 @@ GLOBAL_LIST_INIT(bio_state_anatomy, list(
 // Have to put it here so I can use it in the global list of wound series
 /// See muscle.dm and robotic_blunt.dm
 #define WOUND_SERIES_MUSCLE_DAMAGE "nova_wound_series_muscle_damage"
-
-#define WOUND_SERIES_METAL_BLUNT_BASIC "wound_series_metal_blunt_basic"
-#define WOUND_SERIES_METAL_BURN_OVERHEAT "wound_series_metal_burn_basic"
 #define WOUND_SERIES_WIRE_SLASH_ELECTRICAL_DAMAGE "wound_series_metal_slash_electrical_damage_basic"
 #define WOUND_SERIES_WIRE_PIERCE_ELECTRICAL_DAMAGE "wound_series_metal_pierce_electrical_damage_basic"
 // NOVA EDIT ADDITION END
@@ -197,8 +204,7 @@ GLOBAL_LIST_INIT(wounding_types_to_series, list(
 	WOUND_BLUNT = list(
 		WOUND_SERIES_BONE_BLUNT_BASIC,
 		WOUND_SERIES_MUSCLE_DAMAGE, // NOVA EDIT -- MUSCLE WOUNDS
-		WOUND_SERIES_METAL_BLUNT_BASIC, // NOVA EDIT ADDITION - SYNTH WOUNDS
-
+		WOUND_SERIES_METAL_BLUNT_BASIC,
 	),
 	WOUND_SLASH = list(
 		WOUND_SERIES_FLESH_SLASH_BLEED,
@@ -208,7 +214,7 @@ GLOBAL_LIST_INIT(wounding_types_to_series, list(
 	),
 	WOUND_BURN = list(
 		WOUND_SERIES_FLESH_BURN_BASIC,
-		WOUND_SERIES_METAL_BURN_OVERHEAT, // NOVA EDIT ADDITION - SYNTH WOUNDS
+		WOUND_SERIES_METAL_BURN_OVERHEAT,
 	),
 	WOUND_PIERCE = list(
 		WOUND_SERIES_FLESH_PUNCTURE_BLEED,

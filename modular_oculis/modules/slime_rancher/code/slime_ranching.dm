@@ -154,7 +154,7 @@
 	radial_icon_state = "split"
 	speech_commands = list("split", "breed", "multiply")
 
-/datum/pet_command/slime_split/try_activate_command(mob/living/commander, radial_command)
+/datum/pet_command/slime_split/try_activate_command(mob/living/commander, radial_command, datum/weakref/command_point, has_command_point = FALSE, explicit_command = TRUE, atom/initial_target)
 	if(!pet_able_to_respond())
 		return FALSE
 	var/mob/living/basic/slime/parent = weak_parent.resolve()

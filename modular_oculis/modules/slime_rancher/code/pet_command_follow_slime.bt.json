@@ -13,7 +13,7 @@
 		"children": [
 			{
 				"type": "leaf",
-				"behavior": "/datum/bt_node/ai_behavior/move_to_target/same_z",
+				"behavior": "/datum/bt_node/ai_behavior/move_to_target",
 				"vars": {
 					"target_key": "BB_CURRENT_PET_TARGET",
 					"required_dist": 1,

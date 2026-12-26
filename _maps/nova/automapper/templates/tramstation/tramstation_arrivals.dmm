@@ -157,9 +157,8 @@
 /obj/effect/turf_decal/tile/blue{
 	dir = 4
 	},
-/obj/machinery/camera{
-	c_tag = "Arrivals - North Docking Hall";
-	dir = 6
+/obj/machinery/camera/directional/east{
+	c_tag = "Arrivals - North Docking Hall"
 	},
 /obj/structure/cable,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
@@ -461,9 +460,8 @@
 	dir = 4
 	},
 /obj/machinery/light/directional/north,
-/obj/machinery/camera{
-	c_tag = "Arrivals - South Docking Wing";
-	dir = 9
+/obj/machinery/camera/directional/north{
+	c_tag = "Arrivals - South Docking Wing"
 	},
 /obj/effect/landmark/event_spawn,
 /obj/structure/extinguisher_cabinet/directional/north,
@@ -634,9 +632,8 @@
 /obj/effect/turf_decal/trimline/neutral/filled/line{
 	dir = 4
 	},
-/obj/machinery/camera{
-	c_tag = "Arrivals - South Docking Hall";
-	dir = 6
+/obj/machinery/camera/directional/east{
+	c_tag = "Arrivals - South Docking Hall"
 	},
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
