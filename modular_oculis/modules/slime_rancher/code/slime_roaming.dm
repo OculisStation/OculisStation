@@ -6,6 +6,7 @@
 	maximum_length = SLIME_SEEK_PATH_LENGTH
 	allow_multiz = TRUE
 	update_movement_for_moving_target = TRUE
+	nav_cost_modifiers = alist(NAV_COST_LAVA = 99999)
 
 /// Cleaners with no mess in reach go wander somewhere else to look for one
 /datum/bt_node/decorator/slime_should_roam

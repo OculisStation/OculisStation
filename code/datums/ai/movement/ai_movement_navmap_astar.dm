@@ -7,10 +7,6 @@
 	var/allow_multiz = FALSE
 	///how we deal with diagonal movement, whether we try to avoid them or follow through with them
 	var/diagonal_flags = DIAGONAL_REMOVE_CLUNKY
-	// OCULIS EDIT ADDITION START
-	/// Replan whenever the target leaves the turf we planned to, instead of only once the old path runs out
-	var/update_movement_for_moving_target = FALSE
-	// OCULIS EDIT ADDITION END
 
 /datum/ai_movement/navmap_astar/start_moving_towards(datum/ai_controller/controller, atom/current_movement_target, min_distance, delay_override)
 	. = ..()
@@ -51,13 +47,6 @@
 	var/datum/move_loop/has_target/navmap_astar/loop = GLOB.move_manager.processing_on(controller.pawn, SSai_movement)
 	if(loop)
 		INVOKE_ASYNC(loop, TYPE_PROC_REF(/datum/move_loop/has_target/navmap_astar, recalculate_path))
-
-// OCULIS EDIT ADDITION START
-/datum/ai_movement/navmap_astar/pre_move(datum/move_loop/has_target/navmap_astar/source)
-	. = ..()
-	if(. || !update_movement_for_moving_target)
-		return
-// OCULIS EDIT ADDITION END
 
 /datum/ai_movement/navmap_astar/proc/repath_incoming(datum/move_loop/has_target/navmap_astar/source)
 	SIGNAL_HANDLER
