@@ -43,7 +43,6 @@
 				{ "value": "tramstation", "label": "Tramstation" },
 				{ "value": "nebulastation", "label": "NebulaStation" },
 				{ "value": "kilostation", "label": "Kilostation" },
-				{ "value": "catwalkstation", "label": "Catwalk Station" },
 				// NOVA EDIT ADDITION START
 				{ "value": "blueshift", "label": "Blueshift (Nova)" },
 				{ "value": "northstar", "label": "NorthStar (Nova)" },
