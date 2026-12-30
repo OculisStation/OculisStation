@@ -73,7 +73,6 @@
 /datum/ai_movement/navmap_astar/adaptive
 	allow_multiz = TRUE
 	update_movement_for_moving_target = TRUE
-	nav_cost_modifiers = alist(NAV_COST_LAVA = 99999)
 	/// What we swap back to once we've caught up
 	var/datum/ai_movement/basic_avoidance/adaptive/walk_type = /datum/ai_movement/basic_avoidance/adaptive
 
