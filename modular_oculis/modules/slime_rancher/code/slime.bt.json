@@ -304,11 +304,11 @@
 									"children": [
 										{
 											"type": "leaf",
-											"behavior": "/datum/bt_node/ai_behavior/move_to_target",
+											"behavior": "/datum/bt_node/ai_behavior/move_to_target/same_z",
 											"vars": {
 												"target_key": "BB_SLIME_ROAM_TARGET",
 												"required_dist": 0,
-												"movement_type": "/datum/ai_movement/astar/slime"
+												"movement_type": "/datum/ai_movement/navmap_astar/slime"
 											}
 										},
 										{
