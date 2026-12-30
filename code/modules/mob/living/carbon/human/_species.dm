@@ -285,22 +285,22 @@ GLOBAL_LIST_EMPTY(features_by_species)
 		var/obj/item/organ/new_organ = get_mutant_organ_type_for_slot(slot)
 		var/old_organ_type = old_species?.get_mutant_organ_type_for_slot(slot)
 
-		/* // NOVA EDIT REMOVAL START
+		/* // OCULIS EDIT REMOVAL START
 		if(existing_organ && !existing_organ.get_replaceability(new_organ, old_organ_type, old_species, replace_current)) // NOVA EDIT REMOVAL
 			continue
 		// if we have an extra organ that before changing that the species didnt have, remove it
 		else if(!new_organ)
-		*/ // NOVA EDIT REMOVAL END
-		// NOVA EDIT ADDITION START
+		*/ // OCULIS EDIT REMOVAL END
+		// OCULIS EDIT ADDITION START
+		if(existing_organ && allow_customizable_dna_features && !existing_organ.get_replaceability(new_organ, old_organ_type, old_species, replace_current))
+			continue
+
 		if(!new_organ)
 			if(existing_organ)
 				existing_organ.Remove(organ_holder, special = TRUE)
 				qdel(existing_organ)
 			continue
-
-		if(existing_organ && allow_customizable_dna_features && !existing_organ.get_replaceability(new_organ, old_organ_type, old_species, replace_current))
-			continue
-		// NOVA EDIT ADDITION END
+		// OCULIS EDIT ADDITION END
 
 		if(visual_only && (!initial(new_organ.bodypart_overlay) && !initial(new_organ.visual)))
 			continue
