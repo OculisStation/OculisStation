@@ -44,7 +44,7 @@
 /datum/bt_node/ai_behavior/find_slime_roam_spot/perform_async(datum/ai_controller/basic_controller/slime/controller)
 	var/turf/spot = picked_spot
 	picked_spot = null
-	var/list/path = get_swarm_path_to(controller.pawn, spot, max_distance = SLIME_SEEK_PATH_LENGTH, access = controller.get_access())
+	var/list/path = get_path_to(controller.pawn, spot, max_distance = SLIME_SEEK_PATH_LENGTH, access = controller.get_access())
 	if(!async_still_valid())
 		return
 	if(!length(path))
@@ -56,7 +56,6 @@
 		controller.clear_blackboard_key(BB_SLIME_ROAM_PLAYER)
 		finish_async(AI_BEHAVIOR_FAILED)
 		return
-	controller.override_blackboard_key(BB_ASTAR_PATH_TO_USE, path)
 	controller.set_blackboard_key(BB_SLIME_ROAM_TARGET, spot)
 	finish_async(AI_BEHAVIOR_SUCCEEDED)
 
