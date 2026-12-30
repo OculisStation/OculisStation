@@ -861,7 +861,7 @@ GLOBAL_LIST_INIT(holiday_mail, list())
 	begin_day = 21
 	begin_month = DECEMBER
 
-/datum/holiday/xmas // IRIS EDIT - KILLS ANYTHING GIFTS
+/datum/holiday/xmas
 	name = CHRISTMAS
 	begin_day = 18
 	begin_month = DECEMBER
@@ -871,7 +871,7 @@ GLOBAL_LIST_INIT(holiday_mail, list())
 		/obj/item/clothing/head/beanie/christmas,
 		/obj/item/clothing/neck/scarf/christmas,
 		/obj/item/food/cookie/sugar,
-		/obj/item/gift,
+		/obj/item/gift/anything,
 		/obj/item/toy/xmas_cracker,
 	)
 	holiday_colors = list(
