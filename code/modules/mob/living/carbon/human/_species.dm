@@ -391,7 +391,7 @@ GLOBAL_LIST_EMPTY(features_by_species)
 	if(character_preview_load_all_organs)
 		human_who_gained_species.visual_only_organs = FALSE
 
-	regenerate_organs(human_who_gained_species, old_species, replace_current = FALSE, visual_only = human_who_gained_species.visual_only_organs, replace_missing = replace_missing)
+	regenerate_organs(human_who_gained_species, old_species, replace_current = pref_load, visual_only = human_who_gained_species.visual_only_organs, replace_missing = replace_missing)
 	// Update locked slots AFTER all organ and body stuff is handled
 	human_who_gained_species.hud_used?.update_locked_slots()
 	// Drop the items the new species can't wear
