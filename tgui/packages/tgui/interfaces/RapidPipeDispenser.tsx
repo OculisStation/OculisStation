@@ -49,6 +49,11 @@ const TOOLS = [
     name: 'Reprogram',
     bitmask: 8,
   },
+  {
+    name: 'Unwrench',
+    bitmask: 16,
+    upgrade: 1 << 0,
+  },
 ] as const;
 
 type DirectionsAllowed = {
@@ -89,6 +94,7 @@ type Data = {
   selected_category: string;
   selected_color: string;
   selected_recipe: string;
+  upgrade_flags: number;
   // Static
   max_pipe_layers: number;
   paint_colors: Record<string, string>;
@@ -128,11 +134,15 @@ export function ColorItem(props) {
 
 function ModeItem(props) {
   const { act, data } = useBackend<Data>();
-  const { mode } = data;
+  const { mode, upgrade_flags = 0 } = data;
+
+  const availableTools = TOOLS.filter(
+    (tool) => !('upgrade' in tool) || !!(upgrade_flags & tool.upgrade),
+  );
 
   return (
     <LabeledList.Item label="Modes">
-      {TOOLS.map((tool) => (
+      {availableTools.map((tool) => (
         <Button.Checkbox
           key={tool.bitmask}
           checked={mode & tool.bitmask}
