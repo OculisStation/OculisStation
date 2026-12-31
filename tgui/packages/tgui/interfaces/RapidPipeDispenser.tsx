@@ -48,10 +48,12 @@ const TOOLS = [
   {
     name: 'Reprogram',
     bitmask: 8,
+    excludes: 16,
   },
   {
     name: 'Unwrench',
     bitmask: 16,
+    excludes: 8,
     upgrade: 1 << 0,
   },
 ] as const;
@@ -146,11 +148,16 @@ function ModeItem(props) {
         <Button.Checkbox
           key={tool.bitmask}
           checked={mode & tool.bitmask}
-          onClick={() =>
+          onClick={() => {
+            if ('excludes' in tool && tool.excludes & mode) {
+              act('mode', {
+                mode: tool.bitmask,
+              });
+            }
             act('mode', {
               mode: tool.bitmask,
             })
-          }
+          }}
         >
           {tool.name}
         </Button.Checkbox>
