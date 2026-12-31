@@ -8,7 +8,7 @@
 #define WRENCH_MODE (1<<1)
 #define DESTROY_MODE (1<<2)
 #define REPROGRAM_MODE (1<<3)
-#define UNWRENCH_MODE (1<<4)
+#define UNWRENCH_MODE (1<<4) // OCULIS EDIT ADDITION
 
 ///Maximum number of pipe layers the RPD can support
 #define MAX_PIPE_LAYERS 5
@@ -169,7 +169,7 @@
 		"selected_recipe" = recipe.name,
 		"selected_color" = paint_color,
 		"mode" = mode,
-		"upgrade_flags" = upgrade_flags,
+		"upgrade_flags" = upgrade_flags, // OCULIS EDIT ADDITION
 	)
 
 	//currently selected category (atmos, disposal or transit)
@@ -316,7 +316,7 @@
 	var/queued_pipe_flipped = p_flipped
 
 	//Unwrench pipe before we build one over/paint it, but only if we're not already running a do_after on it already to prevent a potential runtime.
-	if((mode & UNWRENCH_MODE) && (upgrade_flags & RPD_UPGRADE_UNWRENCH) && istype(attack_target, /obj/machinery/atmospherics) && !(DOING_INTERACTION_WITH_TARGET(user, attack_target)))
+	if((mode & UNWRENCH_MODE) && (upgrade_flags & RPD_UPGRADE_UNWRENCH) && istype(attack_target, /obj/machinery/atmospherics) && !(DOING_INTERACTION_WITH_TARGET(user, attack_target))) // OCULIS EDIT CHANGE - ORIGINAL: if((mode & DESTROY_MODE) && (upgrade_flags & RPD_UPGRADE_UNWRENCH) && istype(attack_target, /obj/machinery/atmospherics) && !(DOING_INTERACTION_WITH_TARGET(user, attack_target)))
 		attack_target = attack_target.wrench_act(user, src)
 		if(!isatom(attack_target)) //can return null, FALSE if do_after() fails see /obj/machinery/atmospherics/wrench_act()
 			return ITEM_INTERACT_FAILURE
@@ -608,7 +608,7 @@
 
 /obj/item/rpd_upgrade/unwrench
 	name = "RPD advanced upgrade: wrench mode"
-	desc = "Adds reverse wrench mode to the RPD."
+	desc = "Adds reverse wrench mode to the RPD." // OCULIS EDIT CHANGE - ORIGINAL: desc = "Adds reverse wrench mode to the RPD. Attention, due to budget cuts, the mode is hard linked to the destroy mode control button."
 	icon_state = "datadisk1"
 	upgrade_flags = RPD_UPGRADE_UNWRENCH
 	custom_materials = list(/datum/material/iron = SHEET_MATERIAL_AMOUNT * 2.5, /datum/material/glass = SHEET_MATERIAL_AMOUNT * 1.25)
@@ -621,7 +621,7 @@
 #undef DESTROY_MODE
 #undef WRENCH_MODE
 #undef REPROGRAM_MODE
-#undef UNWRENCH_MODE
+#undef UNWRENCH_MODE // OCULIS EDIT ADDITION
 
 #undef PIPE_LAYER
 

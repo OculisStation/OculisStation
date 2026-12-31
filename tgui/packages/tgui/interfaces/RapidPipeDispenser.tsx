@@ -48,6 +48,7 @@ const TOOLS = [
   {
     name: 'Reprogram',
     bitmask: 8,
+    // OCULIS EDIT START
     excludes: 16,
   },
   {
@@ -55,6 +56,7 @@ const TOOLS = [
     bitmask: 16,
     excludes: 8,
     upgrade: 1 << 0,
+    // OCULIS EDIT END
   },
 ] as const;
 
@@ -96,7 +98,7 @@ type Data = {
   selected_category: string;
   selected_color: string;
   selected_recipe: string;
-  upgrade_flags: number;
+  upgrade_flags: number; // OCULIS EDIT ADDITION
   // Static
   max_pipe_layers: number;
   paint_colors: Record<string, string>;
@@ -136,24 +138,28 @@ export function ColorItem(props) {
 
 function ModeItem(props) {
   const { act, data } = useBackend<Data>();
+  // OCULIS EDIT START - ORIGINAL: const { mode } = data;
   const { mode, upgrade_flags = 0 } = data;
 
   const availableTools = TOOLS.filter(
     (tool) => !('upgrade' in tool) || !!(upgrade_flags & tool.upgrade),
   );
+  // OCULIS EDIT END
 
   return (
     <LabeledList.Item label="Modes">
-      {availableTools.map((tool) => (
+      {availableTools.map((tool) => ( // OCULIS EDIT START - ORIGINAL: {TOOLS.map((tool) => (
         <Button.Checkbox
           key={tool.bitmask}
           checked={mode & tool.bitmask}
+          // OCULIS ADDITION START - ORIGINAL: onClick={() =>
           onClick={() => {
             if ('excludes' in tool && tool.excludes & mode) {
               act('mode', {
                 mode: tool.bitmask,
               });
             }
+            // OCULIS ADDITION END
             act('mode', {
               mode: tool.bitmask,
             })
