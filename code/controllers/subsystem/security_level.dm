@@ -42,7 +42,6 @@ SUBSYSTEM_DEF(security_level)
 	var/datum/security_level/selected_level = available_levels[new_level]
 
 	// OCULIS EDIT ADDITION START
-	SEND_SIGNAL(src, COMSIG_SECURITY_LEVEL_CHANGED, selected_level.number_level, current_security_level.number_level)
 	SSblackbox.record_feedback("tally", "security_level_changes", 1, selected_level.name)
 	if(new_level == current_security_level.name) // If we are already at the desired level, do nothing
 		return
@@ -54,7 +53,9 @@ SUBSYSTEM_DEF(security_level)
 	if(announce)
 		level_announce(selected_level, current_security_level.number_level) // We want to announce BEFORE updating to the new level
 
+	var/old_level = current_security_level.number_level // OCULIS EDIT ADDITION
 	SSsecurity_level.current_security_level = selected_level
+	SEND_SIGNAL(src, COMSIG_SECURITY_LEVEL_CHANGED, selected_level.number_level, old_level) // OCULIS EDIT ADDITION
 
 	if(selected_level.looping_sound)
 		wait = selected_level.looping_sound_interval
