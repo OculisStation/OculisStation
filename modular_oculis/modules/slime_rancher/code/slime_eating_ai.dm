@@ -110,6 +110,20 @@
 		return AI_BEHAVIOR_INSTANT
 	return ..()
 
+/// move_to_target that only counts as arrived on the target's own floor.
+/// get_dist() calls a tile one floor up 1 away, so without the z check we'd "arrive" on the top step and never climb
+/datum/bt_node/ai_behavior/move_to_target/same_z
+
+/datum/bt_node/ai_behavior/move_to_target/same_z/perform(seconds_per_tick, datum/ai_controller/controller)
+	. = ..()
+	if(!(. & AI_BEHAVIOR_SUCCEEDED))
+		return .
+	var/turf/pawn_turf = get_turf(controller.pawn)
+	var/turf/target_turf = get_turf(controller.blackboard[target_key])
+	if(pawn_turf?.z == target_turf?.z)
+		return .
+	return AI_BEHAVIOR_INSTANT
+
 /// these branches only butt in when their key gets freshly set. if one bails partway (pathing gave up,
 /// say) the key is still sitting there perfectly valid, so nothing ever re-sets it and the slime
 /// wanders right past its target forever. dropping the target on the way out puts that edge back,

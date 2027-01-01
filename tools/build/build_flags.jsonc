@@ -43,7 +43,6 @@
 				{ "value": "tramstation", "label": "Tramstation" },
 				{ "value": "nebulastation", "label": "NebulaStation" },
 				{ "value": "kilostation", "label": "Kilostation" },
-				{ "value": "catwalkstation", "label": "Catwalk Station" },
 				// NOVA EDIT ADDITION START
 				{ "value": "blueshift", "label": "Blueshift (Nova)" },
 				{ "value": "northstar", "label": "NorthStar (Nova)" },
@@ -83,6 +82,13 @@
 			"label": "No space ruins",
 			"category": "Map",
 			"description": "Makes no space levels load in.",
+		},
+		{
+			"id": "NAVMAP_BAKE_GENERATION",
+			"define": "NAVMAP_BAKE_GENERATION",
+			"label": "Navmap bake generation",
+			"category": "Map",
+			"description": "Bakes the selected map's navmap, then shuts down.",
 		},
 		{
 			"id": "TIMER_DEBUG",
