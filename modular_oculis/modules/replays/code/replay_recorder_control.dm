@@ -21,7 +21,7 @@ GLOBAL_VAR_INIT(replay_recorder_running, FALSE)
 	var/failure
 	try
 		// our planes are tgstation's, so the viewer can draw with its tgstation cube
-		failure = replay_recorder_start(path, "oculisstation", ckey_key = null, icon_pack = "icons.pack") // These recordings are admin only.
+		failure = replay_recorder_start(path, "oculisstation", ckey_key = null, icon_pack = "icons.pack", budget_mib = "2500") // These recordings are admin only.
 	catch(var/exception/error)
 		return "FAILED to load: [error]"
 	if(failure)
