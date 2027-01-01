@@ -10355,7 +10355,6 @@
 #include "modular_oculis\master_files\code\modules\logging\log_category.dm"
 #include "modular_oculis\master_files\code\modules\logging\log_holder.dm"
 #include "modular_oculis\master_files\code\modules\mob\mob.dm"
-#include "modular_oculis\master_files\code\modules\mob\living\navigation.dm"
 #include "modular_oculis\master_files\code\modules\mob\living\basic\basic.dm"
 #include "modular_oculis\master_files\code\modules\mob\living\basic\farm_animals\pig.dm"
 #include "modular_oculis\master_files\code\modules\mob\living\basic\farm_animals\rabbit.dm"
