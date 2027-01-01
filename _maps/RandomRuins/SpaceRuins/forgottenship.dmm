@@ -852,7 +852,7 @@
 "dh" = (
 /obj/machinery/camera/xray{
 	c_tag = "Cargo pod";
-	dir = 9;
+	dir = 6;
 	network = list("fsci");
 	screen_loc = ""
 	},

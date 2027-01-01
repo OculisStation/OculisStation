@@ -308,7 +308,7 @@
 											"vars": {
 												"target_key": "BB_SLIME_ROAM_TARGET",
 												"required_dist": 0,
-												"movement_type": "/datum/ai_movement/astar/slime"
+												"movement_type": "/datum/ai_movement/navmap_astar/slime"
 											}
 										},
 										{

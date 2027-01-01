@@ -5,8 +5,8 @@
 		BODY_ZONE_CHEST = /obj/item/bodypart/chest/lizard/ashwalker,
 		BODY_ZONE_L_ARM = /obj/item/bodypart/arm/left/lizard/ashwalker,
 		BODY_ZONE_R_ARM = /obj/item/bodypart/arm/right/lizard/ashwalker,
-		BODY_ZONE_L_LEG = /obj/item/bodypart/leg/left/lizard/ashwalker,
-		BODY_ZONE_R_LEG = /obj/item/bodypart/leg/right/lizard/ashwalker,
+		BODY_ZONE_L_LEG = /obj/item/bodypart/leg/left/lizard/digitigrade/ashwalker,
+		BODY_ZONE_R_LEG = /obj/item/bodypart/leg/right/lizard/digitigrade/ashwalker,
 	)
 
 /datum/species/lizard/ashwalker/on_species_gain(mob/living/carbon/carbon_target, datum/species/old_species, pref_load, regenerate_icons)

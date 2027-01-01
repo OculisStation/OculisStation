@@ -40,7 +40,7 @@
 /area/station/hallway/secondary/command)
 "q" = (
 /obj/machinery/camera/autoname/directional/west{
-	dir = 10
+	dir = 5
 	},
 /turf/open/floor/iron/dark/textured_large,
 /area/station/hallway/secondary/command)

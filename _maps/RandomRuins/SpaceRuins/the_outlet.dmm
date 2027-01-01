@@ -16,15 +16,17 @@
 	},
 /turf/open/floor/iron/white,
 /area/ruin/space/has_grav/the_outlet/researchrooms)
-"au" = (
-/turf/open/floor/carpet/grimey,
-/area/ruin/space/has_grav/the_outlet/employeesection)
 "aN" = (
 /obj/item/clothing/suit/hooded/cultrobes/alt,
 /obj/item/clothing/shoes/cult/alt,
 /obj/structure/closet/crate,
 /turf/open/floor/cult,
 /area/ruin/space/has_grav/the_outlet/cultinfluence)
+"bg" = (
+/obj/structure/noticeboard/directional/north,
+/obj/item/paper/fluff/ruins/the_outlet/warning_notice,
+/turf/open/floor/carpet/grimey,
+/area/ruin/space/has_grav/the_outlet/employeesection)
 "bk" = (
 /obj/effect/turf_decal/tile/bar/half/contrasted,
 /obj/effect/decal/cleanable/dirt{
@@ -50,23 +52,9 @@
 	},
 /turf/open/floor/plating,
 /area/ruin/space/has_grav/the_outlet/employeesection)
-"bS" = (
-/obj/structure/rack,
-/obj/item/storage/backpack,
-/obj/item/storage/backpack/duffelbag,
-/turf/open/floor/carpet/grimey,
-/area/ruin/space/has_grav/the_outlet/employeesection)
-"ci" = (
-/obj/structure/rack,
-/obj/effect/spawner/random/clothing/gloves,
-/obj/effect/spawner/random/clothing/gloves,
-/obj/effect/spawner/random/clothing/gloves,
-/turf/open/floor/carpet/grimey,
-/area/ruin/space/has_grav/the_outlet/employeesection)
-"cp" = (
-/obj/structure/cable,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/machinery/light/dim/directional/west,
+"bW" = (
+/obj/structure/broken_flooring/plating/directional/south,
+/obj/structure/broken_flooring/plating/directional/west,
 /turf/open/floor/carpet/grimey,
 /area/ruin/space/has_grav/the_outlet/employeesection)
 "cz" = (
@@ -85,13 +73,6 @@
 	},
 /turf/open/floor/iron/white,
 /area/ruin/space/has_grav/the_outlet/researchrooms)
-"cL" = (
-/obj/effect/rune/apocalypse{
-	req_cultists = 999
-	},
-/obj/structure/destructible/cult/pants_altar,
-/turf/open/floor/cult,
-/area/ruin/space/has_grav/the_outlet/cultinfluence)
 "cZ" = (
 /obj/structure/kitchenspike,
 /obj/effect/decal/cleanable/blood/gibs{
@@ -105,21 +86,6 @@
 /obj/machinery/light/dim/directional/north,
 /turf/open/floor/iron/freezer,
 /area/ruin/space/has_grav/the_outlet/researchrooms)
-"df" = (
-/obj/machinery/door/firedoor,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/machinery/door/airlock{
-	name = "Break Room"
-	},
-/obj/effect/mapping_helpers/airlock/access/all/away/general,
-/turf/open/floor/carpet/grimey,
-/area/ruin/space/has_grav/the_outlet/employeesection)
-"dg" = (
-/obj/machinery/power/apc/auto_name/directional/west,
-/obj/structure/cable,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/turf/open/floor/carpet/grimey,
-/area/ruin/space/has_grav/the_outlet/storefront)
 "dn" = (
 /obj/effect/decal/cleanable/dirt{
 	icon_state = "dirt-127"
@@ -127,6 +93,10 @@
 /obj/structure/emergency_shield/cult,
 /turf/open/floor/iron/white,
 /area/ruin/space/has_grav/the_outlet/cultinfluence)
+"dq" = (
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/turf/open/floor/carpet/grimey,
+/area/ruin/space/has_grav/the_outlet/storefront)
 "ds" = (
 /obj/structure/door_assembly/door_assembly_cult,
 /turf/open/floor/cult,
@@ -148,10 +118,6 @@
 /area/ruin/space/has_grav/the_outlet/researchrooms)
 "dF" = (
 /turf/open/floor/plating,
-/area/ruin/space/has_grav/the_outlet/employeesection)
-"dS" = (
-/obj/structure/broken_flooring/plating/directional/west,
-/turf/open/floor/carpet/grimey,
 /area/ruin/space/has_grav/the_outlet/employeesection)
 "eg" = (
 /obj/structure/table/wood,
@@ -189,12 +155,11 @@
 /obj/machinery/door/window/brigdoor/right/directional/north,
 /turf/open/floor/eighties,
 /area/ruin/space/has_grav/the_outlet/storefront)
-"fA" = (
-/obj/machinery/door/airlock/public/glass,
-/obj/machinery/door/firedoor,
-/obj/effect/mapping_helpers/airlock/access/all/away/general,
+"fB" = (
+/obj/structure/cable,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /turf/open/floor/carpet/grimey,
-/area/ruin/space/has_grav/the_outlet/storefront)
+/area/ruin/space/has_grav/the_outlet/employeesection)
 "fL" = (
 /obj/structure/broken_flooring/corner/directional/south,
 /turf/open/floor/plating,
@@ -289,6 +254,12 @@
 	},
 /turf/open/floor/iron/freezer,
 /area/ruin/space/has_grav/the_outlet/researchrooms)
+"ik" = (
+/obj/structure/cable,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/light/dim/directional/west,
+/turf/open/floor/carpet/grimey,
+/area/ruin/space/has_grav/the_outlet/employeesection)
 "il" = (
 /obj/effect/decal/cleanable/ants,
 /obj/machinery/light/directional/south,
@@ -383,10 +354,6 @@
 /obj/effect/decal/cleanable/greenglow,
 /turf/open/floor/iron,
 /area/ruin/space/has_grav/the_outlet/employeesection)
-"jM" = (
-/obj/item/kirbyplants/random,
-/turf/open/floor/carpet/grimey,
-/area/ruin/space/has_grav/the_outlet/employeesection)
 "ko" = (
 /turf/open/floor/iron/small,
 /area/ruin/space/has_grav/the_outlet/storefront)
@@ -458,10 +425,6 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /turf/open/floor/iron/white,
 /area/ruin/space/has_grav/the_outlet/researchrooms)
-"lL" = (
-/obj/structure/broken_flooring/plating/directional/south,
-/turf/open/floor/carpet/grimey,
-/area/ruin/space/has_grav/the_outlet/employeesection)
 "lZ" = (
 /obj/effect/decal/cleanable/dirt{
 	icon_state = "dirt-9"
@@ -501,6 +464,9 @@
 	},
 /turf/open/floor/iron/white,
 /area/ruin/space/has_grav/the_outlet/researchrooms)
+"nl" = (
+/turf/open/floor/carpet/grimey,
+/area/ruin/space/has_grav/the_outlet/storefront)
 "nq" = (
 /obj/machinery/door/window/left/directional/south,
 /turf/open/floor/eighties,
@@ -573,10 +539,6 @@
 /obj/structure/window/reinforced/spawner/directional/west,
 /turf/open/floor/eighties,
 /area/ruin/space/has_grav/the_outlet/storefront)
-"pt" = (
-/obj/machinery/light/blacklight/directional/north,
-/turf/open/floor/carpet/grimey,
-/area/ruin/space/has_grav/the_outlet/storefront)
 "pu" = (
 /obj/structure/statue/bone/rib,
 /turf/open/floor/cult,
@@ -630,6 +592,10 @@
 /obj/structure/cable,
 /turf/open/floor/iron/freezer,
 /area/ruin/space/has_grav/the_outlet/researchrooms)
+"qn" = (
+/obj/machinery/light/blacklight/directional/north,
+/turf/open/floor/carpet/grimey,
+/area/ruin/space/has_grav/the_outlet/storefront)
 "qo" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /turf/open/floor/iron/freezer,
@@ -651,6 +617,11 @@
 "qy" = (
 /turf/closed/wall/mineral/cult,
 /area/ruin/space/has_grav/the_outlet/cultinfluence)
+"qB" = (
+/obj/effect/rune/narsie,
+/obj/structure/destructible/cult/pants_altar,
+/turf/open/floor/cult,
+/area/ruin/space/has_grav/the_outlet/cultinfluence)
 "qC" = (
 /obj/machinery/atmospherics/components/unary/portables_connector/layer4{
 	dir = 1
@@ -669,6 +640,12 @@
 /obj/item/storage/backpack/satchel,
 /turf/open/floor/eighties,
 /area/ruin/space/has_grav/the_outlet/storefront)
+"qQ" = (
+/obj/structure/rack,
+/obj/item/storage/backpack,
+/obj/item/storage/backpack/duffelbag,
+/turf/open/floor/carpet/grimey,
+/area/ruin/space/has_grav/the_outlet/employeesection)
 "re" = (
 /obj/structure/emergency_shield/cult,
 /turf/open/floor/cult,
@@ -738,13 +715,6 @@
 /obj/machinery/power/apc/auto_name/directional/west,
 /turf/open/floor/iron,
 /area/ruin/space/has_grav/the_outlet/employeesection)
-"sq" = (
-/obj/machinery/door/airlock/public/glass,
-/obj/machinery/door/firedoor,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/effect/mapping_helpers/airlock/access/all/away/general,
-/turf/open/floor/carpet/grimey,
-/area/ruin/space/has_grav/the_outlet/storefront)
 "sr" = (
 /obj/structure/broken_flooring/singular/directional/east,
 /obj/structure/broken_flooring/singular/directional/south,
@@ -760,11 +730,6 @@
 /obj/machinery/coffeemaker,
 /turf/open/floor/iron/white,
 /area/ruin/space/has_grav/the_outlet/researchrooms)
-"sO" = (
-/obj/effect/decal/cleanable/confetti,
-/obj/machinery/light/dim/directional/north,
-/turf/open/floor/carpet/grimey,
-/area/ruin/space/has_grav/the_outlet/employeesection)
 "sS" = (
 /obj/effect/turf_decal/tile/dark_blue/opposingcorners{
 	dir = 8
@@ -775,6 +740,10 @@
 /obj/machinery/firealarm/directional/west,
 /turf/open/floor/iron/white,
 /area/ruin/space/has_grav/the_outlet/researchrooms)
+"te" = (
+/obj/structure/broken_flooring/plating/directional/west,
+/turf/open/floor/carpet/grimey,
+/area/ruin/space/has_grav/the_outlet/employeesection)
 "tC" = (
 /obj/effect/decal/cleanable/blood{
 	icon_state = "floor7-old"
@@ -790,10 +759,6 @@
 /obj/item/chair/stool,
 /turf/open/floor/plating,
 /area/ruin/space/has_grav/the_outlet/employeesection)
-"tN" = (
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/turf/open/floor/carpet/grimey,
-/area/ruin/space/has_grav/the_outlet/storefront)
 "ua" = (
 /obj/structure/closet/l3closet/virology,
 /obj/effect/turf_decal/tile/bar/opposingcorners,
@@ -947,10 +912,6 @@
 	},
 /turf/open/floor/cult,
 /area/ruin/space/has_grav/the_outlet/cultinfluence)
-"xj" = (
-/obj/item/rack_parts,
-/turf/open/floor/carpet/grimey,
-/area/ruin/space/has_grav/the_outlet/employeesection)
 "xA" = (
 /obj/effect/decal/cleanable/dirt{
 	icon_state = "dirt-2"
@@ -1002,13 +963,6 @@
 /obj/effect/decal/cleanable/crayon,
 /turf/open/misc/asteroid/airless,
 /area/ruin/space)
-"yG" = (
-/obj/structure/rack,
-/obj/effect/spawner/random/clothing,
-/obj/effect/spawner/random/clothing,
-/obj/effect/spawner/random/clothing,
-/turf/open/floor/carpet/grimey,
-/area/ruin/space/has_grav/the_outlet/employeesection)
 "yJ" = (
 /obj/effect/decal/cleanable/dirt{
 	icon_state = "dirt-0"
@@ -1035,6 +989,14 @@
 "zm" = (
 /obj/effect/spawner/random/vending/colavend,
 /turf/open/floor/eighties,
+/area/ruin/space/has_grav/the_outlet/storefront)
+"zn" = (
+/obj/machinery/door/firedoor,
+/obj/machinery/door/airlock{
+	name = "Mens Bathroom"
+	},
+/obj/effect/mapping_helpers/airlock/access/all/away/general,
+/turf/open/floor/carpet/grimey,
 /area/ruin/space/has_grav/the_outlet/storefront)
 "zt" = (
 /obj/effect/decal/cleanable/dirt{
@@ -1082,9 +1044,11 @@
 /obj/structure/closet/crate/trashcart,
 /turf/open/floor/iron,
 /area/ruin/space/has_grav/the_outlet/employeesection)
-"zS" = (
+"zU" = (
+/obj/effect/decal/cleanable/confetti,
+/obj/machinery/light/dim/directional/north,
 /turf/open/floor/carpet/grimey,
-/area/ruin/space/has_grav/the_outlet/storefront)
+/area/ruin/space/has_grav/the_outlet/employeesection)
 "zX" = (
 /obj/effect/decal/cleanable/dirt{
 	icon_state = "dirt-1"
@@ -1104,14 +1068,6 @@
 	},
 /turf/open/floor/plating/rust,
 /area/ruin/space/has_grav/the_outlet/researchrooms)
-"Ae" = (
-/obj/machinery/door/firedoor,
-/obj/machinery/door/airlock{
-	name = "Womens Bathroom"
-	},
-/obj/effect/mapping_helpers/airlock/access/all/away/general,
-/turf/open/floor/carpet/grimey,
-/area/ruin/space/has_grav/the_outlet/storefront)
 "An" = (
 /obj/structure/lattice/catwalk,
 /turf/open/floor/plating/airless,
@@ -1158,11 +1114,6 @@
 /obj/structure/emergency_shield/cult,
 /turf/open/floor/iron/white,
 /area/ruin/space/has_grav/the_outlet/cultinfluence)
-"BH" = (
-/obj/structure/broken_flooring/plating/directional/south,
-/obj/structure/broken_flooring/plating/directional/west,
-/turf/open/floor/carpet/grimey,
-/area/ruin/space/has_grav/the_outlet/employeesection)
 "BK" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /turf/open/floor/plating/rust,
@@ -1185,6 +1136,12 @@
 "Cn" = (
 /obj/structure/broken_flooring/pile/directional/east,
 /turf/open/floor/plating/rust,
+/area/ruin/space/has_grav/the_outlet/employeesection)
+"Cy" = (
+/obj/structure/rack,
+/obj/effect/spawner/random/clothing/mafia_outfit,
+/obj/effect/spawner/random/clothing/mafia_outfit,
+/turf/open/floor/carpet/grimey,
 /area/ruin/space/has_grav/the_outlet/employeesection)
 "CC" = (
 /obj/structure/table/wood,
@@ -1276,6 +1233,13 @@
 	},
 /turf/open/floor/iron/white,
 /area/ruin/space/has_grav/the_outlet/researchrooms)
+"Ev" = (
+/obj/structure/rack,
+/obj/effect/spawner/random/clothing/gloves,
+/obj/effect/spawner/random/clothing/gloves,
+/obj/effect/spawner/random/clothing/gloves,
+/turf/open/floor/carpet/grimey,
+/area/ruin/space/has_grav/the_outlet/employeesection)
 "Ez" = (
 /obj/effect/decal/cleanable/blood{
 	icon_state = "floor1-old"
@@ -1288,6 +1252,18 @@
 	},
 /turf/open/floor/iron/white,
 /area/ruin/space/has_grav/the_outlet/researchrooms)
+"EN" = (
+/obj/machinery/door/firedoor,
+/obj/machinery/door/airlock{
+	name = "Womens Bathroom"
+	},
+/obj/effect/mapping_helpers/airlock/access/all/away/general,
+/turf/open/floor/carpet/grimey,
+/area/ruin/space/has_grav/the_outlet/storefront)
+"Ff" = (
+/obj/item/rack_parts,
+/turf/open/floor/carpet/grimey,
+/area/ruin/space/has_grav/the_outlet/employeesection)
 "Fi" = (
 /obj/structure/table/wood,
 /obj/effect/spawner/random/trash/garbage,
@@ -1335,11 +1311,6 @@
 	},
 /turf/open/floor/iron/white,
 /area/ruin/space/has_grav/the_outlet/researchrooms)
-"FG" = (
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/structure/cable,
-/turf/open/floor/carpet/grimey,
-/area/ruin/space/has_grav/the_outlet/storefront)
 "FM" = (
 /obj/structure/broken_flooring/corner/directional/south,
 /turf/open/floor/plating,
@@ -1354,6 +1325,15 @@
 	},
 /turf/open/floor/eighties,
 /area/ruin/space/has_grav/the_outlet/storefront)
+"Ge" = (
+/obj/machinery/door/firedoor,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/door/airlock{
+	name = "Break Room"
+	},
+/obj/effect/mapping_helpers/airlock/access/all/away/general,
+/turf/open/floor/carpet/grimey,
+/area/ruin/space/has_grav/the_outlet/employeesection)
 "Gu" = (
 /turf/open/floor/cult,
 /area/ruin/space/has_grav/the_outlet/cultinfluence)
@@ -1386,14 +1366,16 @@
 	},
 /turf/open/floor/iron/white,
 /area/ruin/space/has_grav/the_outlet/researchrooms)
-"Hg" = (
-/obj/effect/decal/cleanable/confetti,
-/turf/open/floor/carpet/grimey,
-/area/ruin/space/has_grav/the_outlet/employeesection)
 "Ht" = (
 /obj/structure/emergency_shield/cult,
 /turf/open/floor/plating/rust,
 /area/ruin/space/has_grav/the_outlet/cultinfluence)
+"Hz" = (
+/obj/machinery/power/apc/auto_name/directional/west,
+/obj/structure/cable,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/turf/open/floor/carpet/grimey,
+/area/ruin/space/has_grav/the_outlet/storefront)
 "HF" = (
 /obj/effect/mapping_helpers/airlock/locked,
 /obj/effect/mapping_helpers/airlock/access/all/away/general,
@@ -1408,6 +1390,11 @@
 "HI" = (
 /obj/item/rack_parts,
 /turf/open/floor/eighties,
+/area/ruin/space/has_grav/the_outlet/storefront)
+"HK" = (
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/structure/cable,
+/turf/open/floor/carpet/grimey,
 /area/ruin/space/has_grav/the_outlet/storefront)
 "HO" = (
 /obj/item/clothing/suit/hooded/cultrobes,
@@ -1488,6 +1475,10 @@
 /obj/structure/broken_flooring/corner/directional/south,
 /turf/open/floor/plating/rust,
 /area/ruin/space/has_grav/the_outlet/employeesection)
+"IW" = (
+/obj/structure/broken_flooring/plating/directional/south,
+/turf/open/floor/carpet/grimey,
+/area/ruin/space/has_grav/the_outlet/employeesection)
 "Jh" = (
 /obj/structure/aquarium/prefilled,
 /turf/open/floor/plating/rust,
@@ -1547,11 +1538,6 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /turf/open/floor/plating,
 /area/ruin/space/has_grav/the_outlet/employeesection)
-"Ll" = (
-/obj/structure/noticeboard/directional/north,
-/obj/item/paper/fluff/ruins/the_outlet/warning_notice,
-/turf/open/floor/carpet/grimey,
-/area/ruin/space/has_grav/the_outlet/employeesection)
 "Lw" = (
 /obj/structure/closet/crate,
 /obj/item/stack/sheet/mineral/uranium/five,
@@ -1589,14 +1575,6 @@
 /obj/effect/gibspawner/human,
 /turf/open/floor/cult,
 /area/ruin/space/has_grav/the_outlet/cultinfluence)
-"Mu" = (
-/obj/machinery/door/firedoor,
-/obj/machinery/door/airlock{
-	name = "Mens Bathroom"
-	},
-/obj/effect/mapping_helpers/airlock/access/all/away/general,
-/turf/open/floor/carpet/grimey,
-/area/ruin/space/has_grav/the_outlet/storefront)
 "MF" = (
 /obj/effect/decal/cleanable/cobweb,
 /obj/effect/decal/cleanable/dirt{
@@ -1648,10 +1626,24 @@
 "Nb" = (
 /turf/open/floor/iron/freezer,
 /area/ruin/space/has_grav/the_outlet/researchrooms)
+"Nh" = (
+/obj/machinery/door/airlock/public/glass,
+/obj/machinery/door/firedoor,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/effect/mapping_helpers/airlock/access/all/away/general,
+/turf/open/floor/carpet/grimey,
+/area/ruin/space/has_grav/the_outlet/storefront)
 "Nj" = (
 /obj/item/kirbyplants/random,
 /turf/open/floor/plating/rust,
 /area/ruin/space/has_grav/the_outlet/researchrooms)
+"Ns" = (
+/obj/structure/rack,
+/obj/effect/spawner/random/clothing,
+/obj/effect/spawner/random/clothing,
+/obj/effect/spawner/random/clothing,
+/turf/open/floor/carpet/grimey,
+/area/ruin/space/has_grav/the_outlet/employeesection)
 "NA" = (
 /obj/effect/decal/cleanable/crayon{
 	icon_state = "rune4"
@@ -1689,6 +1681,10 @@
 /obj/effect/baseturf_helper/asteroid/airless,
 /turf/open/floor/cult,
 /area/ruin/space/has_grav/the_outlet/cultinfluence)
+"Oq" = (
+/obj/machinery/light/dim/directional/south,
+/turf/open/floor/carpet/grimey,
+/area/ruin/space/has_grav/the_outlet/employeesection)
 "OD" = (
 /obj/item/paper/crumpled/bloody/ruins/the_outlet/final_regrets,
 /turf/open/floor/cult,
@@ -1752,14 +1748,13 @@
 	},
 /turf/open/floor/cult,
 /area/ruin/space/has_grav/the_outlet/cultinfluence)
+"PX" = (
+/obj/effect/decal/cleanable/confetti,
+/turf/open/floor/carpet/grimey,
+/area/ruin/space/has_grav/the_outlet/employeesection)
 "Qd" = (
 /obj/effect/spawner/random/structure/crate_abandoned,
 /turf/open/floor/iron,
-/area/ruin/space/has_grav/the_outlet/employeesection)
-"Qi" = (
-/obj/structure/cable,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/turf/open/floor/carpet/grimey,
 /area/ruin/space/has_grav/the_outlet/employeesection)
 "Ql" = (
 /obj/effect/decal/cleanable/blood/tracks{
@@ -1819,6 +1814,12 @@
 /obj/structure/headpike/bone,
 /turf/open/floor/cult,
 /area/ruin/space/has_grav/the_outlet/cultinfluence)
+"RU" = (
+/obj/machinery/door/airlock/public/glass,
+/obj/machinery/door/firedoor,
+/obj/effect/mapping_helpers/airlock/access/all/away/general,
+/turf/open/floor/carpet/grimey,
+/area/ruin/space/has_grav/the_outlet/storefront)
 "RV" = (
 /obj/effect/decal/cleanable/blood{
 	icon_state = "floor4-old"
@@ -1827,6 +1828,15 @@
 /obj/machinery/atmospherics/components/unary/thermomachine/freezer/on,
 /turf/open/floor/iron/freezer,
 /area/ruin/space/has_grav/the_outlet/researchrooms)
+"Si" = (
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/structure/cable,
+/turf/open/floor/carpet/grimey,
+/area/ruin/space/has_grav/the_outlet/employeesection)
+"St" = (
+/obj/item/kirbyplants/random,
+/turf/open/floor/carpet/grimey,
+/area/ruin/space/has_grav/the_outlet/employeesection)
 "Sv" = (
 /obj/item/kirbyplants,
 /turf/open/floor/eighties,
@@ -1843,11 +1853,6 @@
 /obj/effect/mapping_helpers/airlock/access/all/away/general,
 /turf/open/floor/iron/white,
 /area/ruin/space/has_grav/the_outlet/researchrooms)
-"SJ" = (
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/structure/cable,
-/turf/open/floor/carpet/grimey,
-/area/ruin/space/has_grav/the_outlet/employeesection)
 "SM" = (
 /obj/structure/chair/sofa/bench,
 /turf/open/floor/eighties,
@@ -1869,6 +1874,9 @@
 /area/ruin/space/has_grav/the_outlet/cultinfluence)
 "Ts" = (
 /turf/closed/wall/r_wall,
+/area/ruin/space/has_grav/the_outlet/employeesection)
+"Tu" = (
+/turf/open/floor/carpet/grimey,
 /area/ruin/space/has_grav/the_outlet/employeesection)
 "Tw" = (
 /obj/structure/chair/wood{
@@ -1929,12 +1937,6 @@
 "UY" = (
 /turf/closed/wall,
 /area/ruin/space/has_grav/the_outlet/storefront)
-"Vr" = (
-/obj/structure/rack,
-/obj/effect/spawner/random/clothing/mafia_outfit,
-/obj/effect/spawner/random/clothing/mafia_outfit,
-/turf/open/floor/carpet/grimey,
-/area/ruin/space/has_grav/the_outlet/employeesection)
 "Vw" = (
 /obj/effect/spawner/random/entertainment/plushie,
 /obj/machinery/firealarm/directional/north,
@@ -1986,10 +1988,6 @@
 /obj/effect/spawner/random/clothing/gloves,
 /turf/open/floor/eighties,
 /area/ruin/space/has_grav/the_outlet/storefront)
-"Wu" = (
-/obj/machinery/light/dim/directional/south,
-/turf/open/floor/carpet/grimey,
-/area/ruin/space/has_grav/the_outlet/employeesection)
 "Wx" = (
 /obj/machinery/shower/directional/north,
 /turf/open/floor/plating/rust,
@@ -2023,11 +2021,6 @@
 /obj/machinery/light/broken/directional/west,
 /turf/open/floor/iron/white,
 /area/ruin/space/has_grav/the_outlet/researchrooms)
-"WQ" = (
-/obj/structure/broken_flooring/plating/directional/east,
-/obj/structure/broken_flooring/plating/directional/north,
-/turf/open/floor/carpet/grimey,
-/area/ruin/space/has_grav/the_outlet/employeesection)
 "WR" = (
 /obj/structure/rack,
 /obj/effect/spawner/random/clothing/costume,
@@ -2119,6 +2112,11 @@
 /obj/structure/sink,
 /turf/open/floor/iron/small,
 /area/ruin/space/has_grav/the_outlet/storefront)
+"Ze" = (
+/obj/structure/broken_flooring/plating/directional/east,
+/obj/structure/broken_flooring/plating/directional/north,
+/turf/open/floor/carpet/grimey,
+/area/ruin/space/has_grav/the_outlet/employeesection)
 "Zy" = (
 /obj/effect/turf_decal/tile/bar/anticorner/contrasted{
 	dir = 8
@@ -2862,7 +2860,7 @@ Fm
 UF
 Ts
 uE
-df
+Ge
 uE
 uE
 gX
@@ -2906,10 +2904,10 @@ ji
 ZO
 BT
 BT
-cp
+ik
 BT
-Qi
-Qi
+fB
+fB
 MR
 wW
 gy
@@ -2950,12 +2948,12 @@ OL
 mE
 Iq
 HF
-au
-au
-Hg
-SJ
+Tu
+Tu
+PX
+Si
 Wc
-dS
+te
 rZ
 ya
 jw
@@ -2997,11 +2995,11 @@ RN
 qs
 qs
 qs
-lL
-yG
-SJ
-ci
-au
+IW
+Ns
+Si
+Ev
+Tu
 uE
 Ts
 uE
@@ -3044,10 +3042,10 @@ Gu
 Gu
 RN
 Wc
-xj
-Qi
+Ff
+fB
 ld
-Wu
+Oq
 Ts
 UY
 UY
@@ -3089,10 +3087,10 @@ re
 re
 Mk
 qs
-Ll
-WQ
-Qi
-Vr
+bg
+Ze
+fB
+Cy
 Wc
 uE
 od
@@ -3135,10 +3133,10 @@ Gu
 re
 Gu
 RN
-au
-bS
-Qi
-xj
+Tu
+qQ
+fB
+Ff
 IJ
 Ts
 od
@@ -3181,11 +3179,11 @@ qy
 Ez
 zd
 RN
-sO
-au
+zU
+Tu
 pG
-BH
-Hg
+bW
+PX
 uE
 od
 SM
@@ -3229,9 +3227,9 @@ Gu
 qs
 Iy
 Wc
-Qi
+fB
 Wc
-jM
+St
 Ts
 UY
 Vw
@@ -3320,8 +3318,8 @@ Ht
 xL
 qy
 od
-zS
-FG
+nl
+HK
 od
 yv
 od
@@ -3366,12 +3364,12 @@ Gu
 WC
 qy
 od
-zS
-FG
-dg
-tN
+nl
+HK
+Hz
+dq
 wo
-sq
+Nh
 wo
 Ft
 WR
@@ -3412,12 +3410,12 @@ Gu
 re
 qy
 UY
-pt
+qn
 TM
-zS
-zS
-zS
-fA
+nl
+nl
+nl
+RU
 xI
 Ft
 tG
@@ -3458,11 +3456,11 @@ Od
 Gu
 RN
 UY
-Mu
+zn
 UY
 od
 od
-Ae
+EN
 UY
 od
 UY
@@ -3631,7 +3629,7 @@ qy
 wl
 RO
 PE
-cL
+qB
 ML
 RO
 zc

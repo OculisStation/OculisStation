@@ -1,6 +1,6 @@
 /// Do pen fences stop this thing? (slimes, monkeys, and basic mobs worth biomass)
-/proc/is_slime_pen_contained(atom/movable/mover)
-	if(isslime(mover) || ismonkey(mover))
+/proc/is_slime_pen_contained(atom/movable/mover, is_ai)
+	if(isslime(mover) || ismonkey(mover) || is_ai)
 		return TRUE
 	if(!isbasicmob(mover))
 		return FALSE
@@ -153,4 +153,4 @@
 	return TRUE
 
 /obj/structure/slime_pen_barrier/CanAStarPass(to_dir, datum/can_pass_info/pass_info)
-	return dir != to_dir || !pass_info.slime_pen_contained
+	return dir != to_dir || !is_slime_pen_contained(null, TRUE)
