@@ -100,6 +100,11 @@
 // or the fork which writes profiling data to a file: https://github.com/ParadiseSS13/byond-tracy
 // #define USE_BYOND_TRACY
 
+// OCULIS EDIT ADDITION START
+/// If this is uncommented, the replay recorder never starts, never touches replay_recorder.dll, and its admin verbs are gone.
+// #define DISABLE_REPLAYS
+// OCULIS EDIT ADDITION END
+
 // If uncommented, will display info about byond-tracy's status in the MC tab.
 // #define MC_TAB_TRACY_INFO
 
