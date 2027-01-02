@@ -1047,6 +1047,11 @@
 	},
 /turf/open/floor/carpet/donk,
 /area/ruin/space/has_grav/hauntedtradingpost/office)
+"iV" = (
+/obj/item/mine/shrapnel/sting,
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/mineral/plastitanium,
+/area/ruin/space/has_grav/hauntedtradingpost/aicore)
 "iW" = (
 /obj/effect/mapping_helpers/airlock/abandoned,
 /obj/machinery/door/airlock/grunge{
@@ -1093,10 +1098,6 @@
 	},
 /turf/open/floor/carpet/orange,
 /area/ruin/space/has_grav/hauntedtradingpost/public/corridor)
-"je" = (
-/obj/effect/mine/shrapnel/sting,
-/turf/open/floor/mineral/plastitanium,
-/area/ruin/space/has_grav/hauntedtradingpost/aicore)
 "jk" = (
 /obj/structure/cable/layer1,
 /obj/structure/rack,
@@ -1186,23 +1187,6 @@
 /obj/machinery/navbeacon{
 	location = "breakroom1";
 	codes_txt = "patrol;next_patrol=hall1"
-	},
-/turf/open/floor/carpet/donk,
-/area/ruin/space/has_grav/hauntedtradingpost/employees/breakroom)
-"kg" = (
-/obj/structure/table/wood,
-/obj/item/storage/dice{
-	pixel_y = 10;
-	pixel_x = 6
-	},
-/obj/item/dice/d100{
-	pixel_y = 12;
-	pixel_x = -9
-	},
-/obj/effect/decal/cleanable/dirt,
-/obj/item/paper/fluff/ruins/hauntedtradingpost/rpgrules{
-	pixel_y = -2;
-	pixel_x = -8
 	},
 /turf/open/floor/carpet/donk,
 /area/ruin/space/has_grav/hauntedtradingpost/employees/breakroom)
@@ -1864,11 +1848,6 @@
 	},
 /turf/open/floor/carpet/donk,
 /area/ruin/space/has_grav/hauntedtradingpost/employees)
-"qp" = (
-/obj/effect/decal/cleanable/blood/splatter,
-/obj/effect/mine/shrapnel/sting,
-/turf/open/floor/carpet/donk,
-/area/ruin/space/has_grav/hauntedtradingpost/employees/workstation)
 "qB" = (
 /obj/structure/closet/crate/cardboard{
 	desc = "A fine example of the ubiquitous cardboard box. Handy if you want to store things. This box is labelled 'OUTLET 6013 - TOY STOCK' and has the Donk Co. logo stamped on it."
@@ -2212,11 +2191,6 @@
 	},
 /turf/open/floor/catwalk_floor/iron_dark,
 /area/ruin/space/has_grav/hauntedtradingpost/employees/corridor)
-"sT" = (
-/obj/effect/mine/shrapnel/sting,
-/obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/mineral/plastitanium,
-/area/ruin/space/has_grav/hauntedtradingpost/aicore)
 "sU" = (
 /obj/structure/table/wood/fancy/orange,
 /obj/item/paper/fluff/ruins/hauntedtradingpost/curatorsnote{
@@ -2572,6 +2546,23 @@
 	},
 /turf/open/floor/wood,
 /area/ruin/space/has_grav/hauntedtradingpost/public)
+"wu" = (
+/obj/structure/table/wood,
+/obj/item/storage/dice{
+	pixel_y = 10;
+	pixel_x = 6
+	},
+/obj/item/dice/d100{
+	pixel_y = 12;
+	pixel_x = -9
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/item/paper/fluff/ruins/hauntedtradingpost/rpgrules{
+	pixel_y = -2;
+	pixel_x = -8
+	},
+/turf/open/floor/carpet/donk,
+/area/ruin/space/has_grav/hauntedtradingpost/employees/breakroom)
 "wy" = (
 /obj/structure/cable/layer1,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer4,
@@ -2897,6 +2888,11 @@
 	},
 /turf/open/floor/catwalk_floor/iron_dark,
 /area/ruin/space/has_grav/hauntedtradingpost/employees/breakroom)
+"zl" = (
+/obj/effect/decal/cleanable/blood/splatter,
+/obj/item/mine/shrapnel/sting,
+/turf/open/floor/carpet/donk,
+/area/ruin/space/has_grav/hauntedtradingpost/employees/workstation)
 "zm" = (
 /obj/structure/closet/cardboard/metal{
 	desc = "An iron alternative to the ubiquitous cardboard box. This one is labelled '<b>Do Not Open - Live Snakes Inside</b>'."
@@ -3035,6 +3031,10 @@
 /obj/effect/turf_decal/stripes/red/line,
 /obj/machinery/light/red/dim/directional/south,
 /turf/open/floor/circuit/red/off,
+/area/ruin/space/has_grav/hauntedtradingpost/aicore)
+"AD" = (
+/obj/item/mine/shrapnel/sting,
+/turf/open/floor/mineral/plastitanium,
 /area/ruin/space/has_grav/hauntedtradingpost/aicore)
 "AG" = (
 /obj/structure/cable/layer1,
@@ -3378,29 +3378,6 @@
 	},
 /turf/open/floor/plating,
 /area/ruin/space/has_grav/hauntedtradingpost/maint/disposals)
-"Ek" = (
-/obj/structure/table/wood,
-/obj/item/food/chips/corn{
-	pixel_x = -6;
-	pixel_y = 10
-	},
-/obj/item/food/chocolatebar{
-	pixel_y = 6;
-	pixel_x = 5
-	},
-/obj/item/toy/figure/ian{
-	name = "\improper Dire-Corgi action figure";
-	pixel_x = 2;
-	pixel_y = -13;
-	toysay = "ARF!!!"
-	},
-/obj/item/reagent_containers/cup/glass/mug/tea{
-	pixel_y = -2;
-	pixel_x = -8
-	},
-/obj/machinery/duct,
-/turf/open/floor/carpet/donk,
-/area/ruin/space/has_grav/hauntedtradingpost/employees/breakroom)
 "El" = (
 /obj/structure/cable/layer1,
 /obj/machinery/recharger{
@@ -5388,6 +5365,29 @@
 /obj/effect/spawner/random/entertainment/musical_instrument,
 /turf/open/floor/catwalk_floor/iron_dark,
 /area/ruin/space/has_grav/hauntedtradingpost/employees/breakroom)
+"Vj" = (
+/obj/structure/table/wood,
+/obj/item/food/chips/corn{
+	pixel_x = -6;
+	pixel_y = 10
+	},
+/obj/item/food/chocolatebar{
+	pixel_y = 6;
+	pixel_x = 5
+	},
+/obj/item/toy/figure/ian{
+	name = "\improper Dire-Corgi action figure";
+	pixel_x = 2;
+	pixel_y = -13;
+	toysay = "ARF!!!"
+	},
+/obj/item/reagent_containers/cup/glass/mug/tea{
+	pixel_y = -2;
+	pixel_x = -8
+	},
+/obj/machinery/duct,
+/turf/open/floor/carpet/donk,
+/area/ruin/space/has_grav/hauntedtradingpost/employees/breakroom)
 "Vl" = (
 /obj/structure/table/wood,
 /obj/item/toy/figure/wizard/special{
@@ -6394,7 +6394,7 @@ Au
 AU
 vH
 IR
-qp
+zl
 ij
 JG
 DR
@@ -6530,7 +6530,7 @@ Nw
 DM
 DM
 Nw
-sT
+iV
 yb
 AG
 IQ
@@ -6660,7 +6660,7 @@ EZ
 qL
 Li
 jk
-je
+AD
 Nw
 Ii
 ht
@@ -6840,7 +6840,7 @@ iE
 GG
 Li
 pX
-je
+AD
 Nw
 AB
 MR
@@ -6980,7 +6980,7 @@ yb
 DM
 DM
 Nw
-je
+AD
 Nw
 Db
 ca
@@ -7030,7 +7030,7 @@ du
 Li
 fg
 Jw
-kg
+wu
 rr
 Hu
 ka
@@ -7075,7 +7075,7 @@ pz
 pz
 YB
 Ep
-Ek
+Vj
 Vl
 fu
 YI

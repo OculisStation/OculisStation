@@ -170,6 +170,7 @@
 
 	. = ..() // So that we call RefreshParts() after adjusting the lists
 
+	AddComponent(/datum/component/leanable)
 	if(is_operational)
 		begin_processing()
 	update_appearance()

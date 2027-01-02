@@ -236,7 +236,12 @@
 	wound_bonus = -10
 	embed_type = null
 
-/obj/projectile/bullet/c38/holy/on_hit(atom/target, blocked = 0, pierce_hit)
+/obj/projectile/bullet/c38/holy/Initialize(mapload)
+	. = ..()
+	// Anti-magic
+	ADD_TRAIT(src, TRAIT_TIME_STOP_IMMUNE, INNATE_TRAIT)
+
+/obj/projectile/bullet/c38/holy/on_hit(atom/target, blocked, pierce_hit)
 	. = ..()
 	var/roll_them_bones = rand(1,38)
 	if(roll_them_bones == 1 && isliving(target))

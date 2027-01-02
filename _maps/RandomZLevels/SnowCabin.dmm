@@ -699,12 +699,6 @@
 /obj/machinery/power/turbine/turbine_outlet,
 /turf/open/floor/plating,
 /area/awaymission/cabin)
-"dx" = (
-/obj/structure/barricade/wooden/snowed,
-/turf/open/misc/asteroid/snow/snow_cabin/trampled{
-	slowdown = 1
-	},
-/area/awaymission/cabin/caves)
 "dC" = (
 /obj/effect/turf_decal/weather/snow/corner{
 	dir = 9
@@ -1137,6 +1131,13 @@
 	name = "Flood Gate"
 	},
 /area/awaymission/cabin/caves/mountain)
+"gd" = (
+/turf/open/indestructible/binary/water{
+	density = 1;
+	desc = "No, I am not going through this.";
+	name = "dirty water"
+	},
+/area/awaymission/cabin/caves/mountain)
 "ge" = (
 /obj/structure/flora/tree/stump{
 	desc = "Breaking it should be easy.";
@@ -1172,6 +1173,11 @@
 /obj/structure/sign/poster/contraband/pwr_game/directional/east,
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/engine,
+/area/awaymission/cabin/caves/mountain)
+"gr" = (
+/turf/open/indestructible/plating_pattern{
+	name = "plating"
+	},
 /area/awaymission/cabin/caves/mountain)
 "gs" = (
 /obj/effect/decal/cleanable/dirt,
@@ -1229,6 +1235,13 @@
 /obj/effect/baseturf_helper/asteroid/snow,
 /turf/closed/indestructible/ice,
 /area/awaymission/inaccessible)
+"gD" = (
+/obj/structure/girder,
+/obj/effect/decal/cleanable/shreds,
+/turf/open/indestructible/plating_pattern{
+	name = "plating"
+	},
+/area/awaymission/cabin/caves/mountain)
 "gE" = (
 /turf/closed/indestructible/fakedoor{
 	desc = "I think that intercomm could open the door.";
@@ -1506,6 +1519,12 @@
 /obj/structure/cable,
 /turf/open/floor/wood,
 /area/awaymission/cabin)
+"hJ" = (
+/obj/structure/lattice/catwalk,
+/turf/open/indestructible/plating_pattern{
+	name = "bridge"
+	},
+/area/awaymission/cabin/caves/mountain)
 "hK" = (
 /obj/effect/decal/cleanable/greenglow,
 /obj/effect/decal/cleanable/dirt,
@@ -1911,13 +1930,6 @@
 /obj/item/trash/cheesie,
 /turf/open/floor/wood,
 /area/awaymission/cabin)
-"jK" = (
-/obj/effect/decal/cleanable/dirt,
-/obj/effect/mine/stun,
-/turf/open/floor/mineral/plastitanium/red{
-	name = "soviet floor"
-	},
-/area/awaymission/cabin/caves/sovietcave)
 "jL" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/effect/decal/cleanable/vomit/old,
@@ -2318,17 +2330,6 @@
 	name = "soviet floor"
 	},
 /area/awaymission/cabin/caves/sovietcave)
-"lP" = (
-/mob/living/basic/bear/russian{
-	desc = "He'll hold the line against you!";
-	light_range = 3;
-	melee_damage_upper = 25;
-	name = "Artyom"
-	},
-/turf/open/misc/asteroid/snow/snow_cabin/trampled{
-	slowdown = 1
-	},
-/area/awaymission/cabin/caves)
 "lS" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/structure/spider/stickyweb,
@@ -2491,22 +2492,6 @@
 	name = "GO BACK THE WAY YOU CAME"
 	},
 /area/awaymission/cabin/caves/sovietcave)
-"nq" = (
-/obj/effect/decal/cleanable/dirt,
-/obj/effect/mine/sound/bwoink,
-/turf/open/floor/mineral/plastitanium/red{
-	name = "soviet floor"
-	},
-/area/awaymission/cabin/caves/sovietcave)
-"nr" = (
-/obj/effect/mine/sound/bwoink{
-	name = "explosive mine"
-	},
-/obj/effect/decal/cleanable/dirt,
-/turf/open/floor/mineral/plastitanium/red{
-	name = "soviet floor"
-	},
-/area/awaymission/cabin/caves/sovietcave)
 "ns" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/effect/decal/cleanable/cobweb/cobweb2{
@@ -2535,12 +2520,30 @@
 	},
 /turf/open/floor/carpet,
 /area/awaymission/cabin)
-"nE" = (
-/obj/machinery/light/directional/north,
-/turf/open/misc/asteroid/snow/snow_cabin/trampled{
-	slowdown = 1
+"nC" = (
+/obj/structure/ladder/unbreakable{
+	desc = "Finally.";
+	icon_state = "ladder10";
+	id = "whyisitcalledladder10andnotladder1";
+	name = "Freedom"
 	},
-/area/awaymission/cabin/caves)
+/obj/effect/light_emitter{
+	name = "outdoor light";
+	set_cap = 3;
+	set_luminosity = 6;
+	light_color = "#9bbbff"
+	},
+/turf/open/indestructible/plating_pattern{
+	name = "plating"
+	},
+/area/awaymission/cabin/caves/mountain)
+"nH" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/item/mine/stun,
+/turf/open/floor/mineral/plastitanium/red{
+	name = "soviet floor"
+	},
+/area/awaymission/cabin/caves/sovietcave)
 "nL" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/machinery/door/airlock/grunge,
@@ -2933,12 +2936,6 @@
 	},
 /turf/open/floor/plating/snowed/smoothed,
 /area/awaymission/cabin/caves)
-"sA" = (
-/obj/machinery/light/directional/east,
-/turf/open/misc/asteroid/snow/snow_cabin/trampled{
-	slowdown = 1
-	},
-/area/awaymission/cabin/caves)
 "sB" = (
 /obj/effect/turf_decal/weather/snow/corner{
 	dir = 8
@@ -3073,6 +3070,10 @@
 	},
 /turf/open/misc/asteroid/snow/snow_cabin,
 /area/awaymission/cabin/caves)
+"tw" = (
+/obj/item/mine/stun,
+/turf/open/misc/asteroid/snow/snow_cabin,
+/area/awaymission/cabin/caves)
 "tC" = (
 /obj/effect/decal/cleanable/glitter{
 	desc = "It looks like fancy glitter to me.";
@@ -3162,6 +3163,12 @@
 "um" = (
 /obj/effect/turf_decal/weather/snow,
 /turf/open/misc/ice/smooth,
+/area/awaymission/cabin/caves)
+"uo" = (
+/obj/machinery/light/directional/north,
+/turf/open/misc/asteroid/snow/snow_cabin/trampled{
+	slowdown = 1
+	},
 /area/awaymission/cabin/caves)
 "uq" = (
 /obj/structure/chair{
@@ -3467,13 +3474,6 @@
 	},
 /turf/open/misc/asteroid/snow/snow_cabin,
 /area/awaymission/cabin/caves)
-"xO" = (
-/turf/open/indestructible/binary/water{
-	density = 1;
-	desc = "No, I am not going through this.";
-	name = "dirty water"
-	},
-/area/awaymission/cabin/caves/mountain)
 "xY" = (
 /obj/vehicle/ridden/atv{
 	dir = 4
@@ -3522,6 +3522,13 @@
 /obj/item/clothing/neck/scarf/zebra,
 /turf/open/floor/wood,
 /area/awaymission/cabin)
+"yn" = (
+/obj/effect/spawner/random/food_or_drink/keg{
+	desc = "Hey, SectCom, we located our complimentary case of space beer! The pamphlet didn't lie!";
+	name = "complimentary keg of space beer"
+	},
+/turf/open/floor/plating/snowed,
+/area/awaymission/cabin/caves)
 "ys" = (
 /obj/effect/decal/cleanable/blood/old,
 /obj/effect/decal/remains/human{
@@ -3757,6 +3764,12 @@
 	},
 /turf/open/misc/asteroid/snow/snow_cabin,
 /area/awaymission/cabin/caves)
+"At" = (
+/obj/machinery/light/directional/east,
+/turf/open/misc/asteroid/snow/snow_cabin/trampled{
+	slowdown = 1
+	},
+/area/awaymission/cabin/caves)
 "AB" = (
 /obj/structure/flora/rock/icy/style_random{
 	desc = "A mountain rock."
@@ -3782,6 +3795,15 @@
 	},
 /turf/open/floor/plating/snowed/smoothed,
 /area/awaymission/cabin/caves)
+"AI" = (
+/obj/item/mine/sound/bwoink{
+	name = "explosive mine"
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/mineral/plastitanium/red{
+	name = "soviet floor"
+	},
+/area/awaymission/cabin/caves/sovietcave)
 "AL" = (
 /obj/effect/decal/cleanable/blood,
 /obj/effect/light_emitter{
@@ -4079,23 +4101,6 @@
 /obj/effect/mapping_helpers/no_tele_turf,
 /turf/closed/indestructible/syndicate,
 /area/awaymission/cabin/caves/sovietcave)
-"Fc" = (
-/obj/structure/ladder/unbreakable{
-	desc = "Finally.";
-	icon_state = "ladder10";
-	id = "whyisitcalledladder10andnotladder1";
-	name = "Freedom"
-	},
-/obj/effect/light_emitter{
-	name = "outdoor light";
-	set_cap = 3;
-	set_luminosity = 6;
-	light_color = "#9bbbff"
-	},
-/turf/open/indestructible/plating_pattern{
-	name = "plating"
-	},
-/area/awaymission/cabin/caves/mountain)
 "Fp" = (
 /obj/effect/turf_decal/weather/snow/corner,
 /obj/effect/light_emitter{
@@ -4388,6 +4393,18 @@
 	slowdown = 0
 	},
 /area/awaymission/cabin/snowforest)
+"JC" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/item/mine/sound/bwoink,
+/turf/open/floor/mineral/plastitanium/red{
+	name = "soviet floor"
+	},
+/area/awaymission/cabin/caves/sovietcave)
+"JL" = (
+/turf/open/misc/asteroid/snow/snow_cabin/trampled{
+	slowdown = 1
+	},
+/area/awaymission/cabin/caves)
 "JV" = (
 /obj/effect/turf_decal/stripes/red/line,
 /obj/effect/light_emitter{
@@ -4538,11 +4555,6 @@
 /obj/effect/mapping_helpers/no_tele_turf,
 /turf/open/indestructible,
 /area/awaymission/cabin/caves/mountain)
-"LD" = (
-/turf/open/indestructible/plating_pattern{
-	name = "plating"
-	},
-/area/awaymission/cabin/caves/mountain)
 "LE" = (
 /obj/item/nullrod/claymore/multiverse{
 	anchored = 1;
@@ -4571,6 +4583,12 @@
 	},
 /turf/open/floor/plating/snowed/snow_cabin,
 /area/awaymission/cabin/lumbermill)
+"LW" = (
+/obj/structure/barricade/wooden/snowed,
+/turf/open/misc/asteroid/snow/snow_cabin/trampled{
+	slowdown = 1
+	},
+/area/awaymission/cabin/caves)
 "Md" = (
 /obj/structure/chair{
 	dir = 8
@@ -4590,6 +4608,17 @@
 	color = "4040ff"
 	},
 /turf/open/misc/asteroid/snow/snow_cabin,
+/area/awaymission/cabin/caves)
+"Ml" = (
+/mob/living/basic/bear/russian{
+	desc = "He'll hold the line against you!";
+	light_range = 3;
+	melee_damage_upper = 25;
+	name = "Artyom"
+	},
+/turf/open/misc/asteroid/snow/snow_cabin/trampled{
+	slowdown = 1
+	},
 /area/awaymission/cabin/caves)
 "MA" = (
 /obj/effect/turf_decal/stripes/red/corner{
@@ -4800,13 +4829,6 @@
 "PV" = (
 /turf/open/misc/ice/smooth,
 /area/awaymission/cabin/caves)
-"PX" = (
-/obj/structure/girder,
-/obj/effect/decal/cleanable/shreds,
-/turf/open/indestructible/plating_pattern{
-	name = "plating"
-	},
-/area/awaymission/cabin/caves/mountain)
 "Qa" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/machinery/space_heater,
@@ -4876,13 +4898,6 @@
 	},
 /turf/open/floor/plating/snowed/snow_cabin,
 /area/awaymission/cabin/snowforest/sovietsurface)
-"QJ" = (
-/obj/effect/spawner/random/food_or_drink/keg{
-	desc = "Hey, SectCom, we located our complimentary case of space beer! The pamphlet didn't lie!";
-	name = "complimentary keg of space beer"
-	},
-/turf/open/floor/plating/snowed,
-/area/awaymission/cabin/caves)
 "QR" = (
 /obj/effect/decal/cleanable/blood,
 /obj/item/trash/popcorn{
@@ -5030,12 +5045,6 @@
 	},
 /turf/open/floor/wood,
 /area/awaymission/cabin)
-"Sr" = (
-/obj/structure/lattice/catwalk,
-/turf/open/indestructible/plating_pattern{
-	name = "bridge"
-	},
-/area/awaymission/cabin/caves/mountain)
 "Su" = (
 /obj/effect/light_emitter{
 	name = "cave light";
@@ -5195,11 +5204,6 @@
 	},
 /turf/open/floor/wood,
 /area/awaymission/cabin)
-"TT" = (
-/turf/open/misc/asteroid/snow/snow_cabin/trampled{
-	slowdown = 1
-	},
-/area/awaymission/cabin/caves)
 "TU" = (
 /obj/effect/decal/cleanable/glitter{
 	desc = "It looks like fancy glitter to me.";
@@ -5285,10 +5289,6 @@
 /obj/machinery/light/small/directional/east,
 /turf/open/floor/iron/white,
 /area/awaymission/cabin)
-"UO" = (
-/obj/effect/mine/stun,
-/turf/open/misc/asteroid/snow/snow_cabin,
-/area/awaymission/cabin/caves)
 "UR" = (
 /obj/structure/fence{
 	dir = 4
@@ -16442,8 +16442,8 @@ Dm
 cx
 fI
 fG
-xO
-xO
+gd
+gd
 fG
 fG
 cx
@@ -16699,8 +16699,8 @@ cx
 fG
 fG
 fG
-xO
-xO
+gd
+gd
 fG
 fG
 fH
@@ -16956,8 +16956,8 @@ cx
 fG
 fG
 fG
-xO
-xO
+gd
+gd
 fG
 gy
 fG
@@ -17213,8 +17213,8 @@ cx
 fG
 fL
 fG
-xO
-xO
+gd
+gd
 fG
 fG
 fG
@@ -17470,8 +17470,8 @@ cx
 fG
 fG
 fG
-xO
-xO
+gd
+gd
 fG
 fG
 fG
@@ -17727,8 +17727,8 @@ cx
 fG
 fG
 fI
-xO
-xO
+gd
+gd
 fG
 fI
 fG
@@ -17984,8 +17984,8 @@ cx
 fG
 fG
 fG
-xO
-xO
+gd
+gd
 fG
 fG
 fG
@@ -18241,8 +18241,8 @@ cx
 fH
 fG
 fG
-xO
-xO
+gd
+gd
 fG
 fG
 fG
@@ -18498,8 +18498,8 @@ cx
 fG
 fG
 fG
-xO
-xO
+gd
+gd
 fG
 fG
 fG
@@ -18755,8 +18755,8 @@ cx
 fG
 fG
 fH
-xO
-xO
+gd
+gd
 fG
 fG
 fG
@@ -19012,8 +19012,8 @@ cx
 fG
 fG
 fG
-xO
-xO
+gd
+gd
 fG
 fH
 fL
@@ -19269,8 +19269,8 @@ cx
 fG
 fG
 fG
-xO
-xO
+gd
+gd
 fG
 fG
 fG
@@ -19526,8 +19526,8 @@ cx
 fI
 fG
 fG
-xO
-xO
+gd
+gd
 fG
 fG
 fG
@@ -19783,8 +19783,8 @@ cx
 fG
 fG
 fG
-xO
-xO
+gd
+gd
 fG
 fG
 fG
@@ -20040,8 +20040,8 @@ cx
 fG
 fG
 fG
-xO
-xO
+gd
+gd
 fG
 gz
 fG
@@ -20297,8 +20297,8 @@ cx
 fG
 fH
 fG
-xO
-xO
+gd
+gd
 fG
 fG
 fG
@@ -20554,8 +20554,8 @@ cx
 fG
 fG
 fG
-xO
-xO
+gd
+gd
 fI
 fG
 gH
@@ -20811,8 +20811,8 @@ cx
 fG
 fG
 fI
-xO
-xO
+gd
+gd
 fG
 fG
 gu
@@ -21068,8 +21068,8 @@ cx
 fG
 fG
 fG
-xO
-xO
+gd
+gd
 fG
 gA
 fL
@@ -21325,8 +21325,8 @@ cx
 fG
 fG
 fL
-xO
-xO
+gd
+gd
 gu
 fG
 fG
@@ -21582,18 +21582,18 @@ cx
 fH
 fG
 fG
-xO
-xO
-xO
-xO
-xO
-xO
-xO
-xO
-Sr
-Sr
-xO
-xO
+gd
+gd
+gd
+gd
+gd
+gd
+gd
+gd
+hJ
+hJ
+gd
+gd
 gc
 co
 co
@@ -21839,18 +21839,18 @@ cx
 fG
 fG
 fH
-xO
-xO
-xO
-xO
-xO
-xO
-xO
-xO
-Sr
-Sr
-xO
-xO
+gd
+gd
+gd
+gd
+gd
+gd
+gd
+gd
+hJ
+hJ
+gd
+gd
 gc
 co
 co
@@ -22870,7 +22870,7 @@ cx
 cx
 cx
 cx
-PX
+gD
 cx
 cx
 cx
@@ -23125,9 +23125,9 @@ Ly
 Ly
 Ly
 cx
-LD
-LD
-LD
+gr
+gr
+gr
 cx
 Ly
 Ly
@@ -23383,8 +23383,8 @@ Ly
 Ly
 Dm
 cx
-LD
-LD
+gr
+gr
 cx
 Ly
 Ly
@@ -23639,9 +23639,9 @@ co
 Ly
 Ly
 cx
-LD
-LD
-LD
+gr
+gr
+gr
 cx
 Ly
 Ly
@@ -23896,9 +23896,9 @@ co
 Ly
 Ly
 cx
-LD
-LD
-LD
+gr
+gr
+gr
 cx
 Ly
 Ly
@@ -24153,9 +24153,9 @@ co
 Ly
 Ly
 cx
-LD
-LD
-LD
+gr
+gr
+gr
 cx
 Ly
 Ly
@@ -24411,8 +24411,8 @@ Ly
 Ly
 Dm
 cx
-LD
-LD
+gr
+gr
 cx
 Ly
 Ly
@@ -24668,8 +24668,8 @@ Ly
 Ly
 Ly
 cx
-LD
-LD
+gr
+gr
 cx
 Ly
 Ly
@@ -24926,7 +24926,7 @@ Ly
 Ly
 Dm
 cx
-LD
+gr
 cx
 Ly
 Ly
@@ -25182,8 +25182,8 @@ Ly
 Ly
 Ly
 cx
-LD
-LD
+gr
+gr
 cx
 Ly
 Ly
@@ -25440,7 +25440,7 @@ Ly
 Dm
 cx
 cx
-LD
+gr
 cx
 Ly
 Ly
@@ -25695,9 +25695,9 @@ co
 Ly
 Ly
 cx
-LD
-LD
-LD
+gr
+gr
+gr
 cx
 Ly
 Ly
@@ -25952,9 +25952,9 @@ co
 Ly
 Ly
 cx
-LD
-LD
-LD
+gr
+gr
+gr
 cx
 Ly
 Ly
@@ -26209,9 +26209,9 @@ co
 Ly
 Ly
 cx
-LD
-LD
-LD
+gr
+gr
+gr
 cx
 Ly
 Ly
@@ -26466,9 +26466,9 @@ co
 Ly
 Ly
 cx
-LD
-LD
-LD
+gr
+gr
+gr
 cx
 Ly
 Ly
@@ -26723,9 +26723,9 @@ co
 Ly
 Ly
 cx
-LD
-LD
-LD
+gr
+gr
+gr
 cx
 Ly
 Ly
@@ -26980,9 +26980,9 @@ co
 Ly
 Ly
 cx
-LD
-LD
-LD
+gr
+gr
+gr
 cx
 Ly
 Ly
@@ -27237,9 +27237,9 @@ co
 Ly
 Ly
 cx
-LD
-LD
-LD
+gr
+gr
+gr
 cx
 Ly
 Ly
@@ -27494,9 +27494,9 @@ co
 Ly
 Ly
 cx
-LD
-LD
-LD
+gr
+gr
+gr
 cx
 Ly
 Ly
@@ -27751,9 +27751,9 @@ co
 Ly
 Ly
 cx
-LD
-LD
-LD
+gr
+gr
+gr
 cx
 Ly
 Ly
@@ -28008,9 +28008,9 @@ co
 Ly
 Ly
 cx
-LD
-LD
-LD
+gr
+gr
+gr
 cx
 Ly
 Ly
@@ -28265,9 +28265,9 @@ co
 Ly
 Ly
 cx
-LD
-Fc
-LD
+gr
+nC
+gr
 cx
 Ly
 Ly
@@ -28522,9 +28522,9 @@ co
 Ly
 Ly
 cx
-LD
-LD
-LD
+gr
+gr
+gr
 cx
 Ly
 Ly
@@ -31923,15 +31923,15 @@ Oe
 Oe
 PV
 PV
-TT
-TT
-TT
-TT
-TT
-TT
-TT
-TT
-TT
+JL
+JL
+JL
+JL
+JL
+JL
+JL
+JL
+JL
 Oe
 Oe
 Oe
@@ -32178,17 +32178,17 @@ Oe
 Oe
 Oe
 Oe
-TT
-TT
-TT
-TT
-TT
-TT
-TT
-TT
-TT
-TT
-TT
+JL
+JL
+JL
+JL
+JL
+JL
+JL
+JL
+JL
+JL
+JL
 Oe
 Oe
 Oe
@@ -32434,18 +32434,18 @@ Oe
 Oe
 Oe
 Oe
-TT
-TT
-TT
-TT
+JL
+JL
+JL
+JL
 Oe
-TT
-TT
-TT
+JL
+JL
+JL
 Oe
 Oe
-TT
-TT
+JL
+JL
 Oe
 Oe
 Ao
@@ -32696,14 +32696,14 @@ Oe
 Oe
 Oe
 Oe
-TT
-TT
-TT
+JL
+JL
+JL
 Oe
 Oe
 Oe
-TT
-TT
+JL
+JL
 Oe
 Oe
 Oe
@@ -32953,14 +32953,14 @@ Oe
 Oe
 Oe
 Oe
-TT
-TT
-TT
+JL
+JL
+JL
 Oe
 Oe
 Oe
-TT
-TT
+JL
+JL
 Oe
 Oe
 Oe
@@ -33216,9 +33216,9 @@ iv
 iv
 Oe
 Oe
-TT
-TT
-TT
+JL
+JL
+JL
 Oe
 Oe
 gx
@@ -33474,8 +33474,8 @@ iv
 iv
 Oe
 Oe
-TT
-TT
+JL
+JL
 Oe
 Oe
 gx
@@ -33731,8 +33731,8 @@ iM
 iv
 Oe
 Oe
-TT
-TT
+JL
+JL
 Oe
 Oe
 gx
@@ -33988,8 +33988,8 @@ iM
 iv
 Oe
 Oe
-TT
-TT
+JL
+JL
 Oe
 gx
 PH
@@ -34245,8 +34245,8 @@ iM
 iv
 Oe
 Oe
-TT
-TT
+JL
+JL
 Oe
 gx
 PH
@@ -34502,8 +34502,8 @@ iv
 iv
 Oe
 Oe
-TT
-TT
+JL
+JL
 gx
 PH
 Jt
@@ -34759,8 +34759,8 @@ iv
 Oe
 Oe
 Oe
-TT
-TT
+JL
+JL
 gx
 Jt
 Jt
@@ -35016,8 +35016,8 @@ PH
 gx
 gx
 gx
-dx
-dx
+LW
+LW
 gx
 PH
 Jt
@@ -35273,8 +35273,8 @@ PH
 PH
 PH
 gx
-TT
-TT
+JL
+JL
 gx
 PH
 PH
@@ -35530,8 +35530,8 @@ PH
 PH
 PH
 gx
-dx
-dx
+LW
+LW
 gx
 PH
 PH
@@ -35787,8 +35787,8 @@ PH
 PH
 gx
 Oe
-TT
-TT
+JL
+JL
 gx
 PH
 PH
@@ -36044,8 +36044,8 @@ PH
 gx
 Oe
 Oe
-TT
-TT
+JL
+JL
 gx
 PH
 PH
@@ -36300,9 +36300,9 @@ PH
 PH
 gx
 Oe
-TT
-TT
-TT
+JL
+JL
+JL
 gx
 PH
 PH
@@ -36557,9 +36557,9 @@ PH
 PH
 gx
 Oe
-TT
-TT
-TT
+JL
+JL
+JL
 gx
 PH
 PH
@@ -36814,8 +36814,8 @@ PH
 gx
 Oe
 Oe
-TT
-TT
+JL
+JL
 Oe
 Oe
 gx
@@ -37071,8 +37071,8 @@ PH
 gx
 Oe
 Oe
-TT
-TT
+JL
+JL
 Oe
 gx
 PH
@@ -37327,9 +37327,9 @@ PH
 gx
 Oe
 Oe
-TT
-TT
-TT
+JL
+JL
+JL
 Oe
 gx
 PH
@@ -37584,8 +37584,8 @@ PH
 gx
 Oe
 Oe
-TT
-TT
+JL
+JL
 Oe
 Oe
 gx
@@ -37841,8 +37841,8 @@ gx
 gx
 Oe
 Oe
-TT
-TT
+JL
+JL
 Oe
 Oe
 gx
@@ -38097,8 +38097,8 @@ gx
 Oe
 Oe
 Oe
-TT
-TT
+JL
+JL
 Oe
 Oe
 gx
@@ -38353,9 +38353,9 @@ PH
 gx
 Oe
 Oe
-TT
-TT
-TT
+JL
+JL
+JL
 Oe
 Oe
 gx
@@ -38610,8 +38610,8 @@ gx
 Oe
 Oe
 Oe
-TT
-TT
+JL
+JL
 Oe
 Oe
 gx
@@ -38866,9 +38866,9 @@ gx
 Oe
 Oe
 Oe
-TT
-TT
-TT
+JL
+JL
+JL
 Oe
 gx
 PH
@@ -39122,9 +39122,9 @@ PH
 gx
 Oe
 Oe
-TT
-TT
-TT
+JL
+JL
+JL
 Oe
 Oe
 gx
@@ -39378,9 +39378,9 @@ gx
 gx
 Ao
 Oe
-TT
-TT
-TT
+JL
+JL
+JL
 Oe
 Oe
 gx
@@ -39635,9 +39635,9 @@ Oe
 Oe
 Oe
 Oe
-TT
-TT
-TT
+JL
+JL
+JL
 Oe
 gx
 PH
@@ -39891,9 +39891,9 @@ Oe
 Oe
 Oe
 Oe
-TT
-TT
-TT
+JL
+JL
+JL
 Oe
 gx
 PH
@@ -40147,9 +40147,9 @@ Oe
 Oe
 Oe
 Oe
-TT
-TT
-TT
+JL
+JL
+JL
 Oe
 Oe
 gx
@@ -40403,9 +40403,9 @@ gx
 Oe
 Oe
 Oe
-TT
-TT
-TT
+JL
+JL
+JL
 Oe
 Oe
 gx
@@ -40659,9 +40659,9 @@ gx
 Oe
 Oe
 Oe
-TT
-TT
-TT
+JL
+JL
+JL
 Oe
 Oe
 gx
@@ -40915,9 +40915,9 @@ PH
 gx
 Oe
 Oe
-TT
-TT
-TT
+JL
+JL
+JL
 Oe
 Oe
 Oe
@@ -41172,9 +41172,9 @@ PH
 gx
 Oe
 Oe
-TT
-TT
-TT
+JL
+JL
+JL
 Oe
 Oe
 gx
@@ -41429,9 +41429,9 @@ gx
 Oe
 Oe
 Oe
-TT
-TT
-TT
+JL
+JL
+JL
 Oe
 Oe
 gx
@@ -45686,7 +45686,7 @@ ab
 gx
 XQ
 DE
-TT
+JL
 Oe
 gx
 Jt
@@ -45942,9 +45942,9 @@ ab
 Jt
 PH
 gx
-TT
-TT
-TT
+JL
+JL
+JL
 ab
 Jt
 Jt
@@ -46200,8 +46200,8 @@ Jt
 PH
 gx
 Oe
-TT
-TT
+JL
+JL
 Oe
 ab
 Jt
@@ -46457,8 +46457,8 @@ PH
 PH
 PH
 ab
-TT
-TT
+JL
+JL
 Oe
 gx
 Jt
@@ -46714,8 +46714,8 @@ PH
 PH
 PH
 ab
-TT
-TT
+JL
+JL
 Oe
 gx
 Jt
@@ -46971,9 +46971,9 @@ PH
 PH
 PH
 ab
-TT
-TT
-TT
+JL
+JL
+JL
 gx
 Jt
 Jt
@@ -47229,8 +47229,8 @@ PH
 gx
 PH
 gx
-TT
-TT
+JL
+JL
 gx
 Jt
 Jt
@@ -47486,8 +47486,8 @@ PH
 PH
 ab
 Oe
-TT
-TT
+JL
+JL
 gx
 Jt
 Jt
@@ -47743,8 +47743,8 @@ PH
 PH
 gx
 Oe
-TT
-TT
+JL
+JL
 ab
 Jt
 Jt
@@ -47999,9 +47999,9 @@ PH
 PH
 gx
 Oe
-TT
-TT
-TT
+JL
+JL
+JL
 gx
 Jt
 Jt
@@ -48255,9 +48255,9 @@ PH
 PH
 PH
 ab
-TT
-TT
-TT
+JL
+JL
+JL
 Oe
 gx
 Jt
@@ -48512,8 +48512,8 @@ Jt
 PH
 PH
 ab
-TT
-TT
+JL
+JL
 Oe
 gx
 PH
@@ -48769,8 +48769,8 @@ PH
 PH
 PH
 ab
-TT
-TT
+JL
+JL
 Oe
 gx
 Jt
@@ -48853,7 +48853,7 @@ PH
 PH
 hM
 hQ
-QJ
+yn
 hQ
 PV
 Ld
@@ -49026,8 +49026,8 @@ PH
 PH
 Jt
 ab
-TT
-TT
+JL
+JL
 Oe
 ab
 Jt
@@ -49283,8 +49283,8 @@ PH
 PH
 Jt
 ab
-TT
-TT
+JL
+JL
 ab
 Jt
 PH
@@ -49540,8 +49540,8 @@ PH
 PH
 ab
 Oe
-TT
-TT
+JL
+JL
 ab
 PH
 PH
@@ -49796,9 +49796,9 @@ Jt
 Jt
 gx
 Oe
-TT
-TT
-TT
+JL
+JL
+JL
 gx
 PH
 PH
@@ -50053,8 +50053,8 @@ Jt
 Jt
 gx
 Oe
-TT
-TT
+JL
+JL
 gx
 PH
 PH
@@ -50309,9 +50309,9 @@ Jt
 Jt
 Jt
 gx
-TT
-TT
-TT
+JL
+JL
+JL
 gx
 PH
 PH
@@ -50566,8 +50566,8 @@ Jt
 Jt
 Jt
 gx
-TT
-TT
+JL
+JL
 gx
 PH
 PH
@@ -50823,9 +50823,9 @@ Jt
 Jt
 Jt
 gx
-TT
-TT
-TT
+JL
+JL
+JL
 gx
 gx
 PH
@@ -51081,9 +51081,9 @@ Jt
 Jt
 ab
 Oe
-TT
-TT
-TT
+JL
+JL
+JL
 Oe
 gx
 PH
@@ -51339,10 +51339,10 @@ Jt
 Jt
 ab
 Oe
-TT
-TT
-TT
-TT
+JL
+JL
+JL
+JL
 gx
 PH
 Jt
@@ -51597,10 +51597,10 @@ Jt
 Jt
 ab
 Oe
-TT
-TT
-TT
-TT
+JL
+JL
+JL
+JL
 gx
 Jt
 Jt
@@ -51856,8 +51856,8 @@ Jt
 ab
 ab
 ab
-TT
-TT
+JL
+JL
 gx
 ab
 ab
@@ -52113,8 +52113,8 @@ Jt
 Jt
 Jt
 gx
-TT
-TT
+JL
+JL
 Oe
 Oe
 Oe
@@ -52370,9 +52370,9 @@ Jt
 Jt
 ab
 Ao
-TT
-TT
-TT
+JL
+JL
+JL
 Oe
 ab
 Jt
@@ -52628,8 +52628,8 @@ ab
 Oe
 Oe
 Oe
-TT
-TT
+JL
+JL
 gx
 Jt
 Jt
@@ -52885,8 +52885,8 @@ Jt
 ab
 ab
 ab
-TT
-TT
+JL
+JL
 Oe
 ab
 Jt
@@ -53142,8 +53142,8 @@ Jt
 Jt
 Jt
 ab
-TT
-TT
+JL
+JL
 Oe
 gx
 ab
@@ -53399,8 +53399,8 @@ Jt
 PH
 gx
 Oe
-TT
-TT
+JL
+JL
 Oe
 gx
 gx
@@ -53612,7 +53612,7 @@ Nb
 gx
 gx
 gx
-UO
+tw
 gx
 gx
 GN
@@ -53656,8 +53656,8 @@ Jt
 gx
 Oe
 Oe
-TT
-TT
+JL
+JL
 Oe
 Oe
 gx
@@ -53913,8 +53913,8 @@ PH
 PH
 ab
 ab
-TT
-TT
+JL
+JL
 ab
 Oe
 Oe
@@ -54170,8 +54170,8 @@ PH
 PH
 PH
 gx
-TT
-TT
+JL
+JL
 ab
 ab
 ab
@@ -54427,8 +54427,8 @@ PH
 PH
 PH
 gx
-TT
-TT
+JL
+JL
 gx
 PH
 PH
@@ -54684,8 +54684,8 @@ PH
 PH
 Jt
 ab
-TT
-TT
+JL
+JL
 ab
 ab
 Jt
@@ -54941,8 +54941,8 @@ Jt
 PH
 ab
 Oe
-TT
-TT
+JL
+JL
 Oe
 Oe
 ab
@@ -55198,8 +55198,8 @@ Jt
 PH
 Jt
 ab
-TT
-TT
+JL
+JL
 Oe
 Oe
 Oe
@@ -55455,8 +55455,8 @@ PH
 PH
 gx
 Oe
-TT
-TT
+JL
+JL
 Oe
 gx
 Oe
@@ -55712,8 +55712,8 @@ Jt
 Jt
 gx
 Oe
-TT
-TT
+JL
+JL
 Oe
 Oe
 Oe
@@ -55969,8 +55969,8 @@ PH
 PH
 PH
 gx
-TT
-TT
+JL
+JL
 ab
 ab
 Oe
@@ -56226,8 +56226,8 @@ ii
 ab
 Jt
 gx
-TT
-TT
+JL
+JL
 Oe
 ab
 ab
@@ -56483,8 +56483,8 @@ Oe
 Oe
 ab
 Oe
-TT
-TT
+JL
+JL
 Oe
 ab
 Jt
@@ -56739,9 +56739,9 @@ ii
 Oe
 Oe
 Oe
-TT
-TT
-TT
+JL
+JL
+JL
 ab
 Jt
 PH
@@ -56995,9 +56995,9 @@ PH
 ii
 Oe
 Oe
-TT
-TT
-TT
+JL
+JL
+JL
 gx
 PH
 PH
@@ -57251,9 +57251,9 @@ PH
 PH
 Fb
 ii
-nE
-TT
-TT
+uo
+JL
+JL
 gx
 PH
 PH
@@ -57507,9 +57507,9 @@ ii
 ii
 ii
 ii
-TT
-lP
-sA
+JL
+Ml
+At
 Oe
 Oe
 gx
@@ -57764,8 +57764,8 @@ im
 mM
 im
 mS
-TT
-TT
+JL
+JL
 ii
 Oe
 Oe
@@ -58767,7 +58767,7 @@ Uu
 ik
 Rp
 ip
-jK
+nH
 im
 im
 ir
@@ -59027,10 +59027,10 @@ ii
 im
 im
 im
-jK
+nH
 im
 im
-jK
+nH
 im
 im
 im
@@ -59539,7 +59539,7 @@ ii
 ik
 ii
 mO
-jK
+nH
 im
 im
 im
@@ -59799,7 +59799,7 @@ im
 im
 im
 im
-jK
+nH
 ir
 ir
 im
@@ -69833,8 +69833,8 @@ PH
 PH
 PH
 ii
-nq
-nq
+JC
+JC
 ii
 PH
 PH
@@ -70090,8 +70090,8 @@ PH
 PH
 PH
 ii
-nr
-nr
+AI
+AI
 ii
 PH
 PH

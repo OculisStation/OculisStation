@@ -196,9 +196,7 @@
 	if(available_amount <= 0)
 		return FALSE
 
-	//Now transfer the grind results scaled by available_amount
-	for(var/reagent in grind_reagents)
-		grind_reagents[reagent] *= available_amount
+	//Now transfer the grind results.
 	target_holder.add_reagent_list(grind_reagents)
 
 	/**
@@ -593,6 +591,9 @@
 	return TRUE
 
 /obj/item/stack/use(used, transfer = FALSE, check = TRUE) // return 0 = borked; return 1 = had enough
+	if(isnan(used) || !isnum(used))
+		stack_trace("Using a NaN / invalid amount of [src] ([type])!")
+		return FALSE
 	if(check && is_zero_amount(delete_if_zero = TRUE))
 		return FALSE
 	if(is_cyborg)
@@ -635,6 +636,9 @@
  * is_cyborg set to true.
  */
 /obj/item/stack/proc/is_zero_amount(delete_if_zero = TRUE)
+	if(isnan(amount))
+		stack_trace("[src] ([type]) amount is NaN!")
+		return TRUE
 	if(is_cyborg)
 		return source.energy < cost
 	if(amount < 1)
@@ -649,6 +653,10 @@
  * - _amount: The number of units to add to this stack.
  */
 /obj/item/stack/proc/add(_amount)
+	if(isnan(_amount) || !isnum(_amount))
+		stack_trace("Adding a NaN / invalid amount to [src] ([type])]!")
+		return
+
 	if(is_cyborg)
 		source.add_charge(_amount * cost)
 	else
@@ -777,7 +785,7 @@
 		return SECONDARY_ATTACK_CANCEL_ATTACK_CHAIN
 	var/max = get_amount()
 	var/stackmaterial = tgui_input_number(user, "How many sheets do you wish to take out of this stack?", "Stack Split", max_value = max)
-	if(!stackmaterial || QDELETED(user) || QDELETED(src) || !usr.can_perform_action(src, FORBID_TELEKINESIS_REACH))
+	if(isnan(stackmaterial) || !isnum(stackmaterial) || stackmaterial <= 0 || QDELETED(user) || QDELETED(src) || !usr.can_perform_action(src, FORBID_TELEKINESIS_REACH))
 		return SECONDARY_ATTACK_CANCEL_ATTACK_CHAIN
 	split_n_take(user, stackmaterial)
 	to_chat(user, span_notice("You take [stackmaterial] sheets out of the stack."))
