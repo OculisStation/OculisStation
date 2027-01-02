@@ -61,7 +61,7 @@ SUBSYSTEM_DEF(chat)
 
 /datum/controller/subsystem/chat/proc/queue(queue_target, list/message_data)
 	var/list/targets = islist(queue_target) ? queue_target : list(queue_target)
-	var/list/replay_ckeys = (GLOB.replay_recorder_running && !confidential) ? list() : null // OCULIS EDIT ADDITION
+	var/list/replay_ckeys = (GLOB.replay_recorder_running) ? list() : null // OCULIS EDIT ADDITION
 	for(var/target in targets)
 		var/client/client = CLIENT_FROM_VAR(target)
 		if(isnull(client))
@@ -76,7 +76,7 @@ SUBSYSTEM_DEF(chat)
 
 /datum/controller/subsystem/chat/proc/send_immediate(send_target, list/message_data)
 	var/list/targets = islist(send_target) ? send_target : list(send_target)
-	var/list/replay_ckeys = (GLOB.replay_recorder_running && !confidential) ? list() : null // OCULIS EDIT ADDITION
+	var/list/replay_ckeys = (GLOB.replay_recorder_running) ? list() : null // OCULIS EDIT ADDITION
 	for(var/target in targets)
 		var/client/client = CLIENT_FROM_VAR(target)
 		if(isnull(client))
