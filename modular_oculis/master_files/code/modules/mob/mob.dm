@@ -1,0 +1,5 @@
+// sets real_name without going through update_visible_name()
+/mob/living/carbon/human/fully_replace_character_name(oldname, newname, log_new_name = FALSE)
+	. = ..()
+	if(.)
+		replay_record_mob_name(src)

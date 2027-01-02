@@ -138,6 +138,12 @@ GLOBAL_VAR(restart_counter)
 	if(NO_INIT_PARAMETER in params)
 		return
 
+// OCULIS EDIT ADDITION START
+#ifndef UNIT_TESTS
+	SEND_TEXT(world.log, "Replay recorder: [replay_recorder_begin()]")
+#endif
+// OCULIS EDIT ADDITION END
+
 	Master.Initialize(10, FALSE, TRUE)
 
 	RunUnattendedFunctions()
@@ -365,6 +371,7 @@ GLOBAL_VAR_INIT(last_maptick_time, 0)
 	FinishTestRun()
 	return
 	#else
+	replay_recorder_end() // OCULIS EDIT ADDITION
 	if(check_hard_reboot())
 		("World hard rebooted at [server_timestamp()]")
 		shutdown_logging() // See comment below.
@@ -385,6 +392,7 @@ GLOBAL_VAR_INIT(last_maptick_time, 0)
 	#endif
 
 /world/Del()
+	replay_recorder_stop() // OCULIS EDIT ADDITION
 	QDEL_NULL(Tracy)
 	QDEL_NULL(Debugger)
 	. = ..()

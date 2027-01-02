@@ -162,6 +162,13 @@ GAME_VERB(/client, ooc, VERB_OOC, "OOC")
 				to_chat(receiver, span_oocplain("<font color='[GLOB.OOC_COLOR]'><b>[span_prefix("OOC:")] <EM>[keyfield]:</EM> <span class='message linkify'>[msg]</span></b></font>"), avoid_highlighting = avoid_highlight)
 			else
 				to_chat(receiver, span_ooc(span_prefix("OOC:</span> <EM>[keyfield]:</EM> <span class='message linkify'>[msg]")), avoid_highlighting = avoid_highlight)
+	// under the name players see, so a stealthed admin stays stealthed
+	if(GLOB.replay_recorder_running)
+		var/replay_key = holder?.fakekey ? holder.fakekey : "[key_prefix][keyname]"
+		if(GLOB.OOC_COLOR)
+			replay_record_global_chat(span_oocplain("<font color='[GLOB.OOC_COLOR]'><b>[span_prefix("OOC:")] <EM>[replay_key]:</EM> <span class='message linkify'>[msg]</span></b></font>"), MESSAGE_TYPE_OOC)
+		else
+			replay_record_global_chat(span_ooc(span_prefix("OOC:</span> <EM>[replay_key]:</EM> <span class='message linkify'>[msg]")), MESSAGE_TYPE_OOC)
 	// OCULIS EDIT ADDITION END
 
 

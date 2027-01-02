@@ -240,6 +240,10 @@
 
 		to_chat(target, announcement)
 	// NOVA EDIT CHANGE END - CUSTOM ANNOUNCEMENTS
+	// OCULIS EDIT ADDITION START
+	if(players == GLOB.player_list)
+		replay_record_global_chat(announcement)
+	// OCULIS EDIT ADDITION END
 
 #undef MAJOR_ANNOUNCEMENT_TITLE
 #undef MAJOR_ANNOUNCEMENT_TEXT

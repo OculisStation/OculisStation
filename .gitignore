@@ -293,3 +293,6 @@ rust_g64.dll
 
 /code/_DEFINES/~nova_defines/lewd_defines.dm
 /modular_nova/modules/tums/**/*
+
+# The replay recorder's library ships in the repo, unlike the other root .so files
+!libreplay_recorder.so
