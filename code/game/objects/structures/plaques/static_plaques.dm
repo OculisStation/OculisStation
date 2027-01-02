@@ -192,3 +192,10 @@ d//These are static plaques, they are made of gold and start engraved with a tit
 	name = "\improper Conway's The Game Of Life plaque"
 	desc = "A plaque detailing the historical significance of The Game Of Life in the field of computer science, and that the mural underfoot is a representation of the game in action."
 	engraved = TRUE
+
+/obj/structure/plaque/diploma
+	name = "\improper Diploma"
+	desc = "A diploma from a prestigious university."
+	engraved = TRUE
+	icon_state = "diploma"
+	base_icon_state = "diploma"
